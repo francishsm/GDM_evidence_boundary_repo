@@ -1,0 +1,60 @@
+{
+  "round": "R78",
+  "date": "2026-12-25",
+  "purpose": "Final closure of GitHub mirror and Zenodo versioned release after R76/R77, plus README mapping completion and honest-boundary verification",
+  "github_mirror": {
+    "repo": "francishsm/GDM_evidence_boundary_repo",
+    "pushed_commit": "fd8fc95781a2070b9b583f9b329693f3c259a7ab",
+    "commit_message": "R76-R77: same-source subset-selection inflation control, derived deCODE extract, and manuscript/methods landing",
+    "verified_remote_head": "fd8fc95781a2070b9b583f9b329693f3c259a7ab",
+    "release": "v1.0.0",
+    "raw_865mb_source_excluded": true
+  },
+  "zenodo_v6": {
+    "record_id": 25629100,
+    "doi": "10.5281/zenodo.25629100",
+    "concept_doi": "10.5281/zenodo.25612117",
+    "version": "v6",
+    "parent_id": 25628245,
+    "files_count": 64,
+    "total_bytes": 3987310,
+    "server_md5_mismatches": 0,
+    "rights": "cc-by-4.0",
+    "related_identifiers": [
+      "10.5281/zenodo.23938291 (references)",
+      "https://github.com/francishsm/GDM_evidence_boundary_repo (references)"
+    ],
+    "latest_pointer": "301 -> https://zenodo.org/api/records/25629100 (v6 is latest)",
+    "new_content_vs_v5": [
+      "R75_three_proposals_feasibility_audit.json",
+      "R76_same_source_subset_inflation.json",
+      "R77_manuscript_methods_landing.json",
+      "r76_window_coloc.csv",
+      "r76_window_summary.json",
+      "r76_NUDT5_decode_region_extract.tsv (2,814,811 B, md5 bbf6421523048630d30f05610578db44)",
+      "r76_W0..W5_*.tsv (6 window tables)",
+      "scripts/r76_window_contrast.py",
+      "scripts/r76_window_coloc.R"
+    ]
+  },
+  "readme_completion": {
+    "finding": "Section 7 script-results mapping stopped at R71-R73; R74-R77 registry entries and R76 honest boundary were missing from README.md in v6 snapshot",
+    "action": "Added Section 8 table (R74-R77 scripts/results mapping) and numbered boundaries 6-7 (R76 subset-selection inflation control with paired-region caveat; R77 manuscript landing)",
+    "synced_to": ["GitHub README.md", "Zenodo latest README.md"]
+  },
+  "manuscript_final_md5": {
+    "投稿稿件_Frontiers英文稿_压缩投稿版.docx": "7ac21c2f3b355fa4388a01d94f15f64c (unchanged)",
+    "投稿稿件_Frontiers英文稿_补充材料.docx": "8172c5734c3cf0e84b12b4a1a01df354",
+    "方法学论文_英文投稿版.docx": "09879a4eed0cc985b3ab570625040b04",
+    "backup_dir": "存档_R76落地前_20261225_1945/"
+  },
+  "honest_boundaries_reaffirmed": [
+    "R71 NUDT5 deCODE full-region pQTL x GDM PP.H4=0.035 is a protein-layer NEGATIVE closure; consistent with but does not directly quantify the R64b warning; does not overturn main-text NUDT5 PP.H4=0.931 (eQTLGen transcript layer)",
+    "R76 W4 GDM-lead +/-50 kb restriction inflates PP.H4 to 0.951 (27-fold) within the same deCODE source; W0 == W1 because rsID alignment bounds positions, so this is a paired-region subset control, not a genuine 2-Mb two-sided full-region contrast",
+    "R16b maternal directionality and R72 MVMR/mediation are descriptive within-framework checks; BMI conditional F=3.04 weak instrument; Liu 2026 traits share NIPT-framework cohort, not independent replication",
+    "coloc.abf P-value mode does not use LD matrices; ancestry-matched LD claims require susie_rss",
+    "Raw deCODE, Liu 2026 and other third-party GWAS summary statistics are NOT redistributed; only derived small files are deposited"
+  ],
+  "token_hygiene": "Both newly supplied tokens (GitHub + Zenodo) were used only for this sync and should now be revoked by the user",
+  "deferred": "Proposal 2 (Liu 2026 ~110-trait pregnancy phenome fingerprint) remains deferred per R75 pre-execution audit"
+}

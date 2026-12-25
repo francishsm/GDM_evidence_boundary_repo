@@ -246,3 +246,36 @@ Explicit boundaries (do not over-read these results):
    SuSiE refine attempt did not improve convergence, leaving the original
    P-value-mode coloc specification unchanged.
 
+## 8. R74–R77 archiving, honest correction, same-source inflation control and manuscript landing
+
+| Analysis | Script(s) in `scripts/` | Key result file(s) in `results/` |
+|---|---|---|
+| R74 reproducibility archiving of R71–R73 scripts/results + Zenodo v5 release package | — | `R74_archive_sync_and_release_ready.json`, `v5_manifest.json` |
+| R75 feasibility / novelty / rigour pre-audit of three proposals + P0 wording correction | — | `R75_three_proposals_feasibility_audit.json` |
+| R76 same-source NUDT5 subset-selection inflation control (six window rules x p12 grid) | `r76_window_contrast.py`, `r76_window_coloc.R` | `R76_same_source_subset_inflation.json`, `r76_window_coloc.csv`, `r76_window_summary.json`, `r76_W0..W5_*.tsv`, `r76_NUDT5_decode_region_extract.tsv` |
+| R77 landing of the cross-layer / cross-generational boundary section and methods warning | — | `R77_manuscript_methods_landing.json` |
+
+6. **R76 quantifies subset-selection inflation within one data source**: fixing
+   the deCODE NUDT5 pQTL (N=35,378; 25,429 variants in chr10:11,165,328–13,196,127;
+   2.81 MB derived extract, md5 `bbf6421523048630d30f05610578db44`) and the
+   discovery GDM (N=79,869) pair, rsID join, complement-aware allele alignment,
+   palindrome exclusion and `coloc.abf` priors (p1=p2=1e-4, p12=1e-5; 536 analysed
+   SNPs), the full paired region gives PP.H4=0.035 (H3=0.504). Restricting **only
+   the GDM side** to ±50 kb around its own lead inflates PP.H4 to **0.951 (27-fold;
+   0.661 at p12=1e-6)**, whereas pQTL-side restrictions give only 0.058–0.071 with
+   H2 dominant; the two peaks are ~85–100 kb apart. Because rsID alignment to the
+   discovery region's 1,171 variants already bounds positions to
+   12,160,867–12,360,467, W0 and W1 are identical: this is a **paired-region
+   subset-selection control, not a genuine 2-Mb two-sided full-region contrast**.
+   It neither overturns the main-text transcript-layer NUDT5 PP.H4=0.931 nor the
+   R71 protein-layer negative closure.
+7. **Manuscript landing (R77)**: the supplementary section S3.18 now carries an
+   unnumbered *Post-submission protein-layer, maternal-directionality and
+   mediation closure (R71, R16b, R72, R76)* subsection; the methods paper §6.3
+   carries *Subset-selection inflation control (R76)* tying the rule to §4.6
+   evidence grading (only full paired-region coloc with a documented
+   signal-presence check may raise a molecular-layer grade; R64c GLIS3
+   CS-intersection H4=0.9996 with min GWAS P=0.013 is rejected as an artifact).
+   The compressed main manuscript is unchanged (md5
+   `7ac21c2f3b355fa4388a01d94f15f64c`).
+
