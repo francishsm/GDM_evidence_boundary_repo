@@ -1,0 +1,29 @@
+{
+ "round": "R77",
+ "date": "2026-12-25",
+ "title": "Landing of proposal 1 (cross-layer boundary section) and proposal 3 (subset-selection inflation control) into supplement and methods paper",
+ "backups": {
+  "dir": "/workspace/存档_R76落地前_20261225_1945/",
+  "supplement_md5_before": "60a2d2e4e91411a56cfca2176765f6ef",
+  "methods_md5_before": "ff520406c02ed3edab396ab3355c5b3f"
+ },
+ "proposal_1_supplement": {
+  "file": "/workspace/投稿稿件_Frontiers英文稿_补充材料.docx",
+  "location": "immediately after S3.18 result paragraph, before S3.20 (existing S-numbering left intact)",
+  "inserted_heading": "Post-submission protein-layer, maternal-directionality and mediation closure (R71, R16b, R72, R76)",
+  "content": "NUDT5 deCODE full-region pQTL negative closure (536 SNPs, PP.H4=0.035, H3=0.504; does not overturn main-text transcript-layer 0.931), same-source subset-selection control (0.035 -> 0.951), R16b maternal directionality (7/9, nominal 4/4 p=6.43e-4, EGG rho=+0.952 vs fetal 1/10 rho=-0.794), R72 MVMR-BMI (EGG direct beta=+0.0696 p=3.07e-5, BMI cond F=3.04 weak instrument; Chinese BW p=0.434 Q_p=7.8e-6), mediation directionality (FPG rho=+0.809, HbA1c rho=+0.900, BMI rho=-0.082), within-framework non-independence caveat, and Zenodo v5 / GitHub citation.",
+  "verified": true
+ },
+ "proposal_3_methods_paper": {
+  "file": "/workspace/方法学论文_英文投稿版.docx",
+  "location": "end of Section 6.3, immediately before '7 Conclusion'",
+  "inserted_heading": "Subset-selection inflation control (R76).",
+  "content": "Same-source empirical demonstration that lead-centred subset restriction inflates PP.H4 27-fold (0.035 -> 0.951; 0.661 at p12=1e-6) while pQTL-side restriction raises it only to 0.058-0.071; grading-stage rule (Section 4.6) that only full paired-region coloc with signal-presence check may raise a molecular-layer grade; rejection of R64c GLIS3 CS-intersection artifact; clarification that coloc.abf P-value mode ignores LD and ancestry-LD claims require susie_rss.",
+  "verified": true
+ },
+ "unchanged": [
+  "Main manuscript /workspace/投稿稿件_Frontiers英文稿_压缩投稿版.docx (finalised md5 7ac21c2f3b355fa4388a01d94f15f64c, no core numbers altered)",
+  "Cover letter and figure package"
+ ],
+ "registration": ["results/R76_same_source_subset_inflation.json", "results/R77_manuscript_methods_landing.json"]
+}

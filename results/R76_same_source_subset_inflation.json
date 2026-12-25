@@ -1,0 +1,29 @@
+{
+ "round": "R76",
+ "date": "2026-12-25",
+ "title": "Same-source window / credible-set subset-selection inflation control for NUDT5 (proposal 3 executed)",
+ "provenance": {
+  "derived_file": "results/r76_NUDT5_decode_region_extract.tsv",
+  "size_bytes": 2814811,
+  "md5": "bbf6421523048630d30f05610578db44",
+  "variants": 25429,
+  "window": "chr10:11,165,328-13,196,127 (GRCh38, NUDT5 +/-1Mb)",
+  "source_raw": "deCODE Ferkingstad 2021 17761_2_NUDT5_NUDT5.txt.gz (953206832 bytes, md5 010d94ea68d333758348ad2c5f166cc0, gzip PASS, stayed on user's local PC)",
+  "gdm_side": "gwas_regions/NUDT5.tsv (Gu 2025 discovery, N=79869, 1171 variants, chr10:12,160,867-12,360,467)"
+ },
+ "design": "Both traits and all priors fixed (coloc.abf P-value mode, p1=p2=1e-4, p12 in {1e-6,1e-5,1e-4}, N_gwas=79869, s=12024/79869, N_pqtl=35378); only the SNP selection / window rule varies. Identical rsid join, complement-aware allele alignment and palindrome exclusion (deCODE MAF 0.42-0.58) across all six windows.",
+ "windows_at_p12_1e5": {
+  "W0_decode_full_2mb": {"n": 536, "PP_H2": 0.4611, "PP_H3": 0.5036, "PP_H4": 0.0353},
+  "W1_discovery_pm100kb": {"n": 536, "PP_H2": 0.4611, "PP_H3": 0.5036, "PP_H4": 0.0353},
+  "W2_pqtl_p_lt_1e6": {"n": 37, "PP_H2": 0.7520, "PP_H3": 0.1904, "PP_H4": 0.0576},
+  "W3_pqtl_lead_pm50kb": {"n": 103, "PP_H2": 0.8377, "PP_H3": 0.0982, "PP_H4": 0.0641},
+  "W4_gdm_lead_pm50kb": {"n": 262, "PP_H2": 0.0250, "PP_H3": 0.0233, "PP_H4": 0.9512},
+  "W5_pqtl_top1pct": {"n": 17, "PP_H2": 0.9272, "PP_H3": 0.0018, "PP_H4": 0.0710}
+ },
+ "prior_sensitivity_of_W4": {"p12=1e-6": 0.6608, "p12=1e-5": 0.9512, "p12=1e-4": 0.9949},
+ "key_finding": "Restricting only the GDM side to its own lead +/-50 kb (a credible-set-style subset rule) inflates PP.H4 from 0.0353 to 0.9512 (27-fold) under identical data and priors, reversing the biological conclusion from distinct pQTL/GDM causal peaks (H3-dominant) to near-certain colocalization. Restricting the pQTL side instead (W2/W3/W5) raises H4 only modestly to 0.058-0.071 and keeps H2 dominant.",
+ "mechanism": "deCODE NUDT5 pQTL peak (rs7099650/rs2399786/rs876089/rs1996999 at chr10:12,159,177-12,176,386, p~7e-19) and discovery GDM peak (rs10795945/rs4747971 at chr10:12,260,608-12,261,372, p~2e-6) are ~85-100 kb apart. A GDM-lead-centred window truncates the pQTL peak (residual min pQTL p in W4 = 1.8e-8), so the remaining ABF is dominated by the GDM signal and H4 is spuriously inflated.",
+ "critical_data_boundary": "W0 and W1 are identical (536 SNPs) because rsid joining onto the 1171 discovery-variant GDM region already confines positions to chr10:12,160,867-12,360,467, fully inside the +/-100 kb bounds. Therefore this is NOT a 2-Mb-wide two-sided control; it is a clean same-source control over subset-selection rules within the paired region. Stated explicitly to avoid overclaiming.",
+ "implication": "First direct numerical demonstration within this project that credible-set / lead-centred subset selection can manufacture a high PP.H4: it operationalises the R64b methodological warning with real numbers and shows why the R64c GLIS3 CS-intersection H4=0.9996 artifact must be rejected. Does NOT alter the manuscript's NUDT5 H4=0.931 (eQTLGen transcript layer) or the R71 protein-layer negative conclusion (full paired region, H4=0.035).",
+ "files": ["results/r76_NUDT5_decode_region_extract.tsv", "results/r76_window_coloc.csv", "results/r76_window_summary.json", "scripts/r76_window_contrast.py", "scripts/r76_window_coloc.R"]
+}
