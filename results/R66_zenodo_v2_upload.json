@@ -1,0 +1,19 @@
+{
+ "round": "R66",
+ "date": "2026-12-25",
+ "scope": "Zenodo version v2 uploaded and published by agent via new InvenioRDM API, using the still-unrevoked R63 token (user-authorized); token-adjacent temp files deleted from sandbox afterwards, user reminded to revoke",
+ "record": {
+  "version_doi": "10.5281/zenodo.25613480 (v2)",
+  "concept_doi": "10.5281/zenodo.25612117 (unchanged)",
+  "record_url": "https://zenodo.org/records/25613480",
+  "title": "GDM evidence-boundary study: complete round-by-round audit registry (R11-R65), analysis scripts and derived tables",
+  "description_fix": "(R11-R64) wording corrected to (R11-R65) as registered in R65 open_item",
+  "license": "cc-by-4.0 (verified on rendered page; metadata field license.id)",
+  "creators": "Tian Jinhua / Li Hongming / He Songming (verified)",
+  "files": 18,
+  "files_added_vs_v1": ["audit_registry_R63_R65.zip (R63/R64/R65 jsons)", "r64c_susie_fixed_results.csv", "r64c_sign_concordance.csv", "r64b_decode_my5c_nudt5_hits.json", "aligned2_{CDKAL1,GLIS3,KCNJ11,MYO5C,NUDT5}.tsv", "r64c_refetch.py", "r64c_susie_fix.R"],
+  "files_carried": ["4 audit_registry zips (checksums verified vs v1)", "derived_tables.zip", "scripts.zip", "README.md refreshed to R65 state as README_v2.md"],
+  "upload_md5_verification": "every file's server-side commit checksum compared to local md5, all OK"
+ },
+ "api_notes": "legacy /api/deposits removed (404) - Zenodo now InvenioRDM; new-version flow: POST /api/records/{id}/versions -> POST /records/{draft}/draft/files with ARRAY body -> PUT .../content (-T, http1.1) -> POST commit -> PUT draft metadata (RDM schema: person_or_org creators, resource_type {id:dataset}, rights[{id}]) -> POST actions/publish; post-publish metadata edit via new draft on published record. Traps registered: legacy 'rights' view vs RDM 'license.id'; a failed PUT poisons the file key (README.md permanently 'File upload transfer failed', worked as README_v2.md); 504s during uploads need retry loops"
+}

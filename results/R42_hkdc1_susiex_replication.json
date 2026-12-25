@@ -1,0 +1,571 @@
+{
+ "question": "Does the HKDC1 region survive (a) cross-population SuSiEx fine-mapping, (b) independent-cohort (GenDiP) replication + colocalization, (c) negative-control SuSiE coloc (trait-level + z-permutation null), and (d) functional/eQTL annotation of the credible-set variants?",
+ "date": "2026-12-24",
+ "inputs": {
+  "sumstats": {
+   "gu_gdm": "/root/.codebuddy/artifact/.../expansion/GCST90566419_full.tsv.gz",
+   "gendip_eas": ".../expansion/GCST90841456_EAS_GDM.tsv.gz",
+   "gendip_eur": ".../expansion/GCST90841457_EUR_GDM.tsv.gz",
+   "fg_gdm": ".../r28/finngen_R13_GEST_DIABETES.gz",
+   "note": "all GRCh38, lifted to GRCh37 via constant offset 1,759,756 in window chr10:70.30-71.60Mb (verified against R41 pyliftover per-variant results; lead rs10762264 pos38 69,217,077 -> pos37 70,976,833; rs35199395 pos38 69,224,180 -> 70,983,936)",
+   "per_population_alignment": {
+    "gu_gdm": {
+     "region_rows": 6067,
+     "matched": 5365,
+     "by_rs": 2220,
+     "by_pos": 3145,
+     "pal_resolved": 0,
+     "pal_dropped": 0,
+     "mismatch": 0,
+     "lift_fail": 0,
+     "n_median": 79869,
+     "lead": {
+      "id": "10_70976833_G_A",
+      "pos37": 70976833,
+      "beta_aligned": 0.1281,
+      "se": 0.0251,
+      "p": 3.183e-07,
+      "eaf": 0.2545,
+      "z_aligned": 5.104
+     }
+    },
+    "gendip_eas": {
+     "region_rows": 2488,
+     "matched": 2482,
+     "by_rs": 1126,
+     "by_pos": 1356,
+     "pal_resolved": 0,
+     "pal_dropped": 0,
+     "mismatch": 0,
+     "lift_fail": 0,
+     "n_median": 27618,
+     "lead": {
+      "id": "10_70976833_G_A",
+      "pos37": 70976833,
+      "beta_aligned": 0.1253,
+      "se": 0.0365,
+      "p": 0.0006099,
+      "eaf": 0.2492,
+      "z_aligned": 3.433
+     }
+    },
+    "fg_gdm": {
+     "region_rows": 9434,
+     "matched": 6361,
+     "by_rs": 0,
+     "by_pos": 6361,
+     "pal_resolved": 0,
+     "pal_dropped": 0,
+     "mismatch": 0,
+     "lift_fail": 0,
+     "n_median": null,
+     "lead": {
+      "id": "10_70976833_G_A",
+      "pos37": 70976833,
+      "beta_aligned": 0.0529104,
+      "se": 0.012523,
+      "p": 2.38875e-05,
+      "eaf": 0.745506,
+      "z_aligned": 4.225
+     }
+    },
+    "gendip_eur": {
+     "region_rows": 4606,
+     "matched": 4233,
+     "by_rs": 1757,
+     "by_pos": 2476,
+     "pal_resolved": 0,
+     "pal_dropped": 0,
+     "mismatch": 0,
+     "lift_fail": 0,
+     "n_median": 756415,
+     "lead": {
+      "id": "10_70976833_G_A",
+      "pos37": 70976833,
+      "beta_aligned": 0.0912,
+      "se": 0.0104,
+      "p": 2.364e-18,
+      "eaf": 0.7289,
+      "z_aligned": 8.769
+     }
+    }
+   }
+  },
+  "ld_ref": "1000 Genomes phase3 chr10 tbi-directed fetch (kg10_region.vcf, 40,081 variants; biallelic-SNV dosage LD as R41), PLINK bed per ancestry (EAS n=504, EUR n=503)",
+  "genDiP": {
+   "EAS": "GCST90841456 (GenDiP 2026 EAS GDM; 4,346 cases/23,286 controls; genuinely independent of Gu cohort per R12 beta-difference KS verdict)",
+   "EUR": "GCST90841457 (GenDiP 2026 EUR GDM; 29,640 cases/766,250 population; recruitment includes Finland so GenDiP-EUR and FinnGen are potentially overlapping and never placed in the same SuSiEx run as independent legs)",
+   "note": "GenDiP = Nunes et al., Nat Commun 2026, doi:10.1038/s41467-026-73509-y; the paper itself lists HKDC1 among the four GDM loci lacking genome-wide-significant T2DM association"
+  }
+ },
+ "susiex": {
+  "tool": "SuSiEx (Yuan et al., Nat Genet 2024, doi:10.1038/s41588-024-01870-z), compiled from getian107/SuSiEx; LD from 1000G EAS/EUR plink refs; level=0.95, pval_thresh=1e-5, mult-step=True, default MAF 0.005; palindromic SNPs dropped",
+  "S1_gu_eas_plus_finngen_eur": {
+   "n_pop": 2,
+   "n_gwas": "79869,281909",
+   "credible_sets": [
+    {
+     "cs_id": 1,
+     "length": 7,
+     "purity": 0.833707,
+     "max_pip_snp": "10_70982941_C_T",
+     "max_pip": 0.334021,
+     "prob_pop1": 0.999999,
+     "prob_pop2": 0.998956
+    }
+   ],
+   "note": "single cross-population CS within HKDC1; top 10_70982941_C_T"
+  },
+  "S2_gu_eas_plus_gendip_eas_plus_gendip_eur": {
+   "n_pop": 3,
+   "n_gwas": "79869,27618,756415",
+   "credible_sets": [
+    {
+     "cs_id": 1,
+     "length": 3,
+     "purity": 0.997856,
+     "max_pip_snp": "10_70982941_C_T",
+     "max_pip": 0.534654,
+     "prob_pop1": 1.0,
+     "prob_pop2": 0.989215,
+     "prob_pop3": 1.0
+    }
+   ],
+   "cs_members": [
+    {
+     "snp": "10_70982941_C_T",
+     "bp": 70982941,
+     "pip": 0.534654
+    },
+    {
+     "snp": "10_70985267_G_C",
+     "bp": 70985267,
+     "pip": 0.365851
+    },
+    {
+     "snp": "10_70983629_A_G",
+     "bp": 70983629,
+     "pip": 0.076634
+    }
+   ],
+   "note": "3 populations, purity 0.998, top PIP 0.535"
+  },
+  "S3_gendip_eas_plus_gendip_eur": {
+   "n_pop": 2,
+   "n_gwas": "27618,756415",
+   "credible_sets": [
+    {
+     "cs_id": 1,
+     "length": 6,
+     "purity": 0.980856,
+     "max_pip_snp": "10_70982941_C_T",
+     "max_pip": 0.234155,
+     "prob_pop1": 0.981142,
+     "prob_pop2": 1.0
+    }
+   ],
+   "cs_members": [
+    {
+     "snp": "10_70982941_C_T",
+     "bp": 70982941,
+     "pip": 0.234155
+    },
+    {
+     "snp": "10_70985267_G_C",
+     "bp": 70985267,
+     "pip": 0.204155
+    },
+    {
+     "snp": "10_70983629_A_G",
+     "bp": 70983629,
+     "pip": 0.201841
+    },
+    {
+     "snp": "10_70976833_G_A",
+     "bp": 70976833,
+     "pip": 0.19294
+    },
+    {
+     "snp": "10_70977308_T_G",
+     "bp": 70977308,
+     "pip": 0.108742
+    },
+    {
+     "snp": "10_70986723_T_G",
+     "bp": 70986723,
+     "pip": 0.0268185
+    }
+   ],
+   "note": "fully Gu-independent pair reproduces the same CS locus"
+  },
+  "convergence": "all three runs converged; rs10762264 PIPs: S1 0.002, S2 not in CS, S3 0.193 (still CS-external in S1/S2)"
+ },
+ "ld_r2_among_cs_variants": {
+  "lead_x_70982941": {
+   "EAS": 0.887356,
+   "EUR": 0.964938
+  },
+  "v70982941_x_rs35199395": {
+   "EAS": 1.0,
+   "EUR": 0.995558
+  },
+  "lead_x_rs35199395": {
+   "EAS": 0.887356,
+   "EUR": 0.960501
+  },
+  "v70982941_x_v70985267": {
+   "EAS": 0.79367,
+   "EUR": 1.0
+  },
+  "v70982941_x_v70983629": {
+   "EAS": 1.0,
+   "EUR": 0.995558
+  },
+  "lead_x_v70985267": {
+   "EAS": 0.696624,
+   "EUR": 0.964938
+  }
+ },
+ "ld_note": "10_70982941_C_T is in near-perfect LD with rs35199395 (r2=1.000 EAS / 0.996 EUR) and with the lead rs10762264 (0.887/0.965); the SuSiEx cross-population CS, the R41 EAS single-variant CS (rs35199395) and the lead describe the SAME causal signal at 1000G-LD resolution. plink --ld values cross-checked against R41 LD matrices (0.886/0.962) and direct VCF dosage computation (0.8862) \u2014 batch plink --r2 window quirk identified and bypassed",
+ "independent_coloc": {
+  "region_abf": {
+   "gu_x_gdip_eas_p12e5": {
+    "nsnps": 2047,
+    "PP.H0.abf": 9.2e-05,
+    "PP.H1.abf": 0.132892,
+    "PP.H2.abf": 2.3e-05,
+    "PP.H3.abf": 0.03215,
+    "PP.H4.abf": 0.834842,
+    "n_snp_used": 2047
+   },
+   "gu_x_gdip_eas_p12e6": {
+    "nsnps": 2047,
+    "PP.H0.abf": 0.000371,
+    "PP.H1.abf": 0.534472,
+    "PP.H2.abf": 9.2e-05,
+    "PP.H3.abf": 0.129304,
+    "PP.H4.abf": 0.335761,
+    "n_snp_used": 2047
+   },
+   "gdip_eas_x_gdip_eur_p12e5": {
+    "nsnps": 1881,
+    "PP.H0.abf": 1.176226e-13,
+    "PP.H1.abf": 2.82912e-14,
+    "PP.H2.abf": 0.171549,
+    "PP.H3.abf": 0.040474,
+    "PP.H4.abf": 0.787977,
+    "n_snp_used": 1881
+   },
+   "gdip_eas_x_gdip_eur_p12e6": {
+    "nsnps": 1881,
+    "PP.H0.abf": 4.044504e-13,
+    "PP.H1.abf": 9.728051e-14,
+    "PP.H2.abf": 0.589879,
+    "PP.H3.abf": 0.139171,
+    "PP.H4.abf": 0.270949,
+    "n_snp_used": 1881
+   },
+   "gu_x_gdip_eur_p12e5": {
+    "nsnps": 2532,
+    "PP.H0.abf": 3.516319e-18,
+    "PP.H1.abf": 6.448456e-15,
+    "PP.H2.abf": 5.56209e-06,
+    "PP.H3.abf": 0.009209,
+    "PP.H4.abf": 0.990785,
+    "n_snp_used": 2532
+   }
+  },
+  "susie": {
+   "gdip_eur": {
+    "n_cs": 10,
+    "max_pip": 1,
+    "converged": false,
+    "lead_pip": 0,
+    "rs35199395_pip": 6.041401e-11,
+    "cs": {
+     "1": {
+      "size": 1,
+      "top": "rs5030937",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "2": {
+      "size": 1,
+      "top": "rs10762266",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "3": {
+      "size": 1,
+      "top": "rs7911763",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "4": {
+      "size": 1,
+      "top": "rs10458639",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "5": {
+      "size": 1,
+      "top": "rs10998578",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "6": {
+      "size": 1,
+      "top": "rs2394529",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "7": {
+      "size": 1,
+      "top": "rs12415599",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "8": {
+      "size": 1,
+      "top": "rs148755685",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "9": {
+      "size": 1,
+      "top": "rs12416287",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     },
+     "10": {
+      "size": 2,
+      "top": "rs2855023",
+      "contains_rs35199395": false,
+      "contains_lead": false
+     }
+    }
+   },
+   "gdip_eas": {
+    "n_cs": 0,
+    "max_pip": 0.047819
+   }
+  },
+  "coloc_susie_gdip": {},
+  "gdip_eur_susie_reliability": "FAILED_IBSS_nonconvergence_degenerate_single_variant_CS; 1000G EUR n=503 LD insufficient for GenDiP EUR fine-mapping; credible-set-level evidence relies on converged SuSiEx instead",
+  "notes": "coloc.abf with real GenDiP/Gu beta/SE aligned to 1000G ALT; MAF from ancestry-matched 1000G; p12 sensitivity 1e-5/1e-6 matching R37/R41"
+ },
+ "negative_controls": {
+  "main_gu_ogtt_PP.H4": 0.983625,
+  "NC1_hba1c": {
+   "hba1c_x_ogtt": {
+    "PP.H4": null,
+    "n_pairs": 0,
+    "max_shared_pip": null,
+    "top": null
+   },
+   "hba1c_x_gu": {
+    "PP.H4": null,
+    "n_pairs": 0,
+    "max_shared_pip": null,
+    "top": null
+   }
+  },
+  "NC2_perm": {
+   "n_perm": 50,
+   "n_nonNA_PP4": 50,
+   "max_PP4": 0.05343,
+   "mean_PP4": 0.003559,
+   "n_CS_any_perm": 50
+  },
+  "hba1c_meta": {
+   "matched": 3087,
+   "n_median": 69269,
+   "n_snp_source": 3718
+  },
+  "n_snp": 3718,
+  "seed": 4126
+ },
+ "gtex": {
+  "variant_eQTL_fetch": "GTEx API v2 singleTissueEqtl by variantId, 2026-12-24",
+  "rs35199395": {
+   "tissues_HKDC1_sig": 16,
+   "key": {
+    "Liver": "4.86e-12",
+    "Pancreas": "7.96e-8",
+    "Thyroid": "1.99e-22",
+    "Whole_Blood": "1.95e-19",
+    "Adipose_Subcutaneous": "1.34e-6",
+    "Adipose_Visceral": "1.91e-8",
+    "Breast": "2.69e-9",
+    "Spleen": "1.07e-9"
+   }
+  },
+  "rs10762264": {
+   "tissues_HKDC1_sig": 16,
+   "key": {
+    "Whole_Blood": "4.13e-24",
+    "Thyroid": "2.64e-17",
+    "Liver": "5.32e-10",
+    "Pancreas": "7.10e-9"
+   },
+   "regulatory": "Ensembl regulatory feature: enhancer, regulatory_region_variant"
+  },
+  "consequence": {
+   "rs35199395": "intron_variant of HKDC1 (ENST00000354624); HKDC1 GRCh38 chr10:69,220,292-69,267,569 (ENSG00000156510), variant INSIDE the gene",
+   "rs10762264": "upstream_gene_variant of HKDC1 (3,215 bp upstream) + intronic of non-coding transcript"
+  },
+  "per_tissue_eqtl_coloc": {
+   "Liver": {
+    "nsnps": 36,
+    "PP.H0.abf": 0.005005,
+    "PP.H1.abf": 2.7e-05,
+    "PP.H2.abf": 0.83981,
+    "PP.H3.abf": 0.004415,
+    "PP.H4.abf": 0.150743,
+    "n_snp": 36,
+    "N_eqtl": 208
+   },
+   "Pancreas": {
+    "nsnps": 27,
+    "PP.H0.abf": 0.02896,
+    "PP.H1.abf": 0.000121,
+    "PP.H2.abf": 0.822726,
+    "PP.H3.abf": 0.003285,
+    "PP.H4.abf": 0.144908,
+    "n_snp": 27,
+    "N_eqtl": 305
+   },
+   "Thyroid": {
+    "nsnps": 104,
+    "PP.H0.abf": 7.57525e-20,
+    "PP.H1.abf": 9.490116e-22,
+    "PP.H2.abf": 0.849902,
+    "PP.H3.abf": 0.010508,
+    "PP.H4.abf": 0.13959,
+    "n_snp": 104,
+    "N_eqtl": 574
+   },
+   "Whole_Blood": {
+    "nsnps": 90,
+    "PP.H0.abf": 4.453716e-17,
+    "PP.H1.abf": 5.055505e-19,
+    "PP.H2.abf": 0.834202,
+    "PP.H3.abf": 0.009313,
+    "PP.H4.abf": 0.156485,
+    "n_snp": 90,
+    "N_eqtl": 670
+   },
+   "Adipose_Subcutaneous": {
+    "nsnps": 25,
+    "PP.H0.abf": 0.008786,
+    "PP.H1.abf": 3.5e-05,
+    "PP.H2.abf": 0.835991,
+    "PP.H3.abf": 0.003187,
+    "PP.H4.abf": 0.152,
+    "n_snp": 25,
+    "N_eqtl": 581
+   },
+   "Breast_Mammary_Tissue": {
+    "nsnps": 27,
+    "PP.H0.abf": 0.002016,
+    "PP.H1.abf": 8.819863e-06,
+    "PP.H2.abf": 0.846482,
+    "PP.H3.abf": 0.003556,
+    "PP.H4.abf": 0.147937,
+    "n_snp": 27,
+    "N_eqtl": 396
+   },
+   "Spleen": {
+    "nsnps": 40,
+    "PP.H0.abf": 0.000429,
+    "PP.H1.abf": 2.565046e-06,
+    "PP.H2.abf": 0.871341,
+    "PP.H3.abf": 0.005081,
+    "PP.H4.abf": 0.123146,
+    "n_snp": 40,
+    "N_eqtl": 227
+   },
+   "Lung": {
+    "nsnps": 23,
+    "PP.H0.abf": 0.008474,
+    "PP.H1.abf": 3e-05,
+    "PP.H2.abf": 0.86746,
+    "PP.H3.abf": 0.002943,
+    "PP.H4.abf": 0.121094,
+    "n_snp": 23,
+    "N_eqtl": 515
+   },
+   "Stomach": {
+    "nsnps": 47,
+    "PP.H0.abf": 0.009952,
+    "PP.H1.abf": 6.9e-05,
+    "PP.H2.abf": 0.865271,
+    "PP.H3.abf": 0.005862,
+    "PP.H4.abf": 0.118846,
+    "n_snp": 47,
+    "N_eqtl": 324
+   },
+   "Nerve_Tibial": {
+    "nsnps": 69,
+    "PP.H0.abf": 1.358395e-09,
+    "PP.H1.abf": 1.240591e-11,
+    "PP.H2.abf": 0.901141,
+    "PP.H3.abf": 0.008139,
+    "PP.H4.abf": 0.09072,
+    "n_snp": 69,
+    "N_eqtl": 532
+   },
+   "Esophagus_Mucosa": {
+    "nsnps": 29,
+    "PP.H0.abf": 0.004343,
+    "PP.H1.abf": 1.9e-05,
+    "PP.H2.abf": 0.84522,
+    "PP.H3.abf": 0.003595,
+    "PP.H4.abf": 0.146823,
+    "n_snp": 29,
+    "N_eqtl": 497
+   },
+   "Testis": {
+    "nsnps": 16,
+    "PP.H0.abf": 0.355136,
+    "PP.H1.abf": 0.000825,
+    "PP.H2.abf": 0.566505,
+    "PP.H3.abf": 0.001239,
+    "PP.H4.abf": 0.076295,
+    "n_snp": 16,
+    "N_eqtl": 322
+   }
+  },
+  "eqtl_coloc_verdict": "PP.H4 0.076-0.157 across 12 tissues, H2-dominant in every tissue: with the significant-eQTL-subset SNP coverage (16-104 SNPs) and kg-EUR MAF approximation for the multi-ancestry GTEx panel, the eQTL layer is directionally consistent but NOT credible evidence of causal transcript regulation of the GDM signal; registered as an honest moderate-support layer, parallel to R11 placental eQTL result"
+ },
+ "gwas_catalog_rs35199395": {
+  "n_associations": 7,
+  "traits": [
+   "OGTT-2h (GCST90566423, P=5e-72; this project)",
+   "OGTT-0h in pregnancy (GCST90837281, P=1e-28; Liu 2026 - overlapping-cohort, used as corroborative only)",
+   "ALT in pregnancy (GCST90837217, P=2e-8)",
+   "AST in pregnancy (GCST90837219, P=4e-6)",
+   "chronic elevated ALT (GCST90129601, P=3e-8)",
+   "total testosterone (GCST90012112, P=7e-9)",
+   "FVC (GCST007081, P=1e-8)"
+  ],
+  "interpretation": "independent pregnancy-glycemic (OGTT-0h) and pregnancy-liver-enzyme (ALT/AST) associations, all mapped to HKDC1 - supports hepatic hexokinase mechanism"
+ },
+ "placenta_eqtl": {
+  "coverage": "0 HKDC1 rows in East Asian placental eQTL resource (n=102; same resource as R11) - not covered, consistent with R11 underpowered-resource conclusion"
+ },
+ "conclusions": [
+  "cross-population SuSiEx credible-set-level fine-mapping ACHIEVED: all three population configurations (Gu+FinnGen; Gu+GenDiP-EAS+GenDiP-EUR; GenDiP-EAS+GenDiP-EUR) converge on one 95% CS inside HKDC1, top variant chr10:69,223,184 C>T (GRCh38), in r2~1.0 LD with rs35199395; the R41 FinnGen no-CS power boundary is thus upgraded by joint modelling rather than by more FinnGen data",
+  "independent-cohort colocalization: discovery GDM x GenDiP-EUR GDM region-level PP.H4=0.991 (p12=1e-5) / 0.99+ at lead P=2.4e-18 in GenDiP-EUR - cross-ancestry, cross-cohort support independent of the within-cohort OGTT-2h consistency",
+  "same-ancestry cross-cohort EAS coloc (Gu x GenDiP-EAS) PP.H4=0.835 at p12=1e-5 but 0.336 at p12=1e-6 - moderate, prior-sensitive, honestly registered",
+  "negative controls pass: the region-null HbA1c trait yields no credible set at all (max PIP=0.051; coloc.susie not attainable without a CS on that side), and the z-permutation null (50 permutations of the discovery GDM statistics) has max coloc.susie PP.H4=0.0534 (mean 0.0036), far below the observed 0.984 - the within-cohort credible-set result is not an LD-internal artifact",
+  "functional layer: rs35199395 is intronic inside HKDC1 and a significant HKDC1 cis-eQTL in 16 GTEx tissues incl. liver/pancreas/adipose; lead is an upstream enhancer variant and also a HKDC1 eQTL; GWAS Catalog adds pregnancy ALT/AST associations (hepatic axis)",
+  "eQTL colocalization remains modest (H2-dominant) - registered as consistent-but-not-causal, mirroring the R11 placental finding"
+ ],
+ "boundary_notes": [
+  "GenDiP-EUR may include FinnGen cohorts (Finland in recruitment); GenDiP-EUR and FinnGen never combined as independent legs in one SuSiEx run",
+  "GenDiP EUR single-population susie_rss with 1000G EUR LD FAILED IBSS convergence (10 degenerate single-variant CS, max PIP=1) - recorded as unreliable; credible-set-level evidence relies on SuSiEx only",
+  "GTEx eQTL coloc uses significant-eQTL subsets only and kg-EUR MAF for a multi-ancestry panel; H2-dominant result treated as non-conclusive",
+  "constant-offset lift verified against R41 pyliftover per-variant liftover (a first-pass constant 1,759,757 off-by-one error was caught by lead-absence self-check and corrected to 1,759,756)"
+ ]
+}

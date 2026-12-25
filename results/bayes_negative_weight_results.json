@@ -1,0 +1,49 @@
+{
+ "genes": [
+  "CDKAL1",
+  "DGKB",
+  "FOXA2",
+  "GLIS3",
+  "KCNJ11",
+  "MTNR1B",
+  "MYO5C",
+  "NUDT5",
+  "PCSK1",
+  "SLC30A8"
+ ],
+ "n_iter": 200000,
+ "n_keep": 18000,
+ "accept_rate": 0.347,
+ "lambda_post": {
+  "mean": 0.085,
+  "median": 0.0678,
+  "q025": 0.0032,
+  "q975": 0.2729
+ },
+ "P_top4": {
+  "CDKAL1": 1.0,
+  "DGKB": 0.0,
+  "FOXA2": 0.0,
+  "GLIS3": 0.0,
+  "KCNJ11": 1.0,
+  "MTNR1B": 1.0,
+  "MYO5C": 0.0,
+  "NUDT5": 0.0,
+  "PCSK1": 0.0,
+  "SLC30A8": 1.0
+ },
+ "mean_rank": {
+  "CDKAL1": 1.0,
+  "DGKB": 5.0,
+  "FOXA2": 7.0,
+  "GLIS3": 7.0,
+  "KCNJ11": 2.0,
+  "MTNR1B": 2.0,
+  "MYO5C": 9.0,
+  "NUDT5": 10.0,
+  "PCSK1": 5.0,
+  "SLC30A8": 2.0
+ },
+ "KCNJ11_mean_rank": 2.0,
+ "KCNJ11_P_top4": 1.0
+}

@@ -1,0 +1,73 @@
+{
+ "source": "GTEx v8 official single-tissue cis-eQTL significant variant-gene pairs (GTEx_Analysis_v8_eQTL.tar, 49 tissues, local exact variant_id scan)",
+ "note": "Portal v2 API re-run produced unreliable 200-with-empty responses during widespread 502/404 failure (R26_gtex_full_tissue.json marked INVALID); this local scan of the official release supersedes it. Only per-tissue significant eQTL pairs are in these files.",
+ "columns": [
+  "variant_id",
+  "gene_id",
+  "tss_distance",
+  "ma_samples",
+  "ma_count",
+  "maf",
+  "pval_nominal",
+  "slope",
+  "slope_se"
+ ],
+ "tissue_hits": {
+  "Thyroid": [
+   {
+    "variantId": "chr9_4290085_G_C_b38",
+    "geneId": "ENSG00000107249.21",
+    "geneSymbol": "GLIS3",
+    "tssDistance": -58307,
+    "maf": 0.412892,
+    "pval_nominal": 2.18593e-05,
+    "slope": -0.138536,
+    "slope_se": 0.0323276,
+    "rs_covers": [
+     "rs4237150"
+    ]
+   },
+   {
+    "variantId": "chr9_4290541_C_A_b38",
+    "geneId": "ENSG00000107249.21",
+    "geneSymbol": "GLIS3",
+    "tssDistance": -57851,
+    "maf": 0.41115,
+    "pval_nominal": 1.7729e-05,
+    "slope": -0.139687,
+    "slope_se": 0.0322349,
+    "rs_covers": [
+     "rs10116772"
+    ]
+   },
+   {
+    "variantId": "chr9_4290823_A_T_b38",
+    "geneId": "ENSG00000107249.21",
+    "geneSymbol": "GLIS3",
+    "tssDistance": -57569,
+    "maf": 0.41115,
+    "pval_nominal": 1.7729e-05,
+    "slope": -0.139687,
+    "slope_se": 0.0322349,
+    "rs_covers": [
+     "rs6476839"
+    ]
+   },
+   {
+    "variantId": "chr9_4292083_G_A_b38",
+    "geneId": "ENSG00000107249.21",
+    "geneSymbol": "GLIS3",
+    "tssDistance": -56309,
+    "maf": 0.407665,
+    "pval_nominal": 2.6173e-05,
+    "slope": -0.135911,
+    "slope_se": 0.0320266,
+    "rs_covers": [
+     "rs10758593"
+    ]
+   }
+  ]
+ },
+ "n_hits_total": 4,
+ "summary": "GLIS3: all 4 CS variants (rs10758593, rs6476839, rs4237150, rs10116772) are significant Thyroid eQTLs (P=1.8-2.6e-5, slope ~ -0.138 to -0.139 consistent direction; rs4237150 newly resolved - its R24 API queries had failed with 502). CDKAL1: 0/8 CS variants in any of 49 tissues significant eQTL - true tissue-wide negative confirmed against official files (not API)."
+}

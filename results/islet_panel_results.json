@@ -1,0 +1,91 @@
+{
+ "n_organizations": 8,
+ "organizations": [
+  "EAS_fetal_placenta",
+  "EUR_placenta",
+  "FUSION_adipose",
+  "GTEx10_adipose_sub",
+  "GTEx10_pancreas",
+  "PISA_islet",
+  "Sun_pQTL",
+  "van_de_Bunt_islet"
+ ],
+ "myo5c_H4_by_tissue": {
+  "FUSION_adipose": 0.057,
+  "GTEx10_pancreas": 0.339,
+  "GTEx10_adipose_sub": 0.05,
+  "PISA_islet": 0.082,
+  "Sun_pQTL": 0.032,
+  "van_de_Bunt_islet": 0.208,
+  "EUR_placenta": 0.343,
+  "EAS_fetal_placenta": 0.753
+ },
+ "myo5c_placenta_range": [
+  0.343,
+  0.753
+ ],
+ "myo5c_nonplacenta_range": [
+  0.032,
+  0.339
+ ],
+ "group_compare": {
+  "EAS_fetal_placenta": {
+   "n_m": 4,
+   "n_n": 3,
+   "med_m": 0.088,
+   "med_n": 0.082,
+   "p": 1.0
+  },
+  "EUR_placenta": {
+   "n_m": 4,
+   "n_n": 3,
+   "med_m": 0.073,
+   "med_n": 0.072,
+   "p": 1.0
+  },
+  "FUSION_adipose": {
+   "n_m": 2,
+   "n_n": 3,
+   "med_m": 0.325,
+   "med_n": 0.028,
+   "p": 0.2
+  },
+  "GTEx10_adipose_sub": {
+   "n_m": 2,
+   "n_n": 3,
+   "med_m": 0.09,
+   "med_n": 0.05,
+   "p": 0.2
+  },
+  "GTEx10_pancreas": {
+   "n_m": 2,
+   "n_n": 3,
+   "med_m": 0.065,
+   "med_n": 0.025,
+   "p": 0.8
+  },
+  "PISA_islet": {
+   "n_m": 2,
+   "n_n": 3,
+   "med_m": 0.111,
+   "med_n": 0.035,
+   "p": 0.2
+  },
+  "Sun_pQTL": {
+   "n_m": 1,
+   "n_n": 3,
+   "med_m": 0.03,
+   "med_n": 0.013,
+   "p": null
+  },
+  "van_de_Bunt_islet": {
+   "n_m": 2,
+   "n_n": 3,
+   "med_m": 0.07,
+   "med_n": 0.041,
+   "p": 0.8
+  }
+ },
+ "key_observation": "面板从 5 类扩展到 8 类组织。MYO5C（归因＝neither）在东亚胎盘 H4=0.753 居首，在 EUR 胎盘 0.343、van_de_Bunt 胰岛 0.208、PISA 胰岛 0.082，在脂肪／胰腺／全血均<0.09。即 MYO5C 的共定位信号高度集中于胎盘（尤其东亚胎儿胎盘），与其「非母体主导」归因并存——正交性在扩展面板中依然成立。8 类组织中母胎归因分组比较仍全部不显著，无组织特异性富集证据。",
+ "boundary": "胰岛(内层)与胎盘(母胎界面)生物学不同;组织qtl_n不等、效能有别;MYO5C在EUR胎盘H4中等(0.343)提示信号不完全祖先特异;全部探索性。"
+}

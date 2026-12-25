@@ -1,0 +1,31 @@
+{
+ "scope": "KCNJ11/SUR1 靶点磺脲类药物妊娠安全文献交叉（提示性，非GWAS衍生）",
+ "drugs": [
+  {
+   "drug": "Glyburide/Glibenclamide(格列本脲)",
+   "target": "KCNJ11/SUR1",
+   "fda_category": "C (historical; FDA phasing out letter categories)",
+   "gdm_status": "FDA not approved for GDM; ACOG 2013: insulin and oral meds equivalent efficacy, either first-line",
+   "lactation": "negligible transfer into breast milk; considered compatible with monitoring for infant hypoglycemia",
+   "source": "PMID 24720590; PMC2669004/PMID 19366943; NCBI NBK45282"
+  },
+  {
+   "drug": "Glimepiride(格列美脲)",
+   "target": "KCNJ11/SUR1",
+   "fda_category": "C (historical); TGA AU category C; US FDA currently not assigned",
+   "gdm_status": "use not recommended in pregnancy; animal fetotoxicity linked to maternal hypoglycemia; insulin recommended",
+   "lactation": "not recommended; excretion in human milk unknown; sulfonylureas excreted in animal milk",
+   "source": "drugs.com/pregnancy/glimepiride; rxdruglabels Amaryl label"
+  },
+  {
+   "drug": "Gliclazide(格列齐特)",
+   "target": "KCNJ11/SUR1",
+   "fda_category": "not assigned in sources retrieved",
+   "gdm_status": "contraindicated in pregnancy (中国药品说明书/腾讯医典)",
+   "lactation": "contraindicated during breastfeeding",
+   "source": "腾讯医典 格列齐特说明书"
+  }
+ ],
+ "key_boundary": "妊娠分级属药物层面（制剂/剂量/药代），不是 KCNJ11 基因或 lead 等位基因的效应；GWAS lead 只提示靶点关联，不能推断携带者用药风险；FDA 已逐步取消 A-B-C-D-X 字母分级；全部作提示性交叉，不作用药建议或因果结论。",
+ "link_to_manuscript": "KCNJ11是本课题top可信lead、母体主导、成药性高(10模态/15候选)且安全事件多(15项心血管)：靶点可成药但其磺脲类药物妊娠使用存在争议(C级/不推荐/禁用)，凸显\"高转化价值-需妊娠安全审慎\"的提示性结论。"
+}

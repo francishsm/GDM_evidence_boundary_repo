@@ -1,0 +1,34 @@
+{
+ "round": "R46",
+ "date": "2026-12-24",
+ "task": "Figures 13/14 insertion + author metadata finalization (user-provided)",
+ "actions": {
+  "figure13": {
+   "file": "/workspace/Figure13_HKDC1_evidence_chain.png",
+   "inserted_at": "end of Results 3.25, before heading 3.E",
+   "caption": "six-stage chain, numbers from registered R37-R44 jsons; r2=0.887 plink arbitration; r2=1.000/0.996 distinguishability statement; overlap flags kept"
+  },
+  "figure14": {
+   "file": "/workspace/Figure14_two_layer_negative_control.png",
+   "inserted_at": "end of Results 3.25, after Figure 13",
+   "caption": "Layer1: 50-permutation null (max 0.053, mean 0.004) vs observed 0.984; Layer2: six 1.3-Mb chr10 windows seed 4312, 0/31 per region, 0/180 permutations"
+  },
+  "authors_title_page": "Jinhua Tian, Hongming Li, Songming He* (co-first dagger note removed per user's single-first-author designation)",
+  "section7": "Authors: Jinhua Tian1, Hongming Li1, Songming He1; affiliation unchanged; correspondence email francishsm@qq.com, ORCID 0009-0000-0104-4433; author emails 773588394@qq.com / 373579750@qq.com",
+  "section8_CRediT": "already matched user-provided contributions; no change",
+  "section10_funding": "already 'Funding: None.' per user 'Funding: NO.'; no change",
+  "wordcount_line": "Figures: 10 -> 14"
+ },
+ "verification": {
+  "images_total": 14,
+  "captions_present": true,
+  "leftover_dagger": 0,
+  "superscripts": true,
+  "image_paragraph_centered": true,
+  "saved": true
+ },
+ "honest_notes": [
+  "Author order and single-first-author designation taken verbatim from user instruction 2026-12-24; equal-contribution footnote removed because user's message names one first author without co-first status",
+  "Word count value left untouched (was not user-requested and not recomputed)"
+ ]
+}

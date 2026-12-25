@@ -1,0 +1,47 @@
+{
+ "method": "coloc.abf v5.2.3; GWAS=GCST90566419 (cc,N=79869,s=12024/79869); QTL=EastAsian fetal placenta eQTL (quant,N=102); beta/SE mode; rsID+allele aligned",
+ "n_aligned": {
+  "GLIS3": 573,
+  "SLC30A8": 337,
+  "MTNR1B": 303,
+  "CDKAL1": 398,
+  "PCSK1": 314,
+  "NUDT5": 546,
+  "MYO5C": 298
+ },
+ "no_eqtl_genes": [
+  "PAX4",
+  "KCNJ11",
+  "DGKB",
+  "FOXA2"
+ ],
+ "H4_p12e5": {
+  "GLIS3": 0.0658,
+  "SLC30A8": 0.082,
+  "MTNR1B": 0.1053,
+  "CDKAL1": 0.4215,
+  "PCSK1": 0.0714,
+  "NUDT5": 0.0409,
+  "MYO5C": 0.7531
+ },
+ "H4_p12e6": {
+  "GLIS3": 0.007,
+  "SLC30A8": 0.0089,
+  "MTNR1B": 0.0116,
+  "CDKAL1": 0.0679,
+  "PCSK1": 0.0076,
+  "NUDT5": 0.0043,
+  "MYO5C": 0.2337
+ },
+ "H1_p12e5": {
+  "GLIS3": 0.8579,
+  "SLC30A8": 0.8889,
+  "MTNR1B": 0.8621,
+  "CDKAL1": 0.5015,
+  "PCSK1": 0.9037,
+  "NUDT5": 0.5627,
+  "MYO5C": 0.2051
+ },
+ "n_pass_H4_08": 0,
+ "interpretation": "MYO5C H4=0.753 (p12=1e-5) but drops to 0.234 at p12=1e-6 -> prior-sensitive, exploratory only; no gene passes H4>=0.8 in either prior. 4 genes have no placental eQTL rows."
+}

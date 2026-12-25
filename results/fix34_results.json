@@ -1,0 +1,57 @@
+{
+ "漏洞④_FinnGen排除GDM端点敏感性": {
+  "note": "GEST_DIABETES is flagged \"for exclusion\" in FinnGen official list; we remove it and re-test whether glycemic enrichment / maternal-fetal concentration conclusion is robust.",
+  "full": {
+   "n_gws": 21,
+   "gws_glycemic_incl_GDM": 20,
+   "binom_k_n_p": [
+    20,
+    21,
+    1.4293651161088017e-07
+   ],
+   "prior_glycemic": 0.4
+  },
+  "excluding_GDM": {
+   "n_gws": 16,
+   "gws_glycemic_excl_GDM": 15,
+   "binom_k_n_p": [
+    15,
+    16,
+    7.666089131388191e-07
+   ],
+   "prior_glycemic": 0.3333333333333333
+  },
+  "paired_excl_GDM": {
+   "n_pairs": 10,
+   "median_gly": 8.827554109198058,
+   "median_preg": 1.4226115754435855,
+   "wilcoxon_p": 0.001953125
+  }
+ },
+ "漏洞③_多重检验BH_FDR": {
+  "note": "BH-FDR across all 100 lead x endpoint tests; compare with per-test nominal P<5e-8 (GWS).",
+  "n_tests": 100,
+  "n_q05": 35,
+  "n_nominal_GWS": 21,
+  "n_significant_both": 21,
+  "q_by_class": {
+   "anthropometric": {
+    "n": 20,
+    "n_q05": 5
+   },
+   "glycemic": {
+    "n": 30,
+    "n_q05": 26
+   },
+   "glycemic_related": {
+    "n": 10,
+    "n_q05": 0
+   },
+   "pregnancy_vascular": {
+    "n": 40,
+    "n_q05": 4
+   }
+  }
+ },
+ "结论": "漏洞④：剔除被官方flag的GDM端点后，糖代谢端点仍主导GWS命中(15/16)，二项检验P=7.67e-07，故\"糖代谢信号集中、妊娠特异信号稀缺\"结论不依赖GDM端点本身。漏洞③：100次检验BH-FDR后仍显著者集中在糖代谢类，说明名义GWS命中并非普遍多重检验假象；但探索性端点扫描仍应标注为hypothesis-generating。"
+}

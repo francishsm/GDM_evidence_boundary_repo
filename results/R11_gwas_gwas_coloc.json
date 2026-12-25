@@ -1,0 +1,256 @@
+{
+ "数据源": "Gu2025 GCST90566419 (12,024 cases/67,845 controls) × Liu2026 GCST90837243 (11,670 cases/65,896 controls + 38,827 replication) 两个完全独立中国GDM GWAS",
+ "窗口": "每lead ±150kb，按rsID与effect_allele对齐",
+ "方法": "lead级固定效应IVW meta + Cochran Q/I²；区域R coloc.abf 5.2.3 (p12=1e-5,1e-6) 精确计算",
+ "n_loci": 11,
+ "n_H4_ge08_p12e5": 9,
+ "n_H4_ge08_p12e6": 7,
+ "rows": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "n_gu": 2175,
+   "n_liu": 1357,
+   "n_common": 1357,
+   "n_aligned": 1357,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": 0.18764,
+    "se_meta": 0.01614,
+    "Q": 0.021,
+    "p_Q": 0.8844,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.997027,
+    "H4_p12e6": 0.971041,
+    "H3_p12e5": 0.002973,
+    "max_SNP_PP_H4": 0.526863
+   }
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "n_gu": 1150,
+   "n_liu": 652,
+   "n_common": 652,
+   "n_aligned": 652,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": 0.34918,
+    "se_meta": 0.02797,
+    "Q": 0.091,
+    "p_Q": 0.7629,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.999603,
+    "H4_p12e6": 0.996045,
+    "H3_p12e5": 0.000397,
+    "max_SNP_PP_H4": 0.966036
+   }
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "n_gu": 1253,
+   "n_liu": 764,
+   "n_common": 764,
+   "n_aligned": 764,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": -0.18583,
+    "se_meta": 0.01936,
+    "Q": 0.006,
+    "p_Q": 0.9383,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.997866,
+    "H4_p12e6": 0.979062,
+    "H3_p12e5": 0.002134,
+    "max_SNP_PP_H4": 0.763223
+   }
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "n_gu": 1357,
+   "n_liu": 792,
+   "n_common": 792,
+   "n_aligned": 792,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": 0.04012,
+    "se_meta": 0.01349,
+    "Q": 0.033,
+    "p_Q": 0.8561,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.002947,
+    "H4_p12e6": 0.000296,
+    "H3_p12e5": 0.000998,
+    "max_SNP_PP_H4": 0.096478
+   }
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "n_gu": 1253,
+   "n_liu": 711,
+   "n_common": 711,
+   "n_aligned": 711,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": 0.4474,
+    "se_meta": 0.01731,
+    "Q": 0.004,
+    "p_Q": 0.9471,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.997836,
+    "H4_p12e6": 0.978773,
+    "H3_p12e5": 0.002164,
+    "max_SNP_PP_H4": 0.866717
+   }
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "n_gu": 1814,
+   "n_liu": 946,
+   "n_common": 946,
+   "n_aligned": 946,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": -0.07049,
+    "se_meta": 0.01526,
+    "Q": 0.023,
+    "p_Q": 0.8803,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.543117,
+    "H4_p12e6": 0.106245,
+    "H3_p12e5": 0.023585,
+    "max_SNP_PP_H4": 0.157698
+   }
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "n_gu": 1482,
+   "n_liu": 710,
+   "n_common": 710,
+   "n_aligned": 710,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": 0.25634,
+    "se_meta": 0.01286,
+    "Q": 0.078,
+    "p_Q": 0.7797,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.997046,
+    "H4_p12e6": 0.971228,
+    "H3_p12e5": 0.002954,
+    "max_SNP_PP_H4": 0.665017
+   }
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "n_gu": 1145,
+   "n_liu": 673,
+   "n_common": 673,
+   "n_aligned": 673,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": 0.0975,
+    "se_meta": 0.01286,
+    "Q": 0.391,
+    "p_Q": 0.5317,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.950963,
+    "H4_p12e6": 0.659782,
+    "H3_p12e5": 0.048994,
+    "max_SNP_PP_H4": 0.46646
+   }
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "n_gu": 1490,
+   "n_liu": 938,
+   "n_common": 938,
+   "n_aligned": 938,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": -0.16166,
+    "se_meta": 0.0172,
+    "Q": 0.14,
+    "p_Q": 0.708,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.987729,
+    "H4_p12e6": 0.889491,
+    "H3_p12e5": 0.012271,
+    "max_SNP_PP_H4": 0.712761
+   }
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "n_gu": 1699,
+   "n_liu": 1128,
+   "n_common": 1128,
+   "n_aligned": 1128,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": 0.09758,
+    "se_meta": 0.01643,
+    "Q": 0.03,
+    "p_Q": 0.8624,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.892619,
+    "H4_p12e6": 0.45393,
+    "H3_p12e5": 0.016534,
+    "max_SNP_PP_H4": 0.623228
+   }
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "n_gu": 1602,
+   "n_liu": 976,
+   "n_common": 976,
+   "n_aligned": 976,
+   "n_flip": 0,
+   "meta": {
+    "beta_meta": -0.22934,
+    "se_meta": 0.04545,
+    "Q": 0.146,
+    "p_Q": 0.7028,
+    "I2_pct": 0.0
+   },
+   "coloc_R": {
+    "H4_p12e5": 0.982736,
+    "H4_p12e6": 0.850575,
+    "H3_p12e5": 0.016565,
+    "max_SNP_PP_H4": 0.199341
+   }
+  }
+ ],
+ "边界": "GWAS-GWAS共定位检验两个队列是否共享因果变异(位点级独立复制)，不使用分子QTL，故不能单独指派因果基因；lead为标签SNP；coloc.abf为单因果近似。",
+ "n_meta_Q_ns": 11,
+ "解读": "在两个完全独立的中国GDM GWAS中，11/11 lead效应方向一致、固定效应meta后11/11异质性检验不显著(全部I²=0%)，区域coloc显示9/11位点在p12=1e-5下、7/11位点在p12=1e-6下H4≥0.8，即独立复制已从第十轮的'方向级'升级为'位点级共享因果变异'证据。KCNJ11与DGKB位点级共定位弱，是其效应量较小/效能有限的真实反映。",
+ "独立性质疑_and_downgrade_note": "CRITICAL DOWNGRADE (R11 independence audit + R37 45-lead extension): GCST90837243 is NOT independent of the discovery (same Shenzhen NIPT cohort framework, overlapping authorship; mean z-diff 0.251 over 11 leads and 45-lead extension confirms, Pearson r=0.984). The H4~1 colocalization below is the EXPECTED behaviour under sample overlap and must NOT be cited as independent replication. See R11_independence_audit.json and R37_liu45_redundancy.json."
+}

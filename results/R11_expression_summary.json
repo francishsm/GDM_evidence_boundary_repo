@@ -1,0 +1,190 @@
+{
+ "数据源": "Human Protein Atlas single-cell type RNA (nCPM, 54细胞类型, 2026-12-22) + GTEx v8 sample-level TPM (54组织, 中位TPM)",
+ "目的": "修复R4/⑧：以两个完全独立公开表达数据库，对11个lead基因做真实组织/细胞类型定量，绕开CELLxGENE S3超时",
+ "n_genes": 11,
+ "rows": [
+  {
+   "gene": "GLIS3",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 66.0,
+   "troph_rank": 37,
+   "islet_nCPM": 294.4,
+   "median_cell_nCPM": 151.2,
+   "pancreas_TPM": 3.387,
+   "adipose_sub_TPM": 3.168,
+   "uterus_TPM": 4.466,
+   "whole_blood_TPM": 0.034,
+   "top_cell": [
+    "Ductal cells",
+    1967.7
+   ]
+  },
+  {
+   "gene": "PAX4",
+   "n_cell_types": 53,
+   "trophoblast_nCPM": 0.4,
+   "troph_rank": 3,
+   "islet_nCPM": 0.1,
+   "median_cell_nCPM": 0.0,
+   "pancreas_TPM": 0.013,
+   "adipose_sub_TPM": 0.0,
+   "uterus_TPM": 0.0,
+   "whole_blood_TPM": 0.0,
+   "top_cell": [
+    "Enteroendocrine cells",
+    44.4
+   ]
+  },
+  {
+   "gene": "SLC30A8",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 0.1,
+   "troph_rank": 45,
+   "islet_nCPM": 684.0,
+   "median_cell_nCPM": 1.1,
+   "pancreas_TPM": 6.255,
+   "adipose_sub_TPM": 0.0,
+   "uterus_TPM": 0.22,
+   "whole_blood_TPM": 0.0,
+   "top_cell": [
+    "Pancreatic islet cells",
+    684.0
+   ]
+  },
+  {
+   "gene": "KCNJ11",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 0.1,
+   "troph_rank": 46,
+   "islet_nCPM": 21.0,
+   "median_cell_nCPM": 1.05,
+   "pancreas_TPM": 6.126,
+   "adipose_sub_TPM": 0.949,
+   "uterus_TPM": 1.067,
+   "whole_blood_TPM": 0.071,
+   "top_cell": [
+    "Myocytes",
+    38.8
+   ]
+  },
+  {
+   "gene": "MTNR1B",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 6.9,
+   "troph_rank": 1,
+   "islet_nCPM": 0.7,
+   "median_cell_nCPM": 0.0,
+   "pancreas_TPM": 0.0,
+   "adipose_sub_TPM": 0.0,
+   "uterus_TPM": 0.0,
+   "whole_blood_TPM": 0.0,
+   "top_cell": [
+    "Trophoblast cells",
+    6.9
+   ]
+  },
+  {
+   "gene": "DGKB",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 1.6,
+   "troph_rank": 34,
+   "islet_nCPM": 104.1,
+   "median_cell_nCPM": 2.95,
+   "pancreas_TPM": 0.042,
+   "adipose_sub_TPM": 0.151,
+   "uterus_TPM": 1.766,
+   "whole_blood_TPM": 0.0,
+   "top_cell": [
+    "Neuronal cells",
+    1638.4
+   ]
+  },
+  {
+   "gene": "CDKAL1",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 164.8,
+   "troph_rank": 43,
+   "islet_nCPM": 136.9,
+   "median_cell_nCPM": 268.6,
+   "pancreas_TPM": 2.675,
+   "adipose_sub_TPM": 7.45,
+   "uterus_TPM": 9.721,
+   "whole_blood_TPM": 1.534,
+   "top_cell": [
+    "Myocytes",
+    608.1
+   ]
+  },
+  {
+   "gene": "PCSK1",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 0.0,
+   "troph_rank": 50,
+   "islet_nCPM": 193.2,
+   "median_cell_nCPM": 1.85,
+   "pancreas_TPM": 2.016,
+   "adipose_sub_TPM": 1.43,
+   "uterus_TPM": 0.164,
+   "whole_blood_TPM": 0.008,
+   "top_cell": [
+    "Enteroendocrine cells",
+    210.0
+   ]
+  },
+  {
+   "gene": "FOXA2",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 0.0,
+   "troph_rank": 32,
+   "islet_nCPM": 68.8,
+   "median_cell_nCPM": 0.2,
+   "pancreas_TPM": 17.45,
+   "adipose_sub_TPM": 0.0,
+   "uterus_TPM": 0.039,
+   "whole_blood_TPM": 0.0,
+   "top_cell": [
+    "Gastric glandular cells",
+    105.6
+   ]
+  },
+  {
+   "gene": "NUDT5",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 206.0,
+   "troph_rank": 3,
+   "islet_nCPM": 37.7,
+   "median_cell_nCPM": 57.75,
+   "pancreas_TPM": 7.559,
+   "adipose_sub_TPM": 21.37,
+   "uterus_TPM": 19.095,
+   "whole_blood_TPM": 11.95,
+   "top_cell": [
+    "Neutrophils",
+    376.7
+   ]
+  },
+  {
+   "gene": "MYO5C",
+   "n_cell_types": 54,
+   "trophoblast_nCPM": 7.0,
+   "troph_rank": 38,
+   "islet_nCPM": 33.4,
+   "median_cell_nCPM": 24.65,
+   "pancreas_TPM": 16.62,
+   "adipose_sub_TPM": 21.98,
+   "uterus_TPM": 12.165,
+   "whole_blood_TPM": 0.085,
+   "top_cell": [
+    "Alveolar cells",
+    297.6
+   ]
+  }
+ ],
+ "关键发现": [
+  "MYO5C滋养层7.0 nCPM（54类细胞中排第38/54，非富集），胰岛33.4 nCPM，胰腺16.62 TPM、皮下脂肪21.98 TPM——其为广泛低-中表达，不支持\"滋养层特异表达\"假设，与先验敏感胎盘共定位结果一致（分子机制层为线索而非证据）。",
+  "MTNR1B滋养层6.9 nCPM（54类细胞中排第1，为其最高表达细胞类型），与其\"母源主导\"归因方向一致，提供独立表达层面支持。",
+  "SLC30A8(684.0 nCPM)、PCSK1(193.2 nCPM)胰岛细胞特异高表达，符合已知胰岛功能；PAX4全组织极低表达(GTEx胰腺0.013 TPM)，提示其GWASlead可能通过发育期或远端调控发挥作用。",
+  "NUDT5(206.0 nCPM, 排第3)、CDKAL1(164.8 nCPM)、GLIS3(66.0 nCPM)滋养层有可测表达，为探索性胎盘机制假设提供定量起点。"
+ ],
+ "边界": "HPA nCPM为单细胞类型聚合表达，GTEx无胎盘组织；表达定量只说明\"该基因在何处表达\"，不能证明GDM lead变异通过这些细胞/组织发挥作用（需共定位/eQTL/Fine-mapping支持），故属机制层的描述性基线，不改变主稿\"无稳健机制证据\"的定性结论。"
+}

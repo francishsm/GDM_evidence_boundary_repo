@@ -1,0 +1,236 @@
+{
+ "rs1975283": {
+  "pos": "1:117599936",
+  "n_region_gly_rows": 33,
+  "n_region_gws": 33,
+  "studies": [
+   "Brito Nunes C",
+   "Chen CY",
+   "Elashi AA",
+   "Huerta-Chagoya A",
+   "Jee YH",
+   "Lagou V",
+   "Loya H",
+   "Saito K"
+  ]
+ },
+ "rs10762264": {
+  "pos": "10:69217077",
+  "n_region_gly_rows": 137,
+  "n_region_gws": 131,
+  "studies": [
+   "Appel EVR",
+   "Bonas-Guarch S",
+   "Chen J",
+   "Downie CG",
+   "Elashi AA",
+   "Gu Y",
+   "Hayes MG",
+   "Huerta-Chagoya A"
+  ]
+ },
+ "rs11187141": {
+  "pos": "10:92707388",
+  "n_region_gly_rows": 122,
+  "n_region_gws": 110,
+  "studies": [
+   "Almgren P",
+   "Asiimwe IG",
+   "Chen CY",
+   "Elashi AA",
+   "Flannick J",
+   "Gu Y",
+   "Hara K",
+   "Hodgson S"
+  ]
+ },
+ "rs2299620": {
+  "pos": "11:2837065",
+  "n_region_gly_rows": 222,
+  "n_region_gws": 186,
+  "studies": [
+   "Asiimwe IG",
+   "Chen CY",
+   "Chen J",
+   "Cho SB",
+   "Cui B",
+   "Elashi AA",
+   "Farashi S",
+   "Flannick J"
+  ]
+ },
+ "rs7933420": {
+  "pos": "11:45875246",
+  "n_region_gly_rows": 32,
+  "n_region_gws": 27,
+  "studies": [
+   "Chen J",
+   "Dupuis J",
+   "Elashi AA",
+   "Jee YH",
+   "Lagou V",
+   "Li J",
+   "Mahajan A",
+   "Manning AK"
+  ]
+ },
+ "rs613937": {
+  "pos": "11:72763794",
+  "n_region_gly_rows": 88,
+  "n_region_gws": 77,
+  "studies": [
+   "Chen CY",
+   "Chen J",
+   "Elashi AA",
+   "Gu Y",
+   "Huang LO",
+   "Huerta-Chagoya A",
+   "Huyghe JR",
+   "Imamura M"
+  ]
+ },
+ "rs7970695": {
+  "pos": "12:120985573",
+  "n_region_gly_rows": 93,
+  "n_region_gws": 76,
+  "studies": [
+   "Baltramonaityte V",
+   "Bonas-Guarch S",
+   "Cai L",
+   "Chen J",
+   "Ding H",
+   "Elashi AA",
+   "Farashi S",
+   "Huerta-Chagoya A"
+  ]
+ },
+ "rs11087387": {
+  "pos": "20:22568541",
+  "n_region_gly_rows": 62,
+  "n_region_gws": 55,
+  "studies": [
+   "Chen CY",
+   "Chen J",
+   "Chung RH",
+   "DiCorpo D",
+   "Downie CG",
+   "Elashi AA",
+   "Gu Y",
+   "Huerta-Chagoya A"
+  ]
+ },
+ "rs6122141": {
+  "pos": "20:62642365",
+  "n_region_gly_rows": 13,
+  "n_region_gws": 13,
+  "studies": [
+   "Cai L",
+   "Huerta-Chagoya A",
+   "Kim YJ",
+   "Loya H",
+   "Saito K",
+   "Sakaue S",
+   "Suzuki K",
+   "Verma A"
+  ]
+ },
+ "rs10036439": {
+  "pos": "5:96374664",
+  "n_region_gly_rows": 54,
+  "n_region_gws": 53,
+  "studies": [
+   "Chen CY",
+   "Chen J",
+   "Chung RH",
+   "Elliott A",
+   "Gu Y",
+   "Hayes MG",
+   "Huang LO",
+   "Huyghe JR"
+  ]
+ },
+ "rs7767938": {
+  "pos": "6:153046478",
+  "n_region_gly_rows": 28,
+  "n_region_gws": 25,
+  "studies": [
+   "Chen CY",
+   "Chen J",
+   "Ding H",
+   "Elashi AA",
+   "Jee YH",
+   "Kim YJ",
+   "Lagou V",
+   "Loya H"
+  ]
+ },
+ "rs113851927": {
+  "pos": "3:185819849",
+  "n_region_gly_rows": 131,
+  "n_region_gws": 110,
+  "studies": [
+   "Anderson D",
+   "Asiimwe IG",
+   "Bonas-Guarch S",
+   "Chen CY",
+   "Chen J",
+   "Cook JP",
+   "Ding H",
+   "Elashi AA"
+  ]
+ },
+ "rs142406759": {
+  "pos": "6:18474036",
+  "n_region_gly_rows": 0,
+  "n_region_gws": 0,
+  "studies": []
+ },
+ "rs41279738": {
+  "pos": "1:109539929",
+  "n_region_gly_rows": 12,
+  "n_region_gws": 9,
+  "studies": [
+   "Baltramonaityte V",
+   "Comuzzie AG",
+   "Elashi AA",
+   "He L",
+   "Koprulu M",
+   "Liu TY",
+   "Loya H",
+   "Pietzner M"
+  ]
+ },
+ "rs537224022": {
+  "pos": "6:151805650",
+  "n_region_gly_rows": 3,
+  "n_region_gws": 3,
+  "studies": [
+   "Gu Y",
+   "Suzuki K",
+   "Zhao W"
+  ]
+ },
+ "rs5831573": {
+  "pos": "2:60303773",
+  "n_region_gly_rows": 59,
+  "n_region_gws": 51,
+  "studies": [
+   "Bonas-Guarch S",
+   "Cai L",
+   "Chen CY",
+   "Ding H",
+   "Elashi AA",
+   "Gu Y",
+   "Huerta-Chagoya A",
+   "Ishigaki K"
+  ]
+ },
+ "rs77090130": {
+  "pos": "22:22542471",
+  "n_region_gly_rows": 1,
+  "n_region_gws": 0,
+  "studies": [
+   "Kwak SH"
+  ]
+ }
+}

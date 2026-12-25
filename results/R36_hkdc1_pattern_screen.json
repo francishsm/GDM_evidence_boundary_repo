@@ -1,0 +1,36 @@
+{
+ "prespecification": "S1 GDM concordant nominal-sig (p<0.05); S2 T2D null (p>0.05); S3 fasting separation: FPG & OGTT-0h either concordant-null or opposite-sign; S4 post-load (1h or 2h) concordant p<1e-4; COMPLETE = all of S1-S4",
+ "n_leads": 45,
+ "n_complete": 1,
+ "complete_leads": [
+  {
+   "rs": "rs10762264",
+   "gene": "AL596223.1",
+   "gdm_p": 2.38875e-05,
+   "gdm_conc": true,
+   "t2d_p": 0.509948,
+   "fpg_p": 6.873e-12,
+   "fpg_conc": false,
+   "oh0_p": 1.636e-29,
+   "oh0_conc": false,
+   "oh1_p": 4.895e-06,
+   "oh1_conc": true,
+   "oh2_p": 2.069e-64,
+   "oh2_conc": true,
+   "hba1c_p": 0.1292,
+   "complete": true,
+   "missing": [],
+   "score": 3
+  }
+ ],
+ "n_near": 0,
+ "near_leads": [],
+ "landscape": {
+  "t2d_null_leads": 2,
+  "t2d_null_detail": [
+   "rs6021276 (NFATC2): T2D-null (p=0.22) but concordant-nominal in FPG/1h/2h - no fasting separation",
+   "rs10762264 (HKDC1): T2D-null (p=0.51) + FPG/OGTT-0h opposite-significant + 1h/2h concordant - the only full signature"
+  ],
+  "conclusion": "Under both prespecified and loose criteria (GDM-sig + T2D-null + post-load-strong), rs10762264 is the UNIQUE locus among 45. The pregnancy-specific glycemic-handling architecture is currently a single case; it is not generalizable to a class, and the manuscript must state this explicitly."
+ }
+}

@@ -1,0 +1,26 @@
+{
+ "chrom": "5",
+ "window": [
+  95700000,
+  96220000
+ ],
+ "source": "1000G phase3 v5b GRCh37 EUR (n=503)",
+ "snps": {
+  "rs2882298": {
+   "rsid": "rs2882298",
+   "pos": 95727175,
+   "ref": "A",
+   "alt": "G"
+  },
+  "rs3822683": {
+   "rsid": "rs3822683",
+   "pos": 96080883,
+   "ref": "A",
+   "alt": "G"
+  }
+ },
+ "r2": {
+  "rs2882298|rs3822683": 0.001
+ },
+ "note": "1000G ID column empty at both sites; sites identified by position (95727175=Gu lead rs2882298; 96080883=EGG window SNP rs3822683, allele match A>G)"
+}

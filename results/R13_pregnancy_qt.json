@@ -1,0 +1,1035 @@
+{
+ "question": "Do 11 Chinese GDM leads replicate in GenDiP ancestry-specific pregnancy quantitative glycaemic traits (FPG/1hG/2hG/HbA1c x EAS/EUR)?",
+ "method": "tbi linear-index targeted BGZF block fetch, +/-8 kb around each lead; allele-aligned beta; z_diff vs Gu2025 for ancestry-matched EAS",
+ "traits": {
+  "FPG_EAS": {
+   "acc": "GCST90841458",
+   "desc": "Fasting glucose during pregnancy, East Asian (n=30,188)",
+   "error": "HTTP Error 502: Bad Gateway"
+  },
+  "FPG_EUR": {
+   "acc": "GCST90841459",
+   "desc": "Fasting glucose during pregnancy, European (n=17,810)",
+   "bytes_downloaded": 837686,
+   "total_bytes": 230242957,
+   "n_lead_hits": 10
+  },
+  "OGTT1h_EAS": {
+   "acc": "GCST90841460",
+   "desc": "1-hour glucose during pregnancy, East Asian (n=27,346)",
+   "bytes_downloaded": 821210,
+   "total_bytes": 125486722,
+   "n_lead_hits": 8
+  },
+  "OGTT1h_EUR": {
+   "acc": "GCST90841461",
+   "desc": "1-hour glucose during pregnancy, European (n=7,736)",
+   "bytes_downloaded": 839974,
+   "total_bytes": 232155449,
+   "n_lead_hits": 10
+  },
+  "OGTT2h_EAS": {
+   "acc": "GCST90841462",
+   "desc": "2-hour glucose during pregnancy, East Asian (n=28,368)",
+   "bytes_downloaded": 821515,
+   "total_bytes": 126484149,
+   "n_lead_hits": 8
+  },
+  "OGTT2h_EUR": {
+   "acc": "GCST90841463",
+   "desc": "2-hour glucose during pregnancy, European (n=10,784)",
+   "bytes_downloaded": 839768,
+   "total_bytes": 225340116,
+   "n_lead_hits": 10
+  },
+  "HbA1c_EAS": {
+   "acc": "GCST90841464",
+   "desc": "HbA1c during pregnancy, East Asian (n=1,586)",
+   "bytes_downloaded": 868745,
+   "total_bytes": 180239332,
+   "n_lead_hits": 11
+  },
+  "HbA1c_EUR": {
+   "acc": "GCST90841465",
+   "desc": "HbA1c during pregnancy, European (n=5,377)",
+   "error": "HTTP Error 502: Bad Gateway"
+  }
+ },
+ "leads": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "chr": "9",
+   "pos": 4292083,
+   "discovery": {
+    "rs": "rs10758593",
+    "pos": 4292083,
+    "ea": "A",
+    "oa": "G",
+    "beta": 0.1854,
+    "se": 0.0223,
+    "eaf": 0.409,
+    "p": 9.567e-17
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0175,
+     "se": 0.0074,
+     "eaf": 0.4249,
+     "p": 0.01762,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 7.145974942878656
+    },
+    "OGTT1h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0512,
+     "se": 0.0108,
+     "eaf": 0.4257,
+     "p": 2.331e-06,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 5.416179984041628
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0283,
+     "se": 0.0286,
+     "eaf": 0.4344,
+     "p": 0.3224,
+     "same_direction": false,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 5.892510525142781
+    },
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0548,
+     "se": 0.0109,
+     "eaf": 0.426,
+     "p": 5.278e-07,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 5.2615968947469955
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.037,
+     "se": 0.0201,
+     "eaf": 0.4263,
+     "p": 0.06594,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 4.943097939729891
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0005,
+     "se": 0.0218,
+     "eaf": 0.4484,
+     "p": 0.9817,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 5.929054025264039
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "chr": "7",
+   "pos": 127613496,
+   "discovery": {
+    "rs": "rs2233580",
+    "pos": 127613496,
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.3572,
+    "se": 0.0386,
+    "eaf": 0.0659,
+    "p": 2.38e-20
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "lead_not_found"
+    },
+    "OGTT1h_EAS": {
+     "status": "lead_not_found"
+    },
+    "OGTT1h_EUR": {
+     "status": "lead_not_found"
+    },
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "OGTT2h_EUR": {
+     "status": "lead_not_found"
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0223,
+     "se": 0.0305,
+     "eaf": 0.0664,
+     "p": 0.4648,
+     "same_direction": false,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 7.7140998269566285
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "chr": "8",
+   "pos": 117179236,
+   "discovery": {
+    "rs": "rs35859536",
+    "pos": 117179236,
+    "ea": "T",
+    "oa": "C",
+    "beta": -0.1844,
+    "se": 0.0268,
+    "eaf": 0.4253,
+    "p": 5.732e-12
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.02,
+     "se": 0.0068,
+     "eaf": 0.3211,
+     "p": 0.003435,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 5.9459157218592065
+    },
+    "OGTT1h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0808,
+     "se": 0.0124,
+     "eaf": 0.4453,
+     "p": 6.751e-11,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 3.508338690459129
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0528,
+     "se": 0.0275,
+     "eaf": 0.3187,
+     "p": 0.05468,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 3.4271646811167003
+    },
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0585,
+     "se": 0.0121,
+     "eaf": 0.4433,
+     "p": 1.346e-06,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 4.281594730007094
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0496,
+     "se": 0.0196,
+     "eaf": 0.3155,
+     "p": 0.01127,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 4.0599463057786265
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0132,
+     "se": 0.0146,
+     "eaf": 0.4498,
+     "p": 0.3674,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 5.609648426139696
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "chr": "11",
+   "pos": 17393643,
+   "discovery": {
+    "rs": "rs4148646",
+    "pos": 17393643,
+    "ea": "C",
+    "oa": "G",
+    "beta": 0.0378,
+    "se": 0.0186,
+    "eaf": 0.3929,
+    "p": 0.04284
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": -0.0051,
+     "se": 0.0059,
+     "eaf": 0.6268,
+     "p": 0.3942,
+     "same_direction": false,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.1984972675842203
+    },
+    "OGTT1h_EAS": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0246,
+     "se": 0.0114,
+     "eaf": 0.665,
+     "p": 0.03156,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.6050718565497013
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": -0.0061,
+     "se": 0.0241,
+     "eaf": 0.6226,
+     "p": 0.7986,
+     "same_direction": false,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 1.442044082502519
+    },
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0601,
+     "se": 0.0112,
+     "eaf": 0.6633,
+     "p": 8.945e-08,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 1.0270937203559223
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0284,
+     "se": 0.0175,
+     "eaf": 0.6245,
+     "p": 0.1036,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.3680731406840565
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": -0.0152,
+     "se": 0.0145,
+     "eaf": 0.651,
+     "p": 0.2931,
+     "same_direction": false,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.247276308012043
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "chr": "11",
+   "pos": 92964815,
+   "discovery": {
+    "rs": "rs10466351",
+    "pos": 92964815,
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.4485,
+    "se": 0.024,
+    "eaf": 0.4311,
+    "p": 6.653e-78
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0645,
+     "se": 0.0065,
+     "eaf": 0.3952,
+     "p": 1.753e-23,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 15.443621950719097
+    },
+    "OGTT1h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.2069,
+     "se": 0.0115,
+     "eaf": 0.4412,
+     "p": 1.064e-72,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 9.078281355827963
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.2452,
+     "se": 0.0258,
+     "eaf": 0.4025,
+     "p": 2.12e-21,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 5.769517979401354
+    },
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.1351,
+     "se": 0.0114,
+     "eaf": 0.4417,
+     "p": 1.717e-32,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 11.795298744359767
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0883,
+     "se": 0.0184,
+     "eaf": 0.3916,
+     "p": 1.689e-06,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 11.91070880572284
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0168,
+     "se": 0.0225,
+     "eaf": 0.4708,
+     "p": 0.4553,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 13.122550459469783
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "chr": "7",
+   "pos": 15023805,
+   "discovery": {
+    "rs": "rs10487796",
+    "pos": 15023805,
+    "ea": "A",
+    "oa": "T",
+    "beta": -0.0683,
+    "se": 0.0211,
+    "eaf": 0.3553,
+    "p": 0.001204
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.005,
+     "se": 0.0057,
+     "eaf": 0.46,
+     "p": 0.377,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.896183596084945
+    },
+    "OGTT1h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0118,
+     "se": 0.0113,
+     "eaf": 0.3162,
+     "p": 0.2955,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.360527349952247
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0047,
+     "se": 0.0231,
+     "eaf": 0.4522,
+     "p": 0.8377,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.0328517050284844
+    },
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0092,
+     "se": 0.0112,
+     "eaf": 0.3148,
+     "p": 0.4082,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.4740163765535907
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0175,
+     "se": 0.0167,
+     "eaf": 0.4565,
+     "p": 0.293,
+     "same_direction": false,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 3.1885116939196125
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0171,
+     "se": 0.0151,
+     "eaf": 0.2872,
+     "p": 0.2567,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 1.9732924590246292
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "chr": "6",
+   "pos": 20680447,
+   "discovery": {
+    "rs": "rs9348441",
+    "pos": 20680447,
+    "ea": "A",
+    "oa": "T",
+    "beta": 0.2529,
+    "se": 0.0178,
+    "eaf": 0.4088,
+    "p": 6.676e-46
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0161,
+     "se": 0.0064,
+     "eaf": 0.2735,
+     "p": 0.01256,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 12.518766237336914
+    },
+    "OGTT1h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.1138,
+     "se": 0.0109,
+     "eaf": 0.3502,
+     "p": 1.534e-25,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 6.664357264791797
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0606,
+     "se": 0.0258,
+     "eaf": 0.2838,
+     "p": 0.01882,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 6.135040373223022
+    },
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.1111,
+     "se": 0.0108,
+     "eaf": 0.3493,
+     "p": 5.297e-25,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 6.810699180516577
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0656,
+     "se": 0.019,
+     "eaf": 0.2726,
+     "p": 0.0005425,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 7.1940620717652415
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0112,
+     "se": 0.0146,
+     "eaf": 0.3304,
+     "p": 0.4442,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 10.498777107583388
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "chr": "5",
+   "pos": 96391471,
+   "discovery": {
+    "rs": "rs2882298",
+    "pos": 96391471,
+    "ea": "A",
+    "oa": "G",
+    "beta": 0.1052,
+    "se": 0.0178,
+    "eaf": 0.6647,
+    "p": 3.279e-09
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0609,
+     "se": 0.0064,
+     "eaf": 0.2913,
+     "p": 1.028e-21,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 2.341982028353147
+    },
+    "OGTT1h_EAS": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0433,
+     "se": 0.0108,
+     "eaf": 0.33199999999999996,
+     "p": 5.664e-05,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.973076722665558
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0178,
+     "se": 0.0259,
+     "eaf": 0.28559999999999997,
+     "p": 0.4912,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.7810570539756507
+    },
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0433,
+     "se": 0.0106,
+     "eaf": 0.33199999999999996,
+     "p": 4.448e-05,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.9878637713461806
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0393,
+     "se": 0.0186,
+     "eaf": 0.28890000000000005,
+     "p": 0.03497,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.559730037251767
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0382,
+     "se": 0.0143,
+     "eaf": 0.3387,
+     "p": 0.007718,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.934394122501138
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "chr": "20",
+   "pos": 22576461,
+   "discovery": {
+    "rs": "rs6113722",
+    "pos": 22576461,
+    "ea": "A",
+    "oa": "G",
+    "beta": -0.1555,
+    "se": 0.0238,
+    "eaf": 0.1432,
+    "p": 6.993e-11
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0352,
+     "se": 0.0165,
+     "eaf": 0.0398,
+     "p": 0.03311,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 4.153984722340219
+    },
+    "OGTT1h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0438,
+     "se": 0.0138,
+     "eaf": 0.1547,
+     "p": 0.001531,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 4.060127373387467
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0173,
+     "se": 0.0644,
+     "eaf": 0.0429,
+     "p": 0.7881,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.0129012381705507
+    },
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0552,
+     "se": 0.014,
+     "eaf": 0.1547,
+     "p": 7.511e-05,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 3.632437049593457
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0629,
+     "se": 0.0469,
+     "eaf": 0.0406,
+     "p": 0.1794,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 1.7606821994987685
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0517,
+     "se": 0.03,
+     "eaf": 0.1549,
+     "p": 0.08483,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.7105985666672217
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "chr": "10",
+   "pos": 12260608,
+   "discovery": {
+    "rs": "rs10795945",
+    "pos": 12260608,
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.1003,
+    "se": 0.0227,
+    "eaf": 0.5649,
+    "p": 1.014e-05
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0133,
+     "se": 0.0063,
+     "eaf": 0.7122999999999999,
+     "p": 0.03652,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 3.693010873144607
+    },
+    "OGTT1h_EAS": {
+     "status": "lead_not_found"
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": -0.0037,
+     "se": 0.0255,
+     "eaf": 0.7076,
+     "p": 0.8833,
+     "same_direction": false,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 3.046279500708643
+    },
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0002,
+     "se": 0.0185,
+     "eaf": 0.7128,
+     "p": 0.9927,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 3.4182740971165453
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": -1,
+     "beta_aligned": 0.0403,
+     "se": 0.0134,
+     "eaf": 0.48050000000000004,
+     "p": 0.002751,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 2.2761753691230324
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "chr": "15",
+   "pos": 52295543,
+   "discovery": {
+    "rs": "rs149336329",
+    "pos": 52295543,
+    "ea": "T",
+    "oa": "G",
+    "beta": -0.2461,
+    "se": 0.0632,
+    "eaf": 0.0484,
+    "p": 9.888e-05
+   },
+   "traits": {
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0195,
+     "se": 0.015,
+     "eaf": 0.04,
+     "p": 0.1919,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 3.4885326392026474
+    },
+    "OGTT1h_EAS": {
+     "status": "lead_not_found"
+    },
+    "OGTT1h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.1391,
+     "se": 0.0671,
+     "eaf": 0.0349,
+     "p": 0.0383,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 1.1608067190789875
+    },
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "OGTT2h_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0954,
+     "se": 0.0445,
+     "eaf": 0.0402,
+     "p": 0.03214,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 1.9496777390219657
+    },
+    "HbA1c_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0196,
+     "se": 0.0326,
+     "eaf": 0.0511,
+     "p": 0.5475,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 3.185090153844233
+    },
+    "HbA1c_EUR": {
+     "status": "lead_not_found"
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,55 @@
+{
+ "source": "Miguel-Escalada et al. 2019 Nat Genet 51:1087 (doi:10.1038/s41588-019-0457-0), Supplementary Data Sets 1/2/5/11 from MOESM4 (zip md5-unverified, 20,000,920 bytes); JASPAR 2024 CORE vertebrates non-redundant (879 motifs)",
+ "note": "Islet 3D chromatin / regulome cross-check of Gu2025 95% credible-set variants (R23 SuSiE). DS2 enhancer-promoter assignments identified as GRCh38 by bait-vs-gene verification (CDKAL1 bait chr6:20534507-20537350 overlaps CDKAL1 GRCh38 TSS+start 20534442, strand +1); DS1/DS11 hg19 per file headers. GLIS3 chr9 coordinates are build-invariant (pos37==pos38 for all 4 CS variants).",
+ "allelic_motif": "R25_allelic_motif.json (same results dir); risk-allele motif disruptions: rs9348441 EA=A disrupts HNF4A MA0114.5 (rel-score delta -2.16); rs10758593 EA=A disrupts FOXA2 MA0047.4 (delta -1.74); rs6476839 protective EA=A retains strongest HNF4A binding (beta=-0.1794)",
+ "GLIS3": {
+  "cs_variants_in_islet_enhancer_fragment": {
+   "fragment": "chr9:4289732-4290973",
+   "regulome_class": "Active_enhancers_I (Miguel-Escalada DS1)",
+   "atac_peak": "robust ATAC peak (DS11)",
+   "cs_variants_inside": [
+    "rs6476839",
+    "rs4237150",
+    "rs10116772"
+   ],
+   "cs_variant_outside": [
+    "rs10758593"
+   ]
+  },
+  "enhancer_hub": {
+   "hub_id": "EHUB_1261",
+   "hub_span": "chr9:3242323-4361627",
+   "n_enhancers": 84,
+   "baits": [
+    "chr9:3460761-3466906",
+    "chr9:3524623-3539113 (RFX3)",
+    "chr9:3868432-3880752 (RP11-252M18.3)",
+    "chr9:3897015-3899980 (GLIS3-AS1)",
+    "chr9:4297252-4297457",
+    "chr9:4297558-4298892",
+    "chr9:4298910-4300488 (GLIS3 promoter baits)"
+   ],
+   "hub_genes": [
+    "GLIS3",
+    "GLIS3-AS1",
+    "RFX3",
+    "RP11-509J21.1",
+    "RP11-252M18.3"
+   ],
+   "interpretation": "3/4 GLIS3 CS variants lie in one active islet enhancer fragment that is a member of a 3D enhancer hub whose baits include GLIS3/GLIS3-AS1/RFX3 promoters; RFX3 is a plausible secondary in-hub target"
+  }
+ },
+ "CDKAL1": {
+  "cs_variants_in_islet_regulome_or_atac": 0,
+  "nearest_element": {
+   "variant": "rs9350271",
+   "pos_hg19": 20683164,
+   "element": "chr6:20681019-20682158 Active_enhancers_II",
+   "distance_bp": 1006
+  },
+  "other_nearby": "chr6:20691255-20692079 Active_enhancers_I; chr6:20674985-20675219 Inactive_enhancers",
+  "assigned_enhancers_near_CS_within_30kb": 0,
+  "interpretation": "none of the 8 CDKAL1 CS variants falls inside an islet ATAC peak, active regulome element, or assigned enhancer fragment (nearest active element 1,006 bp), in contrast to Roadmap E087 whole-islet 7_Enh state at rs9350271; cross-dataset discrepancy recorded as an honest boundary, consistent with fetal-context rather than islet-intrinsic mechanism",
+  "cdkal1_tss_assigned_enhancer": "DS2: CDKAL1 promoter bait (GRCh38 chr6:20534507-20537350) has one high-confidence assigned enhancer chr6:24207580-24208332 (distal, 3.67 Mb)"
+ }
+}

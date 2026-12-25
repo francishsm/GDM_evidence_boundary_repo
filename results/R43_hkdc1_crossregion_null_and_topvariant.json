@@ -1,0 +1,1259 @@
+{
+ "question": "R43: (i) upgrade the R42 negative-control layer from within-region permutation to a cross-region background matrix; (ii) close out the functional annotation of the SuSiEx top variant; (iii) assemble the rs35199395 cross-trait consistency table; (iv) exhaustive new-source sweep for HKDC1-region evidence",
+ "date": "2026-12-24",
+ "prespecified_design_cross_region_null": "chr10 1.3Mb windows (equal to HKDC1 window span), seed 4312, excluded +/-500kb of discovery-GDM chr10 GWS blocks (HKDC1, TCF7L2), centromere buffer, density >= 8000 biallelic-SNV/MAF>=0.01/EAS-complete, real Gu-GDM region max |z| must show no P<1e-6; 30 z-permutations per region (seed 431201), coloc_pair identical to R42b, p12=1e-5",
+ "region_selection": {
+  "seed": 4312,
+  "span": 1300000,
+  "exclusion_GRCh37_windows": [
+   [
+    66455727,
+    68470389
+   ],
+   [
+    89683392,
+    91980064
+   ],
+   [
+    39000000,
+    43500000
+   ]
+  ],
+  "accepted": [
+   {
+    "tag": "rg122485k",
+    "lo37": 122485857,
+    "hi37": 123785857
+   },
+   {
+    "tag": "rg53196k",
+    "lo37": 53196960,
+    "hi37": 54496960
+   },
+   {
+    "tag": "rg59708k",
+    "lo37": 59708325,
+    "hi37": 61008325
+   },
+   {
+    "tag": "rg106005k",
+    "lo37": 106005854,
+    "hi37": 107305854
+   },
+   {
+    "tag": "rg73884k",
+    "lo37": 73884717,
+    "hi37": 75184717
+   },
+   {
+    "tag": "rg110991k",
+    "lo37": 110991735,
+    "hi37": 112291735
+   }
+  ],
+  "offset_note": "regional GRCh38->GRCh37 offsets on chr10 differ by a few bp (1,759,758-1,759,760 outside HKDC1 vs 1,759,756 inside); per-variant pyliftover used; per-region 400/400 consistency verified",
+  "alignment": [
+   {
+    "tag": "rg122485k",
+    "lo37": 122485857,
+    "hi37": 123785857,
+    "n_snp": 3317,
+    "eaf_corr_gu": 0.9948735838417346,
+    "n_eaf": 3317
+   },
+   {
+    "tag": "rg53196k",
+    "lo37": 53196960,
+    "hi37": 54496960,
+    "n_snp": 2800,
+    "eaf_corr_gu": 0.9951201203848982,
+    "n_eaf": 2800
+   },
+   {
+    "tag": "rg59708k",
+    "lo37": 59708325,
+    "hi37": 61008325,
+    "n_snp": 1799,
+    "eaf_corr_gu": 0.9972241621428872,
+    "n_eaf": 1799
+   },
+   {
+    "tag": "rg106005k",
+    "lo37": 106005854,
+    "hi37": 107305854,
+    "n_snp": 2039,
+    "eaf_corr_gu": 0.9973105239461165,
+    "n_eaf": 2039
+   },
+   {
+    "tag": "rg73884k",
+    "lo37": 73884717,
+    "hi37": 75184717,
+    "n_snp": 1538,
+    "eaf_corr_gu": 0.997194228112197,
+    "n_eaf": 1538
+   },
+   {
+    "tag": "rg110991k",
+    "lo37": 110991735,
+    "hi37": 112291735,
+    "n_snp": 2188,
+    "eaf_corr_gu": 0.9902979749368978,
+    "n_eaf": 2188
+   }
+  ]
+ },
+ "cross_region_null_matrix": {
+  "prespecification": "chr10 1.3Mb windows (equal to HKDC1 window span), seed 4312, excluded +/-500kb of discovery-GDM chr10 GWS blocks (HKDC1, TCF7L2), centromere buffer, density >= 8000 biallelic-SNV/MAF>=0.01/EAS-complete, real Gu-GDM region max |z| must show no P<1e-6; 30 z-permutations per region (seed 431201), coloc_pair identical to R42b, p12=1e-5",
+  "n_regions": 6,
+  "regions": {
+   "rg122485k": {
+    "n_snp": 3317,
+    "window_GRCh37": [
+     122485857,
+     123785857
+    ],
+    "n_cs_gu": 0,
+    "n_cs_ogtt": 0,
+    "max_pip_gu": 0.691431,
+    "max_pip_ogtt": 0.6769,
+    "max_z_gu_real": 3.109804,
+    "real_coloc_PP.H4": null,
+    "n_perm": 30,
+    "n_perm_nonNA": 0,
+    "perm_max_PP4": null,
+    "perm_mean_PP4": null,
+    "n_perm_with_CS": 0
+   },
+   "rg53196k": {
+    "n_snp": 2800,
+    "window_GRCh37": [
+     53196960,
+     54496960
+    ],
+    "n_cs_gu": 0,
+    "n_cs_ogtt": 0,
+    "max_pip_gu": 0.323697,
+    "max_pip_ogtt": 0,
+    "max_z_gu_real": 3.121508,
+    "real_coloc_PP.H4": null,
+    "n_perm": 30,
+    "n_perm_nonNA": 0,
+    "perm_max_PP4": null,
+    "perm_mean_PP4": null,
+    "n_perm_with_CS": 0
+   },
+   "rg59708k": {
+    "n_snp": 1799,
+    "window_GRCh37": [
+     59708325,
+     61008325
+    ],
+    "n_cs_gu": 0,
+    "n_cs_ogtt": 0,
+    "max_pip_gu": 0.981873,
+    "max_pip_ogtt": 0.98105,
+    "max_z_gu_real": 3.503086,
+    "real_coloc_PP.H4": null,
+    "n_perm": 30,
+    "n_perm_nonNA": 0,
+    "perm_max_PP4": null,
+    "perm_mean_PP4": null,
+    "n_perm_with_CS": 0
+   },
+   "rg106005k": {
+    "n_snp": 2039,
+    "window_GRCh37": [
+     106005854,
+     107305854
+    ],
+    "n_cs_gu": 0,
+    "n_cs_ogtt": 0,
+    "max_pip_gu": 0.998982,
+    "max_pip_ogtt": 0.999025,
+    "max_z_gu_real": 2.97043,
+    "real_coloc_PP.H4": null,
+    "n_perm": 30,
+    "n_perm_nonNA": 0,
+    "perm_max_PP4": null,
+    "perm_mean_PP4": null,
+    "n_perm_with_CS": 0
+   },
+   "rg73884k": {
+    "n_snp": 1538,
+    "window_GRCh37": [
+     73884717,
+     75184717
+    ],
+    "n_cs_gu": 0,
+    "n_cs_ogtt": 0,
+    "max_pip_gu": 0,
+    "max_pip_ogtt": 0,
+    "max_z_gu_real": 2.985595,
+    "real_coloc_PP.H4": null,
+    "n_perm": 30,
+    "n_perm_nonNA": 0,
+    "perm_max_PP4": null,
+    "perm_mean_PP4": null,
+    "n_perm_with_CS": 0
+   },
+   "rg110991k": {
+    "n_snp": 2188,
+    "window_GRCh37": [
+     110991735,
+     112291735
+    ],
+    "n_cs_gu": 0,
+    "n_cs_ogtt": 0,
+    "max_pip_gu": 0.936858,
+    "max_pip_ogtt": 0,
+    "max_z_gu_real": 3.91623,
+    "real_coloc_PP.H4": null,
+    "n_perm": 30,
+    "n_perm_nonNA": 0,
+    "perm_max_PP4": null,
+    "perm_mean_PP4": null,
+    "n_perm_with_CS": 0
+   }
+  },
+  "pooled_perm": {
+   "n_total": 180,
+   "n_nonNA": 0,
+   "max": null,
+   "mean": null,
+   "q95": null,
+   "observed_R41": 0.9836
+  },
+  "seed_region_selection": 4312,
+  "seed_perm": 431201,
+  "n_perm_each": 30
+ },
+ "top_variant_correction": {
+  "claim_corrected": "R42 registered the SuSiEx top variant as chr10:69,223,184 C>T with no current rsID; that coordinate was computed with the stale constant offset 1,759,757. With the verified regional offset (1,759,756) the SuSiEx top ID 10_70982941_C_T (pos37 70,982,941) maps to GRCh38 chr10:69,223,185 = dbSNP rs4746822 (alleles C/T; GRCh38 reference base = C per Ensembl sequence endpoint).",
+  "evidence_chain": [
+   "SuSiEx summary out_s1: top CS variant ID 10_70982941_C_T, PIP 0.334, z 8.60 (pos37 70,982,941)",
+   "1000G phase3 VCF: chr10:70982941 REF=C ALT=T, EAS_AF=0.2401",
+   "regional constant offset verification (R43, this round): HKDC1 window 1,759,756; neighbouring chr10 windows 1,759,758-1,759,760 -> offset is region-specific; per-variant pyliftover is authoritative",
+   "GRCh38 position = 70,982,941 - 1,759,756 = 69,223,185",
+   "Ensembl REST overlap region 10:69223184-69223186 -> rs4746822 (dbSNP, alleles C/T, GRCh38 ref base = C from sequence endpoint)",
+   "Ensembl REST VEP rs4746822: HKDC1 intron_variant (protein_coding) + non_coding_transcript_exon_variant (lncRNA) + enhancer (Ensembl regulatory build); HGMD-PUBLIC marker CR151614 colocalised",
+   "independent cross-confirmation: TWB ALT harmonised file (GCST90278617) stores the same variant as internal id 10_70982941_c_t = rs4746822",
+   "discovery GDM P=2.482e-09 and companion OGTT-2h P=1.895e-70 at rs4746822 (from full harmonised files, this round)"
+  ],
+  "manuscript_impact": "Methods/Results/Limitations sentences naming chr10:69,223,184 \"no current rsID\" must be corrected to rs4746822 (chr10:69,223,185); functional annotation upgraded (intronic + lncRNA exon + enhancer + GTEx significant eQTL)."
+ },
+ "top_variant_functional": {
+  "rsid": "rs4746822",
+  "grch38": "chr10:69,223,185",
+  "grch37": "chr10:70,982,941",
+  "alleles": "C/T",
+  "vep": [
+   "HKDC1 intron_variant (protein_coding)",
+   "non_coding_transcript_exon_variant (lncRNA)",
+   "enhancer (Ensembl regulatory)"
+  ],
+  "gtex_significant_eqtl": [
+   {
+    "tissue": "Liver",
+    "p": 1.12276e-09,
+    "nes": -0.411987
+   },
+   {
+    "tissue": "Pancreas",
+    "p": 7.14315e-09,
+    "nes": -0.271016
+   },
+   {
+    "tissue": "Thyroid",
+    "p": 1.5061e-18,
+    "nes": -0.268865
+   },
+   {
+    "tissue": "Whole_Blood",
+    "p": 5.90987e-26,
+    "nes": -0.420123
+   },
+   {
+    "tissue": "Adipose_Subcutaneous",
+    "p": 1.26487e-08,
+    "nes": -0.279724
+   },
+   {
+    "tissue": "Breast_Mammary_Tissue",
+    "p": 1.82808e-09,
+    "nes": -0.395491
+   },
+   {
+    "tissue": "Spleen",
+    "p": 1.44788e-10,
+    "nes": -0.539944
+   },
+   {
+    "tissue": "Lung",
+    "p": 9.64998e-06,
+    "nes": -0.121664
+   },
+   {
+    "tissue": "Stomach",
+    "p": 1.97972e-05,
+    "nes": -0.225885
+   },
+   {
+    "tissue": "Nerve_Tibial",
+    "p": 3.41402e-09,
+    "nes": 0.194147
+   },
+   {
+    "tissue": "Esophagus_Mucosa",
+    "p": 3.92322e-09,
+    "nes": -0.290336
+   }
+  ],
+  "gwas_catalog_assoc_count": 6,
+  "gwas_catalog_traits": [
+   {
+    "accession": "GCST90860952",
+    "p": "1e-12",
+    "trait": "gestational diabetes",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "T",
+    "study_trait": "Gestational diabetes mellitus",
+    "pmid": 42109742,
+    "cohort": [
+     "FinnGen",
+     "NR"
+    ],
+    "discovery_ancestry": [
+     "289905 European (Finland, U.K.)",
+     "79869 East Asian (China)"
+    ],
+    "full_stats": false
+   },
+   {
+    "accession": "GCST90832992",
+    "p": "1e-8",
+    "trait": "body shape measurement",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "C",
+    "study_trait": "Body shape phenotype PC4",
+    "pmid": 38640244,
+    "cohort": [
+     "UKB"
+    ],
+    "discovery_ancestry": [
+     "460198 European (U.K.)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST90662896",
+    "p": "4e-10",
+    "trait": "blood glucose amount",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "T",
+    "study_trait": "Fasting blood glucose",
+    "pmid": 40436827,
+    "cohort": [
+     "KCPS",
+     "KOGES",
+     "BBJ",
+     "TWB",
+     "UKB"
+    ],
+    "discovery_ancestry": [
+     "507850 East Asian (Japan, Republic of Korea, Taiwan)",
+     "420829 European (U.K.)"
+    ],
+    "full_stats": false
+   },
+   {
+    "accession": "GCST90278617",
+    "p": "2e-8",
+    "trait": "serum alanine aminotransferase amount",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "?",
+    "study_trait": "Alanine aminotransferase levels",
+    "pmid": 38116116,
+    "cohort": [
+     "TWB"
+    ],
+    "discovery_ancestry": [
+     "92615 East Asian (Taiwan)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST90297790",
+    "p": "1e-25",
+    "trait": "glucose tolerance test",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "?",
+    "study_trait": "Oral glucose tolerance test-2h",
+    "pmid": 38372780,
+    "cohort": [
+     "NR"
+    ],
+    "discovery_ancestry": [
+     "24931 East Asian (China)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST002110",
+    "p": "1e-22",
+    "trait": "glucose tolerance test",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "T",
+    "study_trait": "Glycemic traits (pregnancy)",
+    "pmid": 23903356,
+    "cohort": null,
+    "discovery_ancestry": [
+     "1178 South East Asian (Thailand)",
+     "1075 African American or Afro-Caribbean (Barbados)",
+     "1367 European (Australia, Canada, U.K.)",
+     "817 Hispanic or Latin American (U.S.)"
+    ],
+    "full_stats": false
+   }
+  ]
+ },
+ "cross_trait_consistency_table": {
+  "disc_GDM_GCST90566419": {
+   "desc": "discovery GDM (n=79,869)",
+   "rows": {
+    "rs35199395": {
+     "beta_EA": 0.1523,
+     "se": 0.0268,
+     "p": 1.35e-08,
+     "EA": "C"
+    },
+    "rs4746822": {
+     "beta_EA": 0.1538,
+     "se": 0.0258,
+     "p": 2.482e-09,
+     "EA": "C"
+    },
+    "rs10762264": {
+     "beta_EA": 0.1281,
+     "se": null,
+     "p": 3.183e-07,
+     "EA": "A"
+    }
+   }
+  },
+  "FPG_same_cohort_GCST90566420": {
+   "desc": "fasting glucose in pregnancy, same cohort (n=56,912)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": "69224180",
+     "EA": "C",
+     "OA": "G",
+     "beta_EA": -0.0752,
+     "se": 0.011,
+     "eaf_EA": "0.2597",
+     "p": 7.003e-12,
+     "n": "56912"
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": "69223185",
+     "EA": "T",
+     "OA": "C",
+     "beta_EA": -0.0751,
+     "se": 0.0105,
+     "eaf_EA": "0.2595",
+     "p": 1.01e-12,
+     "n": "56912"
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": "69217077",
+     "EA": "A",
+     "OA": "G",
+     "beta_EA": -0.0699,
+     "se": 0.0102,
+     "eaf_EA": "0.2545",
+     "p": 6.873e-12,
+     "n": "56912"
+    }
+   }
+  },
+  "OGTT0h_same_cohort_GCST90566421": {
+   "desc": "OGTT-0h glucose in pregnancy, same cohort (n=85,086)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": "69224180",
+     "EA": "C",
+     "OA": "G",
+     "beta_EA": -0.1037,
+     "se": 0.009,
+     "eaf_EA": "0.2597",
+     "p": 1.731e-30,
+     "n": "85086"
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": "69223185",
+     "EA": "T",
+     "OA": "C",
+     "beta_EA": -0.0969,
+     "se": 0.0087,
+     "eaf_EA": "0.2595",
+     "p": 7.269e-29,
+     "n": "85086"
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": "69217077",
+     "EA": "A",
+     "OA": "G",
+     "beta_EA": -0.095,
+     "se": 0.0084,
+     "eaf_EA": "0.2545",
+     "p": 1.636e-29,
+     "n": "85086"
+    }
+   }
+  },
+  "OGTT1h_same_cohort_GCST90566422": {
+   "desc": "OGTT-1h glucose in pregnancy, same cohort (n=85,856)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": "69224180",
+     "EA": "C",
+     "OA": "G",
+     "beta_EA": 0.0478,
+     "se": 0.009,
+     "eaf_EA": "0.2597",
+     "p": 9.744e-08,
+     "n": "85856"
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": "69223185",
+     "EA": "T",
+     "OA": "C",
+     "beta_EA": 0.0424,
+     "se": 0.0086,
+     "eaf_EA": "0.2595",
+     "p": 8.898e-07,
+     "n": "85856"
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": "69217077",
+     "EA": "A",
+     "OA": "G",
+     "beta_EA": 0.0382,
+     "se": 0.0084,
+     "eaf_EA": "0.2545",
+     "p": 4.895e-06,
+     "n": "85856"
+    }
+   }
+  },
+  "OGTT2h_companion_GCST90566423": {
+   "desc": "OGTT-2h glucose in pregnancy, companion (n=84,743)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": "69224180",
+     "EA": "C",
+     "OA": "G",
+     "beta_EA": 0.162,
+     "se": 0.009,
+     "eaf_EA": "0.2597",
+     "p": 5.009e-72,
+     "n": "84743"
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": "69223185",
+     "EA": "T",
+     "OA": "C",
+     "beta_EA": 0.1541,
+     "se": 0.0087,
+     "eaf_EA": "0.2595",
+     "p": 1.895e-70,
+     "n": "84743"
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": "69217077",
+     "EA": "A",
+     "OA": "G",
+     "beta_EA": 0.1425,
+     "se": 0.0084,
+     "eaf_EA": "0.2545",
+     "p": 2.069e-64,
+     "n": "84743"
+    }
+   }
+  },
+  "HbA1c_same_cohort_GCST90566424": {
+   "desc": "HbA1c in pregnancy, same cohort (n=69,269)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": "69224180",
+     "EA": "C",
+     "OA": "G",
+     "beta_EA": 0.0179,
+     "se": 0.0097,
+     "eaf_EA": "0.2597",
+     "p": 0.06369,
+     "n": "69269"
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": "69223185",
+     "EA": "T",
+     "OA": "C",
+     "beta_EA": 0.0154,
+     "se": 0.0093,
+     "eaf_EA": "0.2595",
+     "p": 0.09879,
+     "n": "69269"
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": "69217077",
+     "EA": "A",
+     "OA": "G",
+     "beta_EA": 0.0137,
+     "se": 0.009,
+     "eaf_EA": "0.2545",
+     "p": 0.1292,
+     "n": "69269"
+    }
+   }
+  },
+  "GenDiP_EAS_GDM_GCST90841456": {
+   "desc": "GDM GenDiP EAS (n=27,618)",
+   "rows": {
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": "69223185",
+     "EA": "T",
+     "OA": "C",
+     "beta_EA": 0.1254,
+     "se": 0.0344,
+     "eaf_EA": "0.2733",
+     "p": 0.0002678,
+     "n": "27618"
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": "69217077",
+     "EA": "A",
+     "OA": "G",
+     "beta_EA": 0.1253,
+     "se": 0.0365,
+     "eaf_EA": "0.2492",
+     "p": 0.0006099,
+     "n": "27618"
+    }
+   }
+  },
+  "GenDiP_EUR_GDM_GCST90841457": {
+   "desc": "GDM GenDiP EUR (n≈759k; FinnGen recruitment overlap -> never an independent leg)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": "69224180",
+     "EA": "C",
+     "OA": "G",
+     "beta_EA": 0.0921,
+     "se": 0.0106,
+     "eaf_EA": "0.7397",
+     "p": 3.563e-18,
+     "n": "759492"
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": "69223185",
+     "EA": "T",
+     "OA": "C",
+     "beta_EA": 0.0924,
+     "se": 0.0106,
+     "eaf_EA": "0.7370",
+     "p": 2.415e-18,
+     "n": "758215"
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": "69217077",
+     "EA": "A",
+     "OA": "G",
+     "beta_EA": 0.0912,
+     "se": 0.0104,
+     "eaf_EA": "0.7289",
+     "p": 2.364e-18,
+     "n": "759459"
+    }
+   }
+  },
+  "Liu_2h_EAS_GCST90837243": {
+   "desc": "OGTT-2h EAS Liu 2026 (overlapping cohort -> corroborative only)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": "69224180",
+     "EA": "C",
+     "OA": "G",
+     "beta_EA": 0.1649,
+     "se": 0.0281,
+     "eaf_EA": "0.2482",
+     "p": 4.528e-09,
+     "n": null
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": "69223185",
+     "EA": "T",
+     "OA": "C",
+     "beta_EA": 0.163,
+     "se": 0.0271,
+     "eaf_EA": "0.2611",
+     "p": 1.773e-09,
+     "n": null
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": "69217077",
+     "EA": "A",
+     "OA": "G",
+     "beta_EA": 0.1356,
+     "se": 0.0263,
+     "eaf_EA": "0.2577",
+     "p": 2.471e-07,
+     "n": null
+    }
+   }
+  },
+  "OGTT2h_China_24931_GCST90297790": {
+   "desc": "OGTT-2h Chinese pregnancy GWAS, Zhen 2024 Diabetologia n=24,931 (cohort-overlap status unknown vs discovery series -> corroborative)",
+   "rows": {
+    "rs4746822": {
+     "EA": "T",
+     "beta_EA": 0.114259,
+     "se": 0.0131669,
+     "eaf_EA": 0.27405,
+     "p": 4.3295e-18,
+     "n": 24931,
+     "note": "Zhen 2024 Diabetologia OGTT-2h n=24,931 Chinese pregnancy GWAS; rs35199395 itself ABSENT from this file (not tested); r2=1.000 proxy rs4746822 used"
+    },
+    "rs10762264": {
+     "EA": "A",
+     "beta_EA": 0.120463,
+     "se": 0.01438,
+     "eaf_EA": 0.23995,
+     "p": 5.765e-17,
+     "n": 24931
+    }
+   }
+  },
+  "FPG_EAS_GCST90841458": {
+   "desc": "fasting glucose in pregnancy EAS (n≈30k)",
+   "rows": {
+    "rs10762264": {
+     "EA": "A",
+     "beta_EA": -0.0319,
+     "se": 0.0082,
+     "eaf_EA": 0.2766,
+     "p": 0.0001001,
+     "n": 30174,
+     "note": "opposite-signed vs post-load - fasting separation at lead level"
+    },
+    "rs4746822": {
+     "EA": "T",
+     "beta_EA": -0.0308,
+     "se": 0.0079,
+     "eaf_EA": 0.2934,
+     "p": 0.0001033,
+     "n": 30174,
+     "note": "opposite-signed vs post-load - fasting separation extends to SuSiEx top variant"
+    }
+   }
+  },
+  "FinnGen_R13_GDM": {
+   "desc": "GDM FinnGen R13 register-defined (EUR)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": null,
+     "EA": null,
+     "OA": null,
+     "beta_EA": 0.0516059,
+     "se": 0.012692,
+     "eaf_EA": null,
+     "p": 4.78234e-05,
+     "n": null
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": null,
+     "EA": null,
+     "OA": null,
+     "beta_EA": 0.0546869,
+     "se": 0.0126048,
+     "eaf_EA": null,
+     "p": 1.434e-05,
+     "n": null
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": null,
+     "EA": null,
+     "OA": null,
+     "beta_EA": 0.0529104,
+     "se": 0.012523,
+     "eaf_EA": null,
+     "p": 2.38875e-05,
+     "n": null
+    }
+   }
+  },
+  "FinnGen_R13_T2D": {
+   "desc": "type 2 diabetes FinnGen R13",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "pos38": null,
+     "EA": null,
+     "OA": null,
+     "beta_EA": -0.00407417,
+     "se": 0.00656673,
+     "eaf_EA": null,
+     "p": 0.534977,
+     "n": null
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "pos38": null,
+     "EA": null,
+     "OA": null,
+     "beta_EA": -0.00301175,
+     "se": 0.00652047,
+     "eaf_EA": null,
+     "p": 0.644159,
+     "n": null
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "pos38": null,
+     "EA": null,
+     "OA": null,
+     "beta_EA": -0.00427022,
+     "se": 0.00648064,
+     "eaf_EA": null,
+     "p": 0.509948,
+     "n": null
+    }
+   }
+  },
+  "GDM_mega_meta_GCST90861010": {
+   "desc": "GDM mega-meta n≈807k (PMID 42225636; includes discovery+FinnGen+UKB -> corroborative; beta #NA for these variants)",
+   "rows": {
+    "rs35199395": {
+     "rs": "rs35199395",
+     "beta_EA": null,
+     "se": null,
+     "p": null,
+     "n": "772117",
+     "note": "beta/SE 未释放(#NA)"
+    },
+    "rs4746822": {
+     "rs": "rs4746822",
+     "beta_EA": null,
+     "se": null,
+     "p": null,
+     "n": "793114",
+     "note": "beta/SE 未释放(#NA)"
+    },
+    "rs10762264": {
+     "rs": "rs10762264",
+     "beta_EA": null,
+     "se": null,
+     "p": null,
+     "n": "807633",
+     "note": "beta/SE 未释放(#NA)"
+    }
+   }
+  },
+  "ALT_TWBN92615_GCST90278617": {
+   "desc": "serum ALT, Taiwan TWB n=92,615 (PMID 38116116)",
+   "rows": {
+    "rs4746822": {
+     "EA": "C",
+     "beta_EA": 0.02732,
+     "se": 0.00484,
+     "eaf_EA": 0.2625,
+     "p": 1.62e-08,
+     "n": 92615,
+     "internal_id_confirmation": "file variant id = 10_70982941_c_t == SuSiEx top ID"
+    },
+    "rs35199395": {
+     "EA": "C",
+     "beta_EA": 0.02756,
+     "se": 0.00509,
+     "eaf_EA": 0.2483,
+     "p": 6.03e-08,
+     "n": 92615
+    }
+   }
+  },
+  "HbA1c_EAS_GCST90841464": {
+   "desc": "HbA1c in pregnancy EAS (n≈1,586; direction-only, minimal power)",
+   "rows": {
+    "rs10762264": {
+     "snp": "rs10762264",
+     "pos37": "70976833",
+     "pos38": "69217077",
+     "ref": "G",
+     "alt": "A",
+     "z_hba1c": "1.52222",
+     "p_hba1c": "0.1292",
+     "n_hba1c": "69269.0"
+    },
+    "rs35199395": {
+     "snp": "rs35199395",
+     "pos37": "70983936",
+     "pos38": "69224180",
+     "ref": "G",
+     "alt": "C",
+     "z_hba1c": "1.84536",
+     "p_hba1c": "0.06369",
+     "n_hba1c": "69269.0"
+    },
+    "rs4746822": {
+     "snp": "rs4746822",
+     "pos37": "70982941",
+     "pos38": "69223185",
+     "ref": "C",
+     "alt": "T",
+     "z_hba1c": "1.65591",
+     "p_hba1c": "0.09879",
+     "n_hba1c": "69269.0"
+    }
+   }
+  }
+ },
+ "catalog_associations_rs35199395": {
+  "n_associations": 7,
+  "associations": [
+   {
+    "accession": "GCST90837219",
+    "p": "4e-6",
+    "trait": "aspartate aminotransferase measurement",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "C",
+    "study_trait": "Aspartate aminotransferase in pregnancy",
+    "pmid": 42509370,
+    "cohort": [
+     "NR"
+    ],
+    "discovery_ancestry": [
+     "91194 East Asian (China)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST90837217",
+    "p": "2e-8",
+    "trait": "serum alanine aminotransferase amount",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "C",
+    "study_trait": "Alanine transaminase in pregnancy",
+    "pmid": 42509370,
+    "cohort": [
+     "NR"
+    ],
+    "discovery_ancestry": [
+     "90105 East Asian (China)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST90837281",
+    "p": "1e-28",
+    "trait": "glucose tolerance test",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "C",
+    "study_trait": "Oral glucose tolerance test 0 hour in pregnancy",
+    "pmid": 42509370,
+    "cohort": [
+     "NR"
+    ],
+    "discovery_ancestry": [
+     "82302 East Asian (China)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST90566423",
+    "p": "5e-72",
+    "trait": "glucose tolerance test",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "C",
+    "study_trait": "Oral glucose tolerance test-2h",
+    "pmid": 40325049,
+    "cohort": [
+     "NR"
+    ],
+    "discovery_ancestry": [
+     "84743 East Asian (China)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST90129601",
+    "p": "3e-8",
+    "trait": "serum alanine aminotransferase amount",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "G",
+    "study_trait": "Chronic elevation of alanine aminotransferase (cALT) levels",
+    "pmid": 35654975,
+    "cohort": [
+     "MVP"
+    ],
+    "discovery_ancestry": [
+     "1916 Asian unspecified (U.S.)",
+     "15118 Hispanic or Latin American (U.S.)",
+     "37364 African American or Afro-Caribbean (U.S.)",
+     "164197 European (U.S.)"
+    ],
+    "full_stats": false
+   },
+   {
+    "accession": "GCST90012112",
+    "p": "7e-9",
+    "trait": "testosterone measurement",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "C",
+    "study_trait": "Total testosterone levels",
+    "pmid": 32042192,
+    "cohort": [
+     "UKB"
+    ],
+    "discovery_ancestry": [
+     "230454 European (U.K.)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST007081",
+    "p": "1e-8",
+    "trait": "vital capacity",
+    "genes": [
+     "HKDC1"
+    ],
+    "effect_allele": "?",
+    "study_trait": "Lung function (FVC)",
+    "pmid": 30595370,
+    "cohort": null,
+    "discovery_ancestry": [
+     "372000 European (NR)"
+    ],
+    "full_stats": false
+   }
+  ]
+ },
+ "catalog_associations_rs10762264": {
+  "n_associations": 4,
+  "associations": [
+   {
+    "accession": "GCST90861010",
+    "p": "1e-24",
+    "trait": "gestational diabetes",
+    "genes": [
+     "HKDC1",
+     "SUPV3L1"
+    ],
+    "effect_allele": "G",
+    "study_trait": "Gestational diabetes",
+    "pmid": 42225636,
+    "cohort": [
+     "ALSPAC",
+     "ANDIS",
+     "BiB",
+     "BOTS",
+     "CHILD",
+     "deCODE",
+     "other",
+     "G&H",
+     "EPIDG",
+     "EB",
+     "FAMILY",
+     "FinnGen",
+     "Gen3G",
+     "GUSTO",
+     "HAPO",
+     "MOBA",
+     "SZ-MONN-NIPT",
+     "NFBC66",
+     "NFBC1986",
+     "PREDO",
+     "SNUH",
+     "START",
+     "STORK",
+     "STORK-G",
+     "UKB",
+     "Project Viva"
+    ],
+    "discovery_ancestry": [
+     "27632 East Asian (Canada, China, Republic of Korea, Singapore, Thailand, U.K., U.S.)",
+     "988 Hispanic or Latin American (U.K., U.S.)",
+     "1426 African American or Afro-Caribbean (Barbados, Canada, U.K., U.S.)",
+     "18154 South Asian (Bangladesh, Canada, Norway, U.K.)",
+     "766250 European (Australia, Canada, China, Denmark, Estonia, Finland, France, Iceland, Israel, Norway, Spain, Sweden, U.K.)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST90662906",
+    "p": "1e-11",
+    "trait": "leukocyte quantity",
+    "genes": [
+     "HKDC1",
+     "SUPV3L1"
+    ],
+    "effect_allele": "A",
+    "study_trait": "White blood cell count",
+    "pmid": 40436827,
+    "cohort": [
+     "KCPS",
+     "KOGES",
+     "BBJ",
+     "TWB",
+     "UKB"
+    ],
+    "discovery_ancestry": [
+     "507850 East Asian (Japan, Republic of Korea, Taiwan)",
+     "420829 European (U.K.)"
+    ],
+    "full_stats": false
+   },
+   {
+    "accession": "GCST90468082",
+    "p": "1e-17",
+    "trait": "lymphocyte count",
+    "genes": [
+     "HKDC1",
+     "SUPV3L1"
+    ],
+    "effect_allele": "A",
+    "study_trait": "Lymphocyte count (UKB data field 30120)",
+    "pmid": 39789286,
+    "cohort": [
+     "UKB"
+    ],
+    "discovery_ancestry": [
+     "394642 European (U.K.)"
+    ],
+    "full_stats": true
+   },
+   {
+    "accession": "GCST90002316",
+    "p": "1e-23",
+    "trait": "lymphocyte count",
+    "genes": [
+     "HKDC1",
+     "SUPV3L1"
+    ],
+    "effect_allele": "A",
+    "study_trait": "Lymphocyte count",
+    "pmid": 32888493,
+    "cohort": [
+     "Airwave",
+     "BioME",
+     "CaPS",
+     "Estonia",
+     "Estonia",
+     "FHS",
+     "FINCAVAS",
+     "GERA",
+     "GERA",
+     "GERA",
+     "INTERVAL",
+     "MESA",
+     "MHIphase1",
+     "MHIphase2",
+     "RS",
+     "RS",
+     "RSI",
+     "SHIPNATREND",
+     "UKB",
+     "WHI"
+    ],
+    "discovery_ancestry": [
+     "524923 European (Canada, Estonia, Finland, Germany, Netherlands, U.K., U.S.)"
+    ],
+    "full_stats": true
+   }
+  ]
+ },
+ "eqtl_catalogue_attempt": {
+  "status": "attempted, not conclusively resolved",
+  "detail": "REST API retired (vendor). r7 tabix-over-FTP attempted for 4 liver/pancreas/islet ge datasets (QTD000266 n=208 liver, QTD000296 n=305 pancreas, QTD000554 n=117 islet, QTD000574 n=127 islet) at HKDC1 gene body in both GRCh38 and GRCh37 coordinate hypotheses: 0 rows returned; repeated HTTP 502 (EBI throttling documented by vendor). Registered as NOT conclusive - not used in any claim. GTEx v8 (R42) remains the operative cis-eQTL evidence layer."
+ },
+ "negative_control_upgrade_interpretation": {
+  "two_layer_result": {
+   "layer1_within_region_R42": "HKDC1 window (3,718 aligned SNPs): 50/50 Gu-z permutations form a CS; coloc.susie PP.H4 null max=0.05343, mean=0.003559 vs observed 0.983625 (R42b)",
+   "layer2_cross_region_R43": "6 matched chr10 null regions (1,538-3,317 aligned SNPs): real Gu GDM and companion OGTT-2h form NO 95% CS in any region (max real |z| 2.97-3.50), and 0/180 within-region z-permutations form any CS -> coloc.susie PP.H4 structurally unattainable in every null region"
+  },
+  "combined_statement": "under the identical susie/coloc pipeline, the observed HKDC1 within-cohort PP.H4=0.984 exceeds all 50 permutation draws (max 0.053) and no signal-free matched region ever produces the CS-pair outcome at all (0/180) - the credible-set-level colocalization signal is specific to the HKDC1 signal structure",
+  "honest_boundary": "post-filter marker counts are comparable (HKDC1 3,718 vs random regions 1,538-3,317) but LD architecture is not: HKDC1 sits in a high-LD low-recombination block, and under permutation its LD matrix induces CS formation (50/50) with PP.H4 bounded at 0.053, whereas the low-LD null regions never form a CS (0/180). The layer-2 zero-CS result is therefore reported as structural absence (no CS formation in signal-free regions) rather than a calibrated probability; the calibrated quantitative null remains layer 1 (R42, same-LD permutation, max 0.0534)",
+  "perm_max_pip_cross_region": 0.998544,
+  "note": "permutation PIP can approach 1 in null regions without ever reaching a 95% CS -> PIP magnitudes alone are not evidence; CS formation + coloc outcome is the operative statistic"
+ },
+ "boundary_notes": [
+  "GCST90297790 (Zhen 2024 Diabetologia, Chinese pregnancy GWAS) and GCST90861010 (GDM mega-meta incl. discovery+FinnGen+UKB) may overlap the discovery cohort/series; both are registered as corroborative only and never counted as independent legs",
+  "GCST90297790 does not include rs35199395 itself (not tested); rs4746822 (r2=1.000 with rs35199395 in EAS) serves as the in-locus proxy",
+  "GCST90662896 (fasting glucose non-pregnant, East Asian + UKB) associates rs4746822 at P=4e-10 with NO full statistics -> direction unknown; registered as tension-to-monitor, does not contradict the pregnancy-internal fasting separation which is a within-pregnancy pattern",
+  "eQTL Catalogue: see eqtl_catalogue_attempt (not conclusive)",
+  "the cross-region null uses chr10 windows only (same LD panel and anchoring as HKDC1), so it controls chromosome architecture but not cross-chromosome variation"
+ ],
+ "inputs": [
+  "1000G phase3 chr10 VCF (targeted BGZF block retrieval)",
+  "GCST90566419_full.tsv.gz",
+  "GCST90566420-24 (same-cohort five traits)",
+  "GCST90841456/57 (GenDiP GDM)",
+  "GCST90837243_full (Liu 2h)",
+  "GCST90297790/90278617 (targeted fetch)",
+  "GCST90841458 (targeted fetch)",
+  "finngen_R13_GEST_DIABETES.gz",
+  "finngen_R13_T2D.gz (re-downloaded, 811,044,867 bytes matching R31 registration)",
+  "GCST90861010.tsv.gz",
+  "GWAS Catalog REST v2 (associations + studies)",
+  "Ensembl REST (VEP/overlap/sequence)",
+  "GTEx v2 API (R42 cached json)"
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "round": "R50",
+ "date": "2026-12-24",
+ "task": "methods-paper restructure + English translation (task #343, final approved plan item)",
+ "input_archive": "/workspace/方法学论文_中国人群复杂变异妊娠并发症计算框架.docx (Chinese proposal-style original, preserved untouched)",
+ "outputs": {
+  "main_en": "/workspace/方法学论文_英文投稿版.docx",
+  "supplement_en": "/workspace/方法学论文_英文补充材料.docx",
+  "figure": "/workspace/Figure_M1_computational_framework.png"
+ },
+ "restructure": {
+  "proposal_framing_removed": "hypotheses/work-packages/expected-outcomes chapters folded into Background (1.1-1.2), Overview (Section 2, three falsifiable hypotheses) and Discussion; schedule table demoted to supplementary",
+  "structure": "Title/Authors/Abstract(4-part)/1 Background/2 Overview(Figure 1)/3 Data resources/4 Methods(4.1-4.8)/5 Proof of concept/6 Discussion/7 Conclusion/Declarations/References",
+  "word_count": "8,770 (body incl. captions; target 7-8k, slightly above due to preserved boundary statements)",
+  "tables": "13 -> 4 main (S-data resources merged from 2; wet-lab replacement; three-ring translational chain; PoC L2G top genes) + 8 supplementary (S1 argument-chain QC, S2 16-item reviewer matrix, S3 schedule, S4 evidence grading, S5 Bayesian prediction template, S6 wording-boundary checklist, S7 premise checklist, S8 literature-authenticity checklist)",
+  "figure1": "nine-stage technical route with Go/No-Go decision and registered-downgrade branch, newly drawn in English (matplotlib, 2620x1539)",
+  "author_block": "Tian1/Li1/He1* with true superscripts; correspondence + ORCID + emails; CRediT contributions from user's 2026-12-24 designation; Funding: No; COI none",
+  "citations": "all 33 references cited in body (multi-number bracket forms included); [8] EWAS-knowledge-base exclusion sentence added in Section 3"
+ },
+ "verification": {
+  "main": "1 figure (placed after Overview first paragraph), 4 tables, 4-paragraph abstract, 0 placeholders, 0 literal ^/^ residue, superscript runs verified, sections 1-7 sequential",
+  "supplement": "8 tables with correct dimensions incl. S5 Bayesian template 5x6 (escaped-pipe bug fixed and rebuilt)",
+  "reference_numbering": "identical [1]-[33] to the Chinese original for traceability"
+ },
+ "honest_notes": [
+  "Original Chinese framework doc kept as archive; numbering inside supplement follows S1-S8, distinct from main Table 1-4",
+  "Body word count 8,770 slightly above the 7-8k plan target; all boundary statements (variant-level overlap, hypothesis-generating, prior independence) preserved verbatim in meaning rather than trimmed",
+  "PoC numbers (17 PICS sets, H4 median 0.993, 16/16>0.9, BF10 median 0.67, L2G top-10 table) carried over unchanged from the Chinese original's registered values"
+ ]
+}

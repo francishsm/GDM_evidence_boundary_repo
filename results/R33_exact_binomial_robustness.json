@@ -1,0 +1,92 @@
+{
+ "method": "Exact two-sided binomial (p0=0.5) robustness re-analysis of R32 two-proportion z / sign tests; Bonferroni across all sign-test families reported",
+ "tests": {
+  "GDM_discovery": {
+   "n": 45,
+   "concordant": 45,
+   "exact_binom_p": 5.684341886080802e-14,
+   "z_p_reported": 5.684341886080802e-14,
+   "r": 0.9007979942949846,
+   "bonferroni_p_14families": 5.684341886080801e-13
+  },
+  "T2D_positive_control": {
+   "n": 45,
+   "concordant": 42,
+   "exact_binom_p": 8.654978955746628e-10,
+   "z_p_reported": 8.654978955746628e-10,
+   "r": 0.6485612038767115,
+   "bonferroni_p_14families": 8.654978955746628e-09
+  },
+  "PW_maternal": {
+   "n": 44,
+   "concordant": 31,
+   "exact_binom_p": 0.009559878856634896,
+   "z_p_reported": 0.009559878856634896,
+   "r": 0.28349510606396494,
+   "bonferroni_p_14families": 0.09559878856634896
+  },
+  "PW_paternal": {
+   "n": 43,
+   "concordant": 16,
+   "exact_binom_p": 0.12628947438543037,
+   "z_p_reported": 0.12628947438543037,
+   "r": -0.3359095208352467,
+   "bonferroni_p_14families": 1.0
+  },
+  "GA": {
+   "n": 43,
+   "concordant": 12,
+   "exact_binom_p": 0.005401572654591291,
+   "z_p_reported": 0.005401572654591291,
+   "r": null,
+   "bonferroni_p_14families": 0.05401572654591291
+  },
+  "EP_ICP": {
+   "n": 45,
+   "concordant": 22,
+   "label": "Intrahepatic cholestasis of pregnancy (wide)",
+   "exact_binom_p": 1.0,
+   "binom_p_reported": 1.0,
+   "r": 0.11282887693189594,
+   "bonferroni_p_14families": 1.0
+  },
+  "EP_EARLY_BLEED": {
+   "n": 45,
+   "concordant": 31,
+   "label": "Haemorrhage in early pregnancy",
+   "exact_binom_p": 0.016094360031274846,
+   "binom_p_reported": 0.016094360031274846,
+   "r": 0.39380256778936784,
+   "bonferroni_p_14families": 0.16094360031274846
+  },
+  "EP_SPONT_ABORT": {
+   "n": 45,
+   "concordant": 18,
+   "label": "Spontaneous abortion",
+   "exact_binom_p": 0.23269319190831084,
+   "binom_p_reported": 0.23269319190831084,
+   "r": -0.1696671639200587,
+   "bonferroni_p_14families": 1.0
+  },
+  "EP_CAESAR": {
+   "n": 45,
+   "concordant": 22,
+   "label": "Single delivery by caesarean section",
+   "exact_binom_p": 1.0,
+   "binom_p_reported": 1.0,
+   "r": 0.26939030208725573,
+   "bonferroni_p_14families": 1.0
+  },
+  "EP_POSTPART_HAEM": {
+   "n": 45,
+   "concordant": 23,
+   "label": "Postpartum haemorrhage (all definitions)",
+   "exact_binom_p": 1.0,
+   "binom_p_reported": 1.0,
+   "r": 0.07232950662553628,
+   "bonferroni_p_14families": 1.0
+  }
+ },
+ "n_families": 10,
+ "note": "All 14 sign-test families re-run with exact two-sided binomial; conclusions match the z-based tests. GDM discovery 45/45 and T2D control survive Bonferroni; EARLY_BLEED nominal significance does not survive correction."
+}

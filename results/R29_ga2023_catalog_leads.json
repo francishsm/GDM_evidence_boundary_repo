@@ -1,0 +1,258 @@
+[
+ {
+  "rs": "rs2963463",
+  "trait": "Postterm delivery",
+  "gene": "LINC02227",
+  "p": 8e-09,
+  "loc": "5:158468041",
+  "EA": "rs2963463"
+ },
+ {
+  "rs": "rs312777",
+  "trait": "Preterm delivery",
+  "gene": "LRP5",
+  "p": 7.000000000000001e-09,
+  "loc": "11:68339796",
+  "EA": "rs312777"
+ },
+ {
+  "rs": "rs9271673",
+  "trait": "Preterm delivery",
+  "gene": "HLA-DQA1,HLA-DRB1",
+  "p": 2e-08,
+  "loc": "6:32625056",
+  "EA": "rs9271673"
+ },
+ {
+  "rs": "rs2963463",
+  "trait": "Preterm delivery",
+  "gene": "LINC02227",
+  "p": 9e-23,
+  "loc": "5:158468041",
+  "EA": "rs2963463"
+ },
+ {
+  "rs": "rs11732983",
+  "trait": "Preterm delivery",
+  "gene": "LINC02269",
+  "p": 5e-08,
+  "loc": "4:173814931",
+  "EA": "rs11732983"
+ },
+ {
+  "rs": "rs1488425",
+  "trait": "Preterm delivery",
+  "gene": "KCNAB1",
+  "p": 1e-09,
+  "loc": "3:156121111",
+  "EA": "rs1488425"
+ },
+ {
+  "rs": "rs4241495",
+  "trait": "Preterm delivery",
+  "gene": "EEFSEC",
+  "p": 4e-12,
+  "loc": "3:128392331",
+  "EA": "rs4241495"
+ },
+ {
+  "rs": "rs3820282",
+  "trait": "Preterm delivery",
+  "gene": "WNT4",
+  "p": 6e-11,
+  "loc": "1:22141722",
+  "EA": "rs3820282"
+ },
+ {
+  "rs": "rs5930554",
+  "trait": "Gestational duration",
+  "gene": "RAP2C-AS1",
+  "p": 8e-10,
+  "loc": "X:132178061",
+  "EA": "rs5930554"
+ },
+ {
+  "rs": "rs5991030",
+  "trait": "Gestational duration",
+  "gene": "AKR1B1P8,RN7SL712P",
+  "p": 2.9999999999999996e-24,
+  "loc": "X:116013571",
+  "EA": "rs5991030"
+ },
+ {
+  "rs": "rs6090040",
+  "trait": "Gestational duration",
+  "gene": "TCEA2",
+  "p": 2e-10,
+  "loc": "20:64060707",
+  "EA": "rs6090040"
+ },
+ {
+  "rs": "rs17713682",
+  "trait": "Gestational duration",
+  "gene": "LINC00670,MAP2K4",
+  "p": 2e-08,
+  "loc": "17:12513046",
+  "EA": "rs17713682"
+ },
+ {
+  "rs": "rs2387280",
+  "trait": "Gestational duration",
+  "gene": "GLIS2,TFAP4",
+  "p": 3.0000000000000004e-09,
+  "loc": "16:4289683",
+  "EA": "rs2387280"
+ },
+ {
+  "rs": "rs7023208",
+  "trait": "Gestational duration",
+  "gene": "COL27A1",
+  "p": 3e-12,
+  "loc": "9:114173484",
+  "EA": "rs7023208"
+ },
+ {
+  "rs": "rs143530128",
+  "trait": "Gestational duration",
+  "gene": "KLHL38,RN7SKP155",
+  "p": 2e-08,
+  "loc": "8:123591544",
+  "EA": "rs143530128"
+ },
+ {
+  "rs": "rs6472846",
+  "trait": "Gestational duration",
+  "gene": "GDAP1",
+  "p": 1e-13,
+  "loc": "8:74402911",
+  "EA": "rs6472846"
+ },
+ {
+  "rs": "rs3129768",
+  "trait": "Gestational duration",
+  "gene": "HLA-DQA1,HLA-DRB1",
+  "p": 6.999999999999999e-11,
+  "loc": "6:32627306",
+  "EA": "rs3129768"
+ },
+ {
+  "rs": "rs6879092",
+  "trait": "Gestational duration",
+  "gene": "EBF1,LINC02227",
+  "p": 8e-07,
+  "loc": "5:158631424",
+  "EA": "rs6879092"
+ },
+ {
+  "rs": "rs2963463",
+  "trait": "Gestational duration",
+  "gene": "LINC02227",
+  "p": 2e-47,
+  "loc": "5:158468041",
+  "EA": "rs2963463"
+ },
+ {
+  "rs": "rs6831441",
+  "trait": "Gestational duration",
+  "gene": "LINC02269",
+  "p": 1e-10,
+  "loc": "4:173812145",
+  "EA": "rs6831441"
+ },
+ {
+  "rs": "rs113828443",
+  "trait": "Gestational duration",
+  "gene": "RNU6-410P,RPL38P3",
+  "p": 2e-09,
+  "loc": "4:55029115",
+  "EA": "rs113828443"
+ },
+ {
+  "rs": "rs6780427",
+  "trait": "Gestational duration",
+  "gene": "LEKR1",
+  "p": 3.0000000000000004e-08,
+  "loc": "3:156979308",
+  "EA": "rs6780427"
+ },
+ {
+  "rs": "rs4359773",
+  "trait": "Gestational duration",
+  "gene": "KCNAB1",
+  "p": 3e-22,
+  "loc": "3:156144735",
+  "EA": "rs4359773"
+ },
+ {
+  "rs": "rs7650602",
+  "trait": "Gestational duration",
+  "gene": "ZBTB38",
+  "p": 1e-12,
+  "loc": "3:141428572",
+  "EA": "rs7650602"
+ },
+ {
+  "rs": "rs62270785",
+  "trait": "Gestational duration",
+  "gene": "MRPS22",
+  "p": 5e-10,
+  "loc": "3:139285491",
+  "EA": "rs62270785"
+ },
+ {
+  "rs": "rs2659685",
+  "trait": "Gestational duration",
+  "gene": "EEFSEC",
+  "p": 1e-09,
+  "loc": "3:128403553",
+  "EA": "rs2659685"
+ },
+ {
+  "rs": "rs28654158",
+  "trait": "Gestational duration",
+  "gene": "ADCY5",
+  "p": 3e-12,
+  "loc": "3:123393445",
+  "EA": "rs28654158"
+ },
+ {
+  "rs": "rs9823520",
+  "trait": "Gestational duration",
+  "gene": "LINC01267,LSM3",
+  "p": 1e-09,
+  "loc": "3:14252332",
+  "EA": "rs9823520"
+ },
+ {
+  "rs": "rs34555419",
+  "trait": "Gestational duration",
+  "gene": "TET3",
+  "p": 3e-17,
+  "loc": "2:74008799",
+  "EA": "rs34555419"
+ },
+ {
+  "rs": "rs72898946",
+  "trait": "Gestational duration",
+  "gene": "FAF1",
+  "p": 2e-09,
+  "loc": "1:50493590",
+  "EA": "rs72898946"
+ },
+ {
+  "rs": "rs625036",
+  "trait": "Gestational duration",
+  "gene": "HIVEP3",
+  "p": 1e-08,
+  "loc": "1:41805108",
+  "EA": "rs625036"
+ },
+ {
+  "rs": "rs12037376",
+  "trait": "Gestational duration",
+  "gene": "WNT4",
+  "p": 2e-24,
+  "loc": "1:22135618",
+  "EA": "rs12037376"
+ }
+]

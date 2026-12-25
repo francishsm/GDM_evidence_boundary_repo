@@ -1,0 +1,77 @@
+{
+ "van_de_Bunt_islet": {
+  "GLIS3": {
+   "n_qtl_raw": 22792,
+   "n_aligned": 744,
+   "lead_in": false
+  },
+  "KCNJ11": {
+   "n_qtl_raw": 19248,
+   "n_aligned": 537,
+   "lead_in": false
+  },
+  "CDKAL1": {
+   "n_qtl_raw": 8089,
+   "n_aligned": 621,
+   "lead_in": false
+  },
+  "NUDT5": {
+   "n_qtl_raw": 16235,
+   "n_aligned": 418,
+   "lead_in": false
+  },
+  "MYO5C": {
+   "n_qtl_raw": 15407,
+   "n_aligned": 259
+  }
+ },
+ "PISA_islet": {
+  "GLIS3": {
+   "n_qtl_raw": 21423,
+   "n_aligned": 724,
+   "lead_in": false
+  },
+  "KCNJ11": {
+   "n_qtl_raw": 18598,
+   "n_aligned": 545,
+   "lead_in": false
+  },
+  "CDKAL1": {
+   "n_qtl_raw": 10176,
+   "n_aligned": 634,
+   "lead_in": false
+  },
+  "NUDT5": {
+   "n_qtl_raw": 16720,
+   "n_aligned": 435,
+   "lead_in": false
+  },
+  "MYO5C": {
+   "n_qtl_raw": 15840,
+   "n_aligned": 254,
+   "lead_in": false
+  }
+ },
+ "Sun_pQTL": {
+  "GLIS3": {
+   "n_qtl_raw": 3525,
+   "n_aligned": 806
+  },
+  "KCNJ11": {
+   "n_qtl_raw": 3807,
+   "n_aligned": 546
+  },
+  "CDKAL1": {
+   "n_qtl_raw": 0,
+   "n_aligned": 0
+  },
+  "NUDT5": {
+   "n_qtl_raw": 1937,
+   "n_aligned": 469
+  },
+  "MYO5C": {
+   "n_qtl_raw": 1296,
+   "n_aligned": 345
+  }
+ }
+}

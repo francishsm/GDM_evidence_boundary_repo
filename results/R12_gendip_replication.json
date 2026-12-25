@@ -1,0 +1,787 @@
+{
+ "leads": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "chr": "9",
+   "pos": "4292083",
+   "discovery": {
+    "rs": "rs10758593",
+    "pos": 4292083,
+    "ea": "A",
+    "oa": "G",
+    "beta": 0.1854,
+    "se": 0.0223,
+    "eaf": 0.409,
+    "p": 9.567e-17
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.1901,
+     "p": 4.107e-16,
+     "se": 0.0234,
+     "eaf": 0.4321,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 0.1454021687859516
+    },
+    "GenDiP_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.1114,
+     "p": 0.0003532,
+     "se": 0.0312,
+     "eaf": 0.428,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 1.929590907899567
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0619,
+     "p": 3.044e-11,
+     "se": 0.0093,
+     "eaf": 0.4316,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 1396,
+     "H4_p12e5": 0.750206,
+     "H4_p12e6": 0.230964,
+     "H3_p12e5": 0.167349,
+     "max_SNP_PP_H4": 0.471982
+    },
+    "GenDiP_EUR": {
+     "n": 1919,
+     "H4_p12e5": 0.995792,
+     "H4_p12e6": 0.959452,
+     "H3_p12e5": 0.004208,
+     "max_SNP_PP_H4": 0.695322
+    }
+   }
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "chr": "7",
+   "pos": "127613496",
+   "discovery": {
+    "rs": "rs2233580",
+    "pos": 127613496,
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.3572,
+    "se": 0.0386,
+    "eaf": 0.0659,
+    "p": 2.38e-20
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.3403,
+     "p": 4.955e-17,
+     "se": 0.0406,
+     "eaf": 0.1171,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 0.3016741462652494
+    },
+    "GenDiP_EAS": {
+     "status": "lead_absent"
+    },
+    "GenDiP_EUR": {
+     "status": "lead_absent"
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 803,
+     "H4_p12e5": 0.96956,
+     "H4_p12e6": 0.761062,
+     "H3_p12e5": 0.013956,
+     "max_SNP_PP_H4": 0.341928
+    },
+    "GenDiP_EUR": {
+     "n": 898,
+     "H4_p12e5": 0.005691,
+     "H4_p12e6": 0.000572,
+     "H3_p12e5": 0.008428,
+     "max_SNP_PP_H4": 0.210596
+    }
+   }
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "chr": "8",
+   "pos": "117179236",
+   "discovery": {
+    "rs": "rs35859536",
+    "pos": 117179236,
+    "ea": "T",
+    "oa": "C",
+    "beta": -0.1844,
+    "se": 0.0268,
+    "eaf": 0.4253,
+    "p": 5.732e-12
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.1874,
+     "p": 2.246e-11,
+     "se": 0.028,
+     "eaf": 0.4158,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 0.07740189506927639
+    },
+    "GenDiP_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.2091,
+     "p": 3.926e-10,
+     "se": 0.0334,
+     "eaf": 0.4353,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 0.5767943121094737
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.077,
+     "p": 1.269e-15,
+     "se": 0.0096,
+     "eaf": 0.3589,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 884,
+     "H4_p12e5": 0.992888,
+     "H4_p12e6": 0.933161,
+     "H3_p12e5": 0.007111,
+     "max_SNP_PP_H4": 0.599485
+    },
+    "GenDiP_EUR": {
+     "n": 962,
+     "H4_p12e5": 0.996741,
+     "H4_p12e6": 0.968342,
+     "H3_p12e5": 0.003259,
+     "max_SNP_PP_H4": 0.801737
+    }
+   }
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "chr": "11",
+   "pos": "17393643",
+   "discovery": {
+    "rs": "rs4148646",
+    "pos": 17393643,
+    "ea": "C",
+    "oa": "G",
+    "beta": 0.0378,
+    "se": 0.0186,
+    "eaf": 0.3929,
+    "p": 0.04284
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0427,
+     "p": 0.02968,
+     "se": 0.0196,
+     "eaf": 0.378,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.18134223226988225
+    },
+    "GenDiP_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0942,
+     "p": 0.002533,
+     "se": 0.0312,
+     "eaf": 0.3473,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 1.552711837992403
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0377,
+     "p": 4.566e-05,
+     "se": 0.0092,
+     "eaf": 0.4358,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 750,
+     "H4_p12e5": 0.005439,
+     "H4_p12e6": 0.000547,
+     "H3_p12e5": 0.00426,
+     "max_SNP_PP_H4": 0.055795
+    },
+    "GenDiP_EUR": {
+     "n": 1142,
+     "H4_p12e5": 0.071942,
+     "H4_p12e6": 0.007692,
+     "H3_p12e5": 0.041494,
+     "max_SNP_PP_H4": 0.416884
+    }
+   }
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "chr": "11",
+   "pos": "92964815",
+   "discovery": {
+    "rs": "rs10466351",
+    "pos": 92964815,
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.4485,
+    "se": 0.024,
+    "eaf": 0.4311,
+    "p": 6.653e-78
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.4462,
+     "p": 2.327e-71,
+     "se": 0.025,
+     "eaf": 0.4118,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 0.06636763353484824
+    },
+    "GenDiP_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.3859,
+     "p": 3.9e-34,
+     "se": 0.0317,
+     "eaf": 0.4452,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 1.574430546025043
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.3049,
+     "p": 2.04e-237,
+     "se": 0.0093,
+     "eaf": 0.3821,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 697,
+     "H4_p12e5": 0.996407,
+     "H4_p12e6": 0.965191,
+     "H3_p12e5": 0.003593,
+     "max_SNP_PP_H4": 0.671508
+    },
+    "GenDiP_EUR": {
+     "n": 904,
+     "H4_p12e5": 0.141653,
+     "H4_p12e6": 0.016235,
+     "H3_p12e5": 0.858347,
+     "max_SNP_PP_H4": 1.0
+    }
+   }
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "chr": "7",
+   "pos": "15023805",
+   "discovery": {
+    "rs": "rs10487796",
+    "pos": 15023805,
+    "ea": "A",
+    "oa": "T",
+    "beta": -0.0683,
+    "se": 0.0211,
+    "eaf": 0.3553,
+    "p": 0.001204
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0729,
+     "p": 0.0009599,
+     "se": 0.0221,
+     "eaf": 0.342,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.15054722628522102
+    },
+    "GenDiP_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0385,
+     "p": 0.2243,
+     "se": 0.0317,
+     "eaf": 0.3136,
+     "same_direction": true,
+     "nominal_p_lt_05": false,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.7825593555038234
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0261,
+     "p": 0.004594,
+     "se": 0.0092,
+     "eaf": 0.5149,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 1074,
+     "H4_p12e5": 0.011108,
+     "H4_p12e6": 0.001122,
+     "H3_p12e5": 0.01267,
+     "max_SNP_PP_H4": 0.064954
+    },
+    "GenDiP_EUR": {
+     "n": 1539,
+     "H4_p12e5": 0.105351,
+     "H4_p12e6": 0.011639,
+     "H3_p12e5": 0.019514,
+     "max_SNP_PP_H4": 0.379062
+    }
+   }
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "chr": "6",
+   "pos": "20680447",
+   "discovery": {
+    "rs": "rs9348441",
+    "pos": 20680447,
+    "ea": "A",
+    "oa": "T",
+    "beta": 0.2529,
+    "se": 0.0178,
+    "eaf": 0.4088,
+    "p": 6.676e-46
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.2601,
+     "p": 1.221e-44,
+     "se": 0.0186,
+     "eaf": 0.3541,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 0.27966701469214994
+    },
+    "GenDiP_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.272,
+     "p": 1.753e-19,
+     "se": 0.0301,
+     "eaf": 0.3675,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 0.5461938091443798
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.1014,
+     "p": 5.422e-25,
+     "se": 0.0098,
+     "eaf": 0.3124,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 755,
+     "H4_p12e5": 0.993669,
+     "H4_p12e6": 0.940106,
+     "H3_p12e5": 0.006331,
+     "max_SNP_PP_H4": 0.435356
+    },
+    "GenDiP_EUR": {
+     "n": 1319,
+     "H4_p12e5": 0.996763,
+     "H4_p12e6": 0.968547,
+     "H3_p12e5": 0.003237,
+     "max_SNP_PP_H4": 0.905035
+    }
+   }
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "chr": "5",
+   "pos": "96391471",
+   "discovery": {
+    "rs": "rs2882298",
+    "pos": 96391471,
+    "ea": "A",
+    "oa": "G",
+    "beta": 0.1052,
+    "se": 0.0178,
+    "eaf": 0.6647,
+    "p": 3.279e-09
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0891,
+     "p": 1.576e-06,
+     "se": 0.0186,
+     "eaf": 0.6668,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.6253665189643923
+    },
+    "GenDiP_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.1303,
+     "p": 2.117e-05,
+     "se": 0.0306,
+     "eaf": 0.6741,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.7090282322676363
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.1315,
+     "p": 3.971e-39,
+     "se": 0.0101,
+     "eaf": 0.6942,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 808,
+     "H4_p12e5": 0.943357,
+     "H4_p12e6": 0.624826,
+     "H3_p12e5": 0.041486,
+     "max_SNP_PP_H4": 0.179283
+    },
+    "GenDiP_EUR": {
+     "n": 992,
+     "H4_p12e5": 0.962261,
+     "H4_p12e6": 0.718292,
+     "H3_p12e5": 0.037727,
+     "max_SNP_PP_H4": 0.185078
+    }
+   }
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "chr": "20",
+   "pos": "22576461",
+   "discovery": {
+    "rs": "rs6113722",
+    "pos": 22576461,
+    "ea": "A",
+    "oa": "G",
+    "beta": -0.1555,
+    "se": 0.0238,
+    "eaf": 0.1432,
+    "p": 6.993e-11
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.1684,
+     "p": 1.344e-11,
+     "se": 0.0249,
+     "eaf": 0.1569,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": 0.37451135511460953
+    },
+    "GenDiP_EAS": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.1706,
+     "p": 0.0001684,
+     "se": 0.0453,
+     "eaf": 0.155,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.2950857043910468
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.1567,
+     "p": 3.289e-10,
+     "se": 0.0249,
+     "eaf": 0.0389,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": true,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 1200,
+     "H4_p12e5": 0.853894,
+     "H4_p12e6": 0.36886,
+     "H3_p12e5": 0.057893,
+     "max_SNP_PP_H4": 0.475912
+    },
+    "GenDiP_EUR": {
+     "n": 1137,
+     "H4_p12e5": 0.959605,
+     "H4_p12e6": 0.703755,
+     "H3_p12e5": 0.040393,
+     "max_SNP_PP_H4": 0.423425
+    }
+   }
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "chr": "10",
+   "pos": "12260608",
+   "discovery": {
+    "rs": "rs10795945",
+    "pos": 12260608,
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.1003,
+    "se": 0.0227,
+    "eaf": 0.5649,
+    "p": 1.014e-05
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0946,
+     "p": 6.985e-05,
+     "se": 0.0238,
+     "eaf": 0.5849,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.17330672623524915
+    },
+    "GenDiP_EAS": {
+     "status": "lead_absent"
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": 0.0305,
+     "p": 0.001982,
+     "se": 0.0098,
+     "eaf": 0.3189,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 894,
+     "H4_p12e5": 0.230111,
+     "H4_p12e6": 0.029021,
+     "H3_p12e5": 0.061584,
+     "max_SNP_PP_H4": 0.60764
+    },
+    "GenDiP_EUR": {
+     "n": 1416,
+     "H4_p12e5": 0.87879,
+     "H4_p12e6": 0.420295,
+     "H3_p12e5": 0.040165,
+     "max_SNP_PP_H4": 0.958669
+    }
+   }
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "chr": "15",
+   "pos": "52295543",
+   "discovery": {
+    "rs": "rs149336329",
+    "pos": 52295543,
+    "ea": "T",
+    "oa": "G",
+    "beta": -0.2461,
+    "se": 0.0632,
+    "eaf": 0.0484,
+    "p": 9.888e-05
+   },
+   "leads": {
+    "Liu2026": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.2114,
+     "p": 0.001222,
+     "se": 0.0654,
+     "eaf": 0.048,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": 0.3815399012930937
+    },
+    "GenDiP_EAS": {
+     "status": "lead_absent"
+    },
+    "GenDiP_EUR": {
+     "status": "OK",
+     "sign": 1,
+     "beta_aligned": -0.0889,
+     "p": 0.001224,
+     "se": 0.0275,
+     "eaf": 0.0336,
+     "same_direction": true,
+     "nominal_p_lt_05": true,
+     "gws_p_lt_5e8": false,
+     "z_diff_vs_Gu": null
+    }
+   },
+   "coloc": {
+    "GenDiP_EAS": {
+     "n": 1131,
+     "H4_p12e5": 0.780005,
+     "H4_p12e6": 0.26175,
+     "H3_p12e5": 0.039949,
+     "max_SNP_PP_H4": 0.202673
+    },
+    "GenDiP_EUR": {
+     "n": 1030,
+     "H4_p12e5": 0.052967,
+     "H4_p12e6": 0.005562,
+     "H3_p12e5": 0.026207,
+     "max_SNP_PP_H4": 0.383352
+    }
+   }
+  }
+ ],
+ "window_bp": 250000,
+ "sources": [
+  "Gu2025",
+  "Liu2026",
+  "GenDiP_EAS",
+  "GenDiP_EUR"
+ ],
+ "note": "GenDiP_EAS=GCST90841456 (4346 cases/23286 controls); GenDiP_EUR=GCST90841457 (29640 cases/736610 controls)",
+ "summary": {
+  "Liu2026": {
+   "n_OK": 11,
+   "n_same_direction": 11,
+   "n_nominal_p05": 11,
+   "n_GWS": 6,
+   "mean_z_diff_vs_Gu": 0.25064789259181125,
+   "median_z_diff_vs_Gu": 0.18134223226988225,
+   "n_z_lt_05": 10,
+   "KS_D_vs_halfnormal": 0.37477344688671843,
+   "KS_p": 0.06795584003622429,
+   "n_H4_ge08_p12e5": 0,
+   "n_H4_ge08_p12e6": 0
+  },
+  "GenDiP_EAS": {
+   "n_OK": 8,
+   "n_same_direction": 8,
+   "n_nominal_p05": 7,
+   "n_GWS": 3,
+   "mean_z_diff_vs_Gu": 0.9957993381666717,
+   "median_z_diff_vs_Gu": 0.7457937938857299,
+   "n_z_lt_05": 1,
+   "KS_D_vs_halfnormal": 0.5786754150488741,
+   "KS_p": 0.005074264665441604,
+   "n_H4_ge08_p12e5": 6,
+   "n_H4_ge08_p12e6": 3
+  },
+  "GenDiP_EUR": {
+   "n_OK": 10,
+   "n_same_direction": 10,
+   "n_nominal_p05": 10,
+   "n_GWS": 6,
+   "mean_z_diff_vs_Gu": null,
+   "median_z_diff_vs_Gu": null,
+   "n_z_lt_05": 0,
+   "KS_D_vs_halfnormal": null,
+   "KS_p": null,
+   "n_H4_ge08_p12e5": 6,
+   "n_H4_ge08_p12e6": 3
+  }
+ }
+}

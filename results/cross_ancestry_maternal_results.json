@@ -1,0 +1,100 @@
+{
+ "rows": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "disc_beta": 0.1854,
+   "dingo_maternal_beta": 0.0426554115473792,
+   "p_m": 0.000209602102930392,
+   "direction_concordant": true,
+   "maternal_sig": true
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "disc_beta": -0.1844,
+   "dingo_maternal_beta": -0.0248109076315829,
+   "p_m": 0.0148718615611827,
+   "direction_concordant": true,
+   "maternal_sig": true
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "disc_beta": -0.0378,
+   "dingo_maternal_beta": 0.017698749068175,
+   "p_m": 0.0741638226585041,
+   "direction_concordant": false,
+   "maternal_sig": false
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "disc_beta": 0.4485,
+   "dingo_maternal_beta": 0.105876777915791,
+   "p_m": 9.01685568603425e-26,
+   "direction_concordant": true,
+   "maternal_sig": true
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "disc_beta": -0.0683,
+   "dingo_maternal_beta": -0.00825604999519638,
+   "p_m": 0.400372672663619,
+   "direction_concordant": true,
+   "maternal_sig": false
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "disc_beta": 0.2529,
+   "dingo_maternal_beta": 0.0509892065488872,
+   "p_m": 2.45574573427534e-07,
+   "direction_concordant": true,
+   "maternal_sig": true
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "disc_beta": -0.1052,
+   "dingo_maternal_beta": 0.0293736660943441,
+   "p_m": 0.00297887599124558,
+   "direction_concordant": false,
+   "maternal_sig": true
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "disc_beta": -0.1555,
+   "dingo_maternal_beta": -0.0417872318033143,
+   "p_m": 6.61800660342202e-05,
+   "direction_concordant": true,
+   "maternal_sig": true
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "disc_beta": -0.1003,
+   "dingo_maternal_beta": 0.00547634487792812,
+   "p_m": 0.582782371547038,
+   "direction_concordant": false,
+   "maternal_sig": false
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "disc_beta": -0.2461,
+   "dingo_maternal_beta": -0.0236303877453357,
+   "p_m": 0.0217844440653115,
+   "direction_concordant": true,
+   "maternal_sig": true
+  }
+ ],
+ "n_concordant": 7,
+ "n_total": 10,
+ "spearman_rho": 0.8666666666666665,
+ "spearman_p": 0.0011735381801554685,
+ "concordant_among_sig": 6,
+ "n_sig": 7
+}

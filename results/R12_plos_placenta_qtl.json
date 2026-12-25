@@ -1,0 +1,60 @@
+{
+ "eQTL": {
+  "n_rows": 985,
+  "n_unique_genes": 615,
+  "top_genes": [
+   [
+    "CD46",
+    14
+   ],
+   [
+    "CLEC4M",
+    12
+   ],
+   [
+    "MIER1",
+    10
+   ],
+   [
+    "IP6K2",
+    8
+   ],
+   [
+    "CHRM2",
+    8
+   ]
+  ],
+  "candidate_hits": [],
+  "hypergeom_P_le": 0.7091792219468789,
+  "background_coverage_pct": 3.075
+ },
+ "mQTL": {
+  "n_rows": 4342,
+  "n_unique_genes": 2421,
+  "top_genes": [
+   [
+    "SMOC2",
+    47
+   ],
+   [
+    "TCERG1L",
+    45
+   ],
+   [
+    "TAP2",
+    40
+   ],
+   [
+    "GPR133",
+    38
+   ],
+   [
+    "PSMB8",
+    25
+   ]
+  ],
+  "candidate_hits": [],
+  "hypergeom_P_le": 0.2417916683850275,
+  "background_coverage_pct": 12.105
+ }
+}

@@ -1,0 +1,198 @@
+{
+ "rs77864822": {
+  "Gu2025_GDM_discovery": {
+   "chromosome": "12",
+   "base_pair_location": "97454997",
+   "effect_allele": "A",
+   "other_allele": "G",
+   "effect_allele_frequency": "0.9561",
+   "beta": "-0.0219",
+   "standard_error": "0.0904",
+   "p_value": "0.8083"
+  },
+  "FinnGen_GDM": {
+   "#chrom": "12",
+   "pos": "97454997",
+   "ref": "A",
+   "alt": "G",
+   "af_alt": "0.0927246",
+   "beta": "-0.115728",
+   "sebeta": "0.0191804",
+   "pval": "1.60265e-09"
+  },
+  "FinnGen_T2D": {
+   "#chrom": "12",
+   "pos": "97454997",
+   "ref": "A",
+   "alt": "G",
+   "af_alt": "0.0924037",
+   "beta": "-0.0634856",
+   "sebeta": "0.00986383",
+   "pval": "1.22504e-10"
+  },
+  "EGG_maternal_GA": {
+   "CHR_hg19": "12",
+   "POS_hg19": "97848775",
+   "REF": "A",
+   "EFF": "G",
+   "EAF": "0.08789999999999998",
+   "BETA": "0.0071",
+   "SE": "0.1014",
+   "PVALUE": "0.9441",
+   "TOTALSAMPLESIZE": "128499"
+  },
+  "EGG_PW_maternal": {
+   "Allele1": "a",
+   "Allele2": "g",
+   "Freq1": "0.9294",
+   "Effect": "0.0125",
+   "StdErr": "0.0113",
+   "P-value": "0.2672",
+   "TOTALSAMPLESIZE": "61119"
+  },
+  "EGG_PW_paternal": {
+   "Allele1": "a",
+   "Allele2": "g",
+   "Freq1": "0.9287",
+   "Effect": "0.0116",
+   "StdErr": "0.0122",
+   "P-value": "0.3431",
+   "TOTALSAMPLESIZE": "52261"
+  },
+  "SD4_EUR_meta": {
+   "chr": 12,
+   "pos38": 97454997,
+   "EA": "A",
+   "NEA": "G",
+   "gene": "RMST",
+   "assocP": "1,80E\u221214",
+   "ancP": "1,06E\u221202",
+   "resP": "1,30E\u221201",
+   "pops": {
+    "EUR": {
+     "EAF": 0.09060000000000001,
+     "beta": -0.1327,
+     "se": 0.0166,
+     "p": 1.538e-15
+    },
+    "EAS": {
+     "EAF": 0.04090000000000005,
+     "beta": 0.2267,
+     "se": 0.131,
+     "p": 0.08349
+    },
+    "SAS": {
+     "EAF": 0.05049999999999999,
+     "beta": -0.1435,
+     "se": 0.1401,
+     "p": 0.3054
+    },
+    "AFR": {
+     "EAF": 0.031000000000000028,
+     "beta": -0.1472,
+     "se": 0.4036,
+     "p": 0.7152
+    },
+    "HIS": {
+     "EAF": 0.034399999999999986,
+     "beta": 0.1733,
+     "se": 0.3115,
+     "p": 0.5781
+    }
+   }
+  }
+ },
+ "rs76895963": {
+  "FinnGen_GDM": {
+   "#chrom": "12",
+   "pos": "4275678",
+   "ref": "T",
+   "alt": "G",
+   "af_alt": "0.0301777",
+   "beta": "-0.255303",
+   "sebeta": "0.0346862",
+   "pval": "1.834e-13"
+  },
+  "FinnGen_T2D": {
+   "#chrom": "12",
+   "pos": "4275678",
+   "ref": "T",
+   "alt": "G",
+   "af_alt": "0.0302932",
+   "beta": "-0.466281",
+   "sebeta": "0.0183474",
+   "pval": "1.76604e-142"
+  },
+  "EGG_maternal_GA": {
+   "CHR_hg19": "12",
+   "POS_hg19": "4384844",
+   "REF": "G",
+   "EFF": "T",
+   "EAF": "0.9661",
+   "BETA": "-0.9469",
+   "SE": "0.1951",
+   "PVALUE": "1.221e-06",
+   "TOTALSAMPLESIZE": "127177"
+  },
+  "EGG_PW_maternal": {
+   "Allele1": "t",
+   "Allele2": "g",
+   "Freq1": "0.9770",
+   "Effect": "-0.0141",
+   "StdErr": "0.0265",
+   "P-value": "0.5942",
+   "TOTALSAMPLESIZE": "41356"
+  },
+  "EGG_PW_paternal": {
+   "Allele1": "t",
+   "Allele2": "g",
+   "Freq1": "0.9777",
+   "Effect": "-0.0035",
+   "StdErr": "0.0307",
+   "P-value": "0.9083",
+   "TOTALSAMPLESIZE": "31473"
+  },
+  "SD4_EUR_meta": {
+   "chr": 12,
+   "pos38": 4275678,
+   "EA": "T",
+   "NEA": "G",
+   "gene": "CCND2",
+   "assocP": "5,32E\u221219",
+   "ancP": "9,16E\u221201",
+   "resP": "1,24E\u221201",
+   "pops": {
+    "EUR": {
+     "EAF": 0.027800000000000047,
+     "beta": -0.3095,
+     "se": 0.0325,
+     "p": 1.696e-21
+    },
+    "EAS": {
+     "EAF": "-",
+     "beta": "-",
+     "se": "-",
+     "p": "-"
+    },
+    "SAS": {
+     "EAF": 0.012499999999999956,
+     "beta": -0.1449,
+     "se": 0.4323,
+     "p": 0.7375
+    },
+    "AFR": {
+     "EAF": "-",
+     "beta": "-",
+     "se": "-",
+     "p": "-"
+    },
+    "HIS": {
+     "EAF": 0.006099999999999994,
+     "beta": -0.843,
+     "se": 0.7803,
+     "p": 0.28
+    }
+   }
+  }
+ }
+}

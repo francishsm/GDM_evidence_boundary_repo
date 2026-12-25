@@ -1,0 +1,169 @@
+{
+ "GLIS3": {
+  "symbol": "GLIS3",
+  "tractable_modalities": [],
+  "tractability_labels": [],
+  "n_safety": 0,
+  "safety_events": []
+ },
+ "PAX4": {
+  "symbol": "PAX4",
+  "tractable_modalities": [],
+  "tractability_labels": [],
+  "n_safety": 0,
+  "safety_events": []
+ },
+ "SLC30A8": {
+  "symbol": "SLC30A8",
+  "tractable_modalities": [
+   "AB"
+  ],
+  "tractability_labels": [
+   "GO CC high conf",
+   "Human Protein Atlas loc",
+   "UniProt SigP or TMHMM",
+   "UniProt loc high conf"
+  ],
+  "n_safety": 0,
+  "safety_events": []
+ },
+ "KCNJ11": {
+  "symbol": "KCNJ11",
+  "tractable_modalities": [
+   "AB",
+   "OC",
+   "PR",
+   "SM"
+  ],
+  "tractability_labels": [
+   "Advanced Clinical",
+   "Approved Drug",
+   "Database Ubiquitination",
+   "Druggable Family",
+   "GO CC high conf",
+   "Half-life Data",
+   "High-Quality Ligand",
+   "Small Molecule Binder"
+  ],
+  "n_safety": 15,
+  "safety_events": [
+   "abnormal pulse",
+   "atrioventricular block",
+   "cardiac arrhythmia",
+   "cardiac lesions"
+  ]
+ },
+ "MTNR1B": {
+  "symbol": "MTNR1B",
+  "tractable_modalities": [
+   "AB",
+   "PR",
+   "SM"
+  ],
+  "tractability_labels": [
+   "Approved Drug",
+   "Druggable Family",
+   "GO CC high conf",
+   "High-Quality Ligand",
+   "Small Molecule Binder",
+   "Structure with Ligand",
+   "UniProt SigP or TMHMM",
+   "UniProt loc med conf"
+  ],
+  "n_safety": 9,
+  "safety_events": [
+   "abdominal pain",
+   "decreased anxiety",
+   "decreased blood pressure",
+   "decreased memory"
+  ]
+ },
+ "DGKB": {
+  "symbol": "DGKB",
+  "tractable_modalities": [
+   "AB",
+   "PR"
+  ],
+  "tractability_labels": [
+   "Database Ubiquitination",
+   "GO CC high conf",
+   "Human Protein Atlas loc",
+   "UniProt loc high conf",
+   "UniProt loc med conf"
+  ],
+  "n_safety": 2,
+  "safety_events": [
+   "less weight gain",
+   "more weight gain"
+  ]
+ },
+ "CDKAL1": {
+  "symbol": "CDKAL1",
+  "tractable_modalities": [
+   "AB",
+   "PR"
+  ],
+  "tractability_labels": [
+   "Database Ubiquitination",
+   "Half-life Data",
+   "UniProt SigP or TMHMM"
+  ],
+  "n_safety": 0,
+  "safety_events": []
+ },
+ "PCSK1": {
+  "symbol": "PCSK1",
+  "tractable_modalities": [
+   "AB",
+   "PR",
+   "SM"
+  ],
+  "tractability_labels": [
+   "High-Quality Ligand",
+   "Small Molecule Binder",
+   "UniProt SigP or TMHMM"
+  ],
+  "n_safety": 0,
+  "safety_events": []
+ },
+ "FOXA2": {
+  "symbol": "FOXA2",
+  "tractable_modalities": [],
+  "tractability_labels": [],
+  "n_safety": 2,
+  "safety_events": [
+   "regulation of transcription factor activity",
+   "Increased, Liver Steatosis"
+  ]
+ },
+ "NUDT5": {
+  "symbol": "NUDT5",
+  "tractable_modalities": [
+   "PR",
+   "SM"
+  ],
+  "tractability_labels": [
+   "Database Ubiquitination",
+   "Half-life Data",
+   "High-Quality Pocket",
+   "Structure with Ligand",
+   "UniProt Ubiquitination"
+  ],
+  "n_safety": 0,
+  "safety_events": []
+ },
+ "MYO5C": {
+  "symbol": "MYO5C",
+  "tractable_modalities": [
+   "PR",
+   "SM"
+  ],
+  "tractability_labels": [
+   "Database Ubiquitination",
+   "Half-life Data",
+   "Structure with Ligand"
+  ],
+  "n_safety": 0,
+  "safety_events": []
+ }
+}

@@ -1,0 +1,228 @@
+{
+ "n_weight_sets": 14,
+ "KCNJ11_rank_range": [
+  2,
+  7
+ ],
+ "KCNJ11_rank_median": 4,
+ "n_distinct_top4": 3,
+ "top4_sets": [
+  [
+   "CDKAL1",
+   "SLC30A8",
+   "MTNR1B",
+   "KCNJ11"
+  ],
+  [
+   "CDKAL1",
+   "SLC30A8",
+   "MTNR1B",
+   "DGKB"
+  ],
+  [
+   "CDKAL1",
+   "KCNJ11",
+   "SLC30A8",
+   "MTNR1B"
+  ]
+ ],
+ "detail": [
+  {
+   "w": [
+    0.2,
+    0.33,
+    0.47
+   ],
+   "KCNJ11_rank": 7,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "DGKB"
+   ]
+  },
+  {
+   "w": [
+    0.2,
+    0.34,
+    0.46
+   ],
+   "KCNJ11_rank": 7,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "DGKB"
+   ]
+  },
+  {
+   "w": [
+    0.2,
+    0.5,
+    0.3
+   ],
+   "KCNJ11_rank": 2,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "SLC30A8",
+    "MTNR1B"
+   ]
+  },
+  {
+   "w": [
+    0.33,
+    0.2,
+    0.47
+   ],
+   "KCNJ11_rank": 6,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "DGKB"
+   ]
+  },
+  {
+   "w": [
+    0.33,
+    0.33,
+    0.34
+   ],
+   "KCNJ11_rank": 4,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "KCNJ11"
+   ]
+  },
+  {
+   "w": [
+    0.33,
+    0.34,
+    0.33
+   ],
+   "KCNJ11_rank": 4,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "KCNJ11"
+   ]
+  },
+  {
+   "w": [
+    0.33,
+    0.5,
+    0.17
+   ],
+   "KCNJ11_rank": 2,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "SLC30A8",
+    "MTNR1B"
+   ]
+  },
+  {
+   "w": [
+    0.34,
+    0.2,
+    0.46
+   ],
+   "KCNJ11_rank": 5,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "DGKB"
+   ]
+  },
+  {
+   "w": [
+    0.34,
+    0.33,
+    0.33
+   ],
+   "KCNJ11_rank": 4,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "KCNJ11"
+   ]
+  },
+  {
+   "w": [
+    0.34,
+    0.34,
+    0.32
+   ],
+   "KCNJ11_rank": 4,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "KCNJ11"
+   ]
+  },
+  {
+   "w": [
+    0.34,
+    0.5,
+    0.16
+   ],
+   "KCNJ11_rank": 2,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "SLC30A8",
+    "MTNR1B"
+   ]
+  },
+  {
+   "w": [
+    0.5,
+    0.2,
+    0.3
+   ],
+   "KCNJ11_rank": 4,
+   "top4": [
+    "CDKAL1",
+    "SLC30A8",
+    "MTNR1B",
+    "KCNJ11"
+   ]
+  },
+  {
+   "w": [
+    0.5,
+    0.33,
+    0.17
+   ],
+   "KCNJ11_rank": 2,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "SLC30A8",
+    "MTNR1B"
+   ]
+  },
+  {
+   "w": [
+    0.5,
+    0.34,
+    0.16
+   ],
+   "KCNJ11_rank": 2,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "SLC30A8",
+    "MTNR1B"
+   ]
+  }
+ ],
+ "interpretation": "在覆盖证据/转化/审慎不同相对权重的网格中,KCNJ11排序随审慎权重上升而后移,证明\"高安全警示导致排序下调\"完全由审慎权重驱动、稳健可预期;top4集合随权重变化的程度反映该排序为提示性而非定论。"
+}

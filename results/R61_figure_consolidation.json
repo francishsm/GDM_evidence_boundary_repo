@@ -1,0 +1,47 @@
+{
+  "round": "R61",
+  "date": "2026-12-25",
+  "scope": "user-requested figure consolidation: integrate related panels into multi-panel figures (3-9 panels each) and reduce total figure count; main manuscript 9 figures -> 4 figures, 15 panels preserved",
+  "backup": "/workspace/存档_R61图组合并前_20261225_0232/ (main manuscript byte copy, md5_before 3bda4326b6904d9a43a46e66c03178e2 = R60 final)",
+  "new_figure_map": {
+    "Figure 1 (Main-line evidence overview; slot of old Fig 1, display 6.10x3.81 in)": "A roadmap (old Fig1) | B conditional maternal vs fetal effects (old Fig8) | C cross-study forest plot (old Fig2)",
+    "Figure 2 (External colocalization and cross-ancestry audit; slot of old Fig 3, display 6.10x6.57 in)": "A platform-internal vs external dumbbell (old Fig3) | B tissue/dataset coloc heatmap (old Fig5A) | C direction consistency (old Fig4A) | D divergence sources (old Fig4B) | E cross-ancestry beta (old Fig5B) | F heterogeneity I2 (old Fig5C)",
+    "Figure 3 (HKDC1 evidence chain with two-layer negative-control calibration; slot of old Fig 6, display 6.10x6.92 in)": "A six-stage chain incl. negative-control summary box (old Fig6) | B calibrated permutation null (old Fig7 layer 1) | C structural region null (old Fig7 layer 2)",
+    "Figure 4 (Evidence grading and translational prioritization; slot of old Fig 9, display 6.10x1.72 in)": "A PMID corroboration | B two-axis grading | C priority score (old Fig9 A/B/C re-sliced and relabelled)"
+  },
+  "deleted_slots": ["old Figure 2 slot (content -> new Fig 1C)", "old Figure 4 slot (-> 2C, 2D)", "old Figure 5 slot (-> 2B, 2E, 2F)", "old Figure 7 slot (-> 3B, 3C)", "old Figure 8 slot (-> 1B)"],
+  "compositing": {
+    "method": "PIL downscale-only compositing at native panel resolution; letter bands (DejaVu Sans Bold 58 px, 80 px band) added above each panel; panel slices located by whitespace-column detection (old Fig4 split x=2338, old Fig7 split x=1396, old Fig9 splits x=1345/2638, old Fig5 composite regions known from R60 build)",
+    "no_panel_content_lost": "all 15 panels from the 9 original figures are present in the 4 new figures; no negative-control, boundary or HKDC1 content dropped",
+    "letters": "no original figure had embedded panel letters (verified visually); captions previously referenced letters not printed in images - R61 adds visible A-F labels, fixing this pre-existing defect"
+  },
+  "editor_channel": "editor_sdk only (doc_insert_paragraph_with_text empty-para split + doc_insert_image with explicit w/h at 96 dpi + doc_insert_paragraph_with_text caption + doc_delete_paragraph); doc_replace_image NOT used because it cannot change the drawing extent; insertion semantics verified on a scratch copy first (boundary insertion corrupts headings - avoided)",
+  "body_pointer_remapping": [
+    "Figure 1 consolidates -> Figure 1A consolidates (roadmap)",
+    "Table 2 and Figure 2 use -> Table 2 and Figure 1C use (forest)",
+    "computable genes (Figure 3) -> (Figure 2A) (dumbbell)",
+    "P=0.0078; Figure 4) -> Figure 2C) (direction consistency)",
+    "(Figure 5; GLIS3 and DGKB losing heterogeneity) -> (Figure 2F; ...) (heterogeneity I2)",
+    "rs10762264 unique (Figure 6) -> (Figure 3A) (HKDC1 chain)",
+    "as specified (Figure 7) -> (Figure 3B,C) (negative controls)",
+    "was undetected (Figure 8) -> (Figure 1B) (maternal/fetal)",
+    "matrix (Figure 9B,C) -> (Figure 4B,C)",
+    "transparent score (Figure 9) -> (Figure 4C)",
+    "word-count line Figures: 9 -> Figures: 4 (Tables unchanged: 6; declared main-text word count 8,084 unaffected - all reference edits are single-token)"
+  ],
+  "captions": "four merged captions written (Figure 1 evidence-overview 877 chars; Figure 2 audit 1084; Figure 3 HKDC1 1862; Figure 4 grading 495), Unicode math notation matched to house style (x10^-5 superscripts, beta, >=, I-squared, +/-)",
+  "verification_after_editing": {
+    "caption_image_pairing": "4 drawings == 4 captions, document-order 1:1 programmatically verified",
+    "residual_scan": "old 'Figure 5./6./7./8./9./10' captions and '(Figure 5..9)' body refs = 0 residual",
+    "empty_paragraphs": 0,
+    "dpi": "all four figures >= 464 effective dpi at display width",
+    "aspect": "image aspect == extent aspect within 0.2% (no distortion)",
+    "md5_after": {"投稿稿件_Frontiers英文稿_压缩投稿版.docx": "ad73b09d29a1139226fa1181d5e76f69"}
+  },
+  "figure_package": {
+    "folder": "/workspace/投稿图片合规版_R61/",
+    "contents": "Figure1-4.png + manifest.json",
+    "note": "supersedes 投稿图片合规版_R60 (9-figure era, kept for provenance)"
+  },
+  "supplementary_and_cover_letter": "checked: supplementary legacy captions ('Figure 4/5/8/11' of its own embedded figures) carry no cross-document pointers and were not touched; cover letter has no figure references; supplementary methods/results unaffected"
+}

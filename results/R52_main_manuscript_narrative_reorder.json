@@ -1,0 +1,40 @@
+{
+  "round": "R52",
+  "date": "2026-12-24",
+  "task": "Narrative-order restructuring of the main submission manuscript (投稿稿件_Frontiers英文稿_压缩投稿版.docx) per user request: reorder 目的/方法/结果/结论/讨论 narrative for stricter logic; methods paper audited and confirmed already canonical (no moves needed).",
+  "changes": {
+    "results_reorder": [
+      "Old 3.13 was an incoherent grab-bag: power bounds + evidence grading text followed by unrelated HKDC1 East-Asian replication / colocalization / SuSiE paragraphs plus Figures 9-10.",
+      "New 3.13 Rigor reinforcement = power bounds (old para) + evidence grading + appended palindromic-arbitration worst-case sensitivity sentence (moved from old 3.13 opening).",
+      "New 3.14 A prespecified single-locus case study: the HKDC1 pregnancy-specific signature = rewritten opening (signature class-vs-isolated test with prespecified criteria, now citing Figure 6) + East-Asian counterpart para + HKDC1 colocalization/SuSiE para + old Figures 9/10.",
+      "New 3.15 Conditional maternal versus fetal genetic effects (whole block moved up from old 3.16, incl. Figure 8) - maternal-fetal attribution now precedes translational sections.",
+      "New 3.16 Druggability and translational shortlist (renumbered from old 3.14).",
+      "New 3.17 Translational three-dimensional priority matrix (renumbered from old 3.15); Results now end with the translational shortlist, matching the Figure 1 six-stage roadmap."
+    ],
+    "figure_renumbering": "Order-of-appearance compliance restored: old Fig9->Fig6 (HKDC1 evidence chain), old Fig10->Fig7 (two-layer negative control), old Fig8->Fig8 unchanged, old Fig6->Fig9 (grading+ranking), old Fig7->Fig10 (prioritization). Captions and in-text citations swapped via placeholder sequence (6 doc_find/replace passes, occurrence counts verified before each).",
+    "new_citations": [
+      "Figure 4 first in-text citation added in 3.11 (8/8 direction-consistent, sign test P=0.0078).",
+      "Figure 6 citation added in new 3.14 opening (relaxing criteria still leaves rs10762264 unique).",
+      "Figure 7 first in-text citation added in 3.14 (Negative controls behave as specified).",
+      "Figure 10 first in-text citation added in 3.17 (transparent score)."
+    ],
+    "cross_reference_updates": [
+      "Roadmap paragraph rewritten: seventeen numbered subsections in a layered narrative (QC 3.1-3.2, discovery+characterization 3.3-3.7, orthogonal recompute 3.8-3.9, audits+rigor 3.10-3.13, HKDC1 case 3.14, maternal-fetal attribution 3.15, translational priority 3.16-3.17).",
+      "Figure 1 caption: three-dimensional score now (3.17).",
+      "Figure 6/7 captions: orthogonal-evidence pointer (3.13-3.15) -> (3.8-3.9, 3.13)."
+    ],
+    "discussion_reorder": [
+      "GLIS3 locus-level juxtaposition paragraph moved from after 4.1 Summary (where it dangled after the summary) to immediately after Mechanism layer, restoring Overview -> KCNJ11 trap -> reviewer questions -> scarce pregnancy signal -> cross-ancestry -> HKDC1 -> mechanism layer -> GLIS3 boundary illustration -> positioning -> limitations -> 4.1 Summary and boundary."
+    ]
+  },
+  "verification": {
+    "results_headings": "3.1-3.17 sequential, no gaps/duplicates",
+    "figure_caption_order": "1,2,3,4,5,6,7,8,9,10 strictly increasing at first appearance",
+    "figure_citation_completeness": "all 10 figures have caption + >=1 in-text citation; first-citation order 1->10",
+    "residual_check": "zero occurrences of stale refs (sixteen numbered / 3.13-3.15 / 3.14-3.15 / maternal-fetal decomposition (3.16) / three-dimensional score (3.15))",
+    "word_count": "paragraph words ~9,402 (net +~1 word vs 9,361; text moved, not added)"
+  },
+  "methods_paper_audit": "Structure confirmed canonical (Background 1.1-1.2 -> Overview -> Figure legend -> Data resources -> Methods 4.1-4.8 -> PoC 5.1-5.3 -> Discussion 6.1-6.4 -> Conclusion 7 -> declarations); all section cross-references resolve; no moves performed.",
+  "backup": "/workspace/存档_叙事重排前_20261224/ (byte-identical pre-edit copies of both manuscripts)",
+  "tooling": "editor_sdk channel only (doc_move_content x3 atomic block moves, doc_insert_paragraph_with_text level=2 heading, doc_find+doc_replace_text with per-step relocation and expected-occurrence guards); no python-docx writes."
+}

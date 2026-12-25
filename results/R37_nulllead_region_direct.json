@@ -1,0 +1,55 @@
+{
+ "question": "Does the +/-500kb region around rs142406759 (chr6:18,474,036), the only catalog-null lead with no regional glycemic evidence in curated Catalog data, contain any genome-wide-significant signal in the five full glycemic-trait summary statistics?",
+ "method": "direct scan of full harmonised summary statistics (GCST90566420-24), chr6:17,974,036-18,974,036; GWS threshold P<5x10^-8",
+ "traits": {
+  "FPG": {
+   "acc": "GCST90566420",
+   "n_region_rows": 5171,
+   "n_gws": 0,
+   "gws_top": []
+  },
+  "OGTT0h": {
+   "acc": "GCST90566421",
+   "n_region_rows": 5171,
+   "n_gws": 0,
+   "gws_top": []
+  },
+  "OGTT1h": {
+   "acc": "GCST90566422",
+   "n_region_rows": 5171,
+   "n_gws": 0,
+   "gws_top": []
+  },
+  "OGTT2h": {
+   "acc": "GCST90566423",
+   "n_region_rows": 5171,
+   "n_gws": 0,
+   "gws_top": []
+  },
+  "HbA1c": {
+   "acc": "GCST90566424",
+   "n_region_rows": 5171,
+   "n_gws": 0,
+   "gws_top": []
+  }
+ },
+ "lead_rows": {
+  "FPG": null,
+  "OGTT0h": null,
+  "OGTT1h": null,
+  "OGTT2h": null,
+  "HbA1c": null
+ },
+ "verdict": "the region is EMPTY of any genome-wide-significant signal in all five traits; the lead variant itself is absent from the harmonised files (imputation-panel mismatch), so the region is empty because the variant was never tested, not because it was tested and null",
+ "lead_variant_presence": {
+  "in_harmonised_files": false,
+  "nearest_variant": {
+   "rs": "rs148006914",
+   "pos": 18453977,
+   "distance_bp": 20059,
+   "p": 0.2216,
+   "file": "GCST90566420"
+  },
+  "interpretation": "rs142406759 itself is ABSENT from all five harmonised files (not in the imputation panel of Chen 2021), and the nearest variant in the region (20kb away) is null at P=0.22. The catalog-null status is therefore confirmed by direct data as REGION-EMPTY, but must be reported as 'variant not present in these files' rather than 'variant tested and null' - the lead is a rare SD4 ancestry-heterogeneity lead absent from the reference panel, so no glycemic-trait evidence exists either way."
+ }
+}

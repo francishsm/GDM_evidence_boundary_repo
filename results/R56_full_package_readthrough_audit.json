@@ -1,0 +1,40 @@
+{
+ "round": "R56",
+ "date": "2026-12-24",
+ "scope": "full submission package read-through audit (main, main supplementary, methods paper, methods supplementary, cover letter)",
+ "backup": "/workspace/存档_R56通读复核前_20261224/ (byte-identical copies of all five files, md5 verified)",
+ "value_correction": {
+  "finding": "the 45/45 FinnGen-replication sign-test P was written 5.7×10⁻¹³ in the main abstract and 4 supp locations, but the authoritative registrations (R32_post_correction_sign_tests.json gdm.summary.binom_p and R39_secondary_family_fdr.json GDM_discovery.exact_binom_p) both give 5.684e-14; the supp-internal Bonferroni value 1.1×10⁻¹² = 19 × 5.684e-14 corroborates -14 as the true value (5.7e-13 was a decade-slip introduced in the R27 registry note and propagated to the manuscripts)",
+  "fix": "5.7×10⁻¹³ → 5.7×10⁻¹⁴ in main abstract + supp P81/P82/P83/P125; all other statistical values in the package spot-verified against R34/R39/R34-refined registrations (31/39 2.9e-4, 30/39 1.1e-3, 37/39 2.8e-9, 38/39 1.5e-10, 33/39 1.4e-5, combined 7.1e-27, HKDC1 6.9e-12/1.6e-29/2.1e-64, 282/308 1.8e-55, 155/176 1.9e-26, 340/373 2.3e-65) — all correct"
+ },
+ "typography": {
+  "broken_exponents": "21 supp tokens with mixed superscript+normal exponent digits (e.g. 10⁻¹4, 10⁻²7, 10⁻⁵5) normalized to full superscript; decoded values verified correct before conversion",
+  "caret": "P<10^-40 → P<10⁻⁴⁰ (one intentional 10^pValueExponent schema description kept)",
+  "e_notation": "45 remaining e-notation tokens (supp 43, main 2) converted to ×10⁻ⁿ Unicode",
+  "ascii_math": ">=\" \"<=\" \"->\" \"+/-\" \" x \" \"2x2\" unified to ≥ ≤ → ± × (main 3, supp 40, meth 30, msupp 28 occurrences)",
+  "p_italics": "all P statistical tokens italicized in supp (~210) and cover (3); statistic-name log₁₀P italicized (5); two lowercase p-values → uppercase P; three binomial-null (p=0.5) parameters italicized as lowercase p per convention"
+ },
+ "citation_style_unification": {
+  "change": "methods paper and methods supplement in-text citations converted from plain [n] to Frontiers-style superscript (n): meth 107 + msupp 31 occurrences, equal-length replacement preserving offsets",
+  "reference_lists": "kept [n] entry prefixes to match the main manuscript's list convention (27 meth list entries reverted after the global sweep touched them)",
+  "supp_orphan": "supp P104 citation (7) superscripted"
+ },
+ "abbreviation_definitions_at_first_use": {
+  "main_12": "GDM and PICS defined in the abstract and again at first body use (Frontiers convention); body additions: eQTL+FDR, LD, SMR/HEIDI, PIP, T2D, EFO, SNP, MR, coloc H3/H4 explanation",
+  "meth_7": "LD, SMR, FDR, SNP, PICS, OGTT, BF",
+  "cover_1": "GDM"
+ },
+ "structure_fixes": [
+  "Table 1 was never cited in the main text (orphan) — citation added in 3.1; Table 3's first text mention sat after Tables 4/5/6 — citation restored into its own section 3.3; table first-mention order now strictly 1→6",
+  "lone block header '2.A Core pipeline' (no 2.B existed) deleted from Methods",
+  "stale cross-pointer 'the S3.22 five-ancestry GDM meta-analysis' in supp → 'the main-text Results 3.11 five-ancestry GDM meta-analysis' (S3.31 is the GenDiP cohort section, not the five-ancestry meta); supp pointer set now fully resolved",
+  "title-page word count corrected from stale 9,840 (matched no reproducible counting method; true totals 9,541 incl. references / 8,459 incl. title page) to 8,113 (main text, excluding references), label made explicit"
+ ],
+ "verified_clean": [
+  "figures: captions 1-10 in physical order, first in-text mentions strictly ascending, all cited",
+  "headings: 1-10 top-level + 2.1-2.4 + 3.1-3.17 complete (3.11/3.12 confirmed present)",
+  "supp: Part S1 + S2.5-S2.23 + Part S2 + S3.8-S3.34 with documented promoted-section gaps; msupp S1-S8 headings intact",
+  "titles and author lists consistent across main/supp/meth; cover letter quotes the exact main title",
+  "run-level audits: zero non-italic P statistical tokens, zero broken exponents, zero caret/e-notation/ASCII-math residue package-wide"
+ ]
+}

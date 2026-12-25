@@ -1,0 +1,23 @@
+{
+ "round": "R65",
+ "date": "2026-12-25",
+ "scope": "user-requested final high-value actions: (a) GenDiP SAS/HIS/AFR data-request email drafted, (b) Zenodo publish/new-version procedure registered",
+ "R65a_gendip_request": {
+  "target_dataset": "UQ eSpace UQ:2e6c470 (doi:10.48610/2e6c470), ancestry-specific maternal GWAS from Brito Nunes et al. Nature Communications 2026 (GenDiP Consortium)",
+  "contact_channel": "data@library.uq.edu.au (named dataset contact: Caroline Brito Nunes; project lead Gunn-Helen Moen, senior author David Evans, UQ IMB)",
+  "requested": "SAS/HIS/AFR ancestry-specific maternal GDM + FG/1hG/2hG/HbA1c summary statistics",
+  "intended_use": "extend S3.11 five-ancestry heterogeneity check (EUR/EAS -> all ancestries), quantify ancestry beta/EAF divergence and power bounds (S3.12), regional coloc vs Chinese discovery where n permits",
+  "commitments": "summary-level only, DUA on request, full-citation acknowledgement per access conditions, result tables offered back to consortium",
+  "deliverable": "/workspace/GenDiP数据申请邮件草稿_20261225.md (EN body + CN usage notes; sender placeholders)",
+  "sent": "EMAIL SENT successfully by user from francishsm@whu.edu.cn to data@library.uq.edu.au on 2026-12-25 ~04:07 CST (subject line confirmed on device); follow-up cadence: wait ~1 week, then chase Gunn-Helen Moen or the eSpace Access-this-dataset portal if no reply"
+ },
+ "R65b_zenodo_publish_confirmed": {
+  "status": "PUBLISHED by user on web UI, 2026-12-24 (Zenodo server time)",
+  "version_doi": "10.5281/zenodo.25612118 (v1)",
+  "concept_doi": "10.5281/zenodo.25612117 (cite-all-versions identifier)",
+  "license": "cc-by-4.0 as recommended",
+  "files_verified_via_public_api": "7/7 (scripts.zip, derived_tables.zip, 4 audit_registry zips R11-R62+misc, README.md), sizes match R63 upload",
+  "open_item": "metadata description mentions R11-R64 but v1 registry zips cover R11-R62 (R63/R64 jsons not yet uploaded) - becomes accurate after planned new version; when creating it, also add R65 files and refreshed README",
+  "token_action": "web UI publish needs no token; revoke the scoped token at Settings->Applications"
+ }
+}

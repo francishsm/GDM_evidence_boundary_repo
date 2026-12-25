@@ -1,0 +1,95 @@
+{
+ "note": "Lead-level maternal-exposure vs fetal-genotype opposing architecture across three EGG external traits, all statistics aligned to the Gu2025 discovery effect allele (rs9348441 EA=A; rs10758593 EA=A). GDM = Gu2025 full sumstats (GRCh38 lifted, n=79,869); PW = EGG placental weight 2023 (maternal n=61,228 / fetal n=65,405); BW = EGG birth weight 2019 (maternal n=197,948 / fetal n=297,350). Maternal BW has no rsID col for GLIS3 (joined by pos37); CDKAL1 maternal BW ea=T flipped to discovery EA=A. Descriptive orthogonality; NOT independent replication.",
+ "CDKAL1": {
+  "rsid": "rs9348441",
+  "gdm_maternal_glycemia": {
+   "beta": 0.2529,
+   "p": 6.68e-46,
+   "n": 79869
+  },
+  "pw_maternal": {
+   "beta": 0.0132,
+   "p": 0.03855,
+   "n": 61228
+  },
+  "pw_fetal": {
+   "beta": -0.0237,
+   "p": 9.436e-05,
+   "n": 65405
+  },
+  "bw_maternal": {
+   "beta": -0.005281,
+   "p": 0.137359,
+   "n": 197948,
+   "flip_note": "EGG ea=T flipped"
+  },
+  "bw_fetal": {
+   "beta": -0.0503,
+   "p": 2.331e-30,
+   "n": 297350
+  },
+  "regional": {
+   "gdm_vs_pw": {
+    "rho": -0.425,
+    "p": 3.99e-78,
+    "n": 1760
+   },
+   "gdm_vs_bw": {
+    "rho": -0.561,
+    "p": 1.44e-145,
+    "n": 1746
+   },
+   "pw_vs_bw": {
+    "rho": 0.535,
+    "p": 1.33e-129,
+    "n": 1746
+   }
+  }
+ },
+ "GLIS3": {
+  "rsid": "rs10758593",
+  "gdm_maternal_glycemia": {
+   "beta": 0.1854,
+   "p": 9.567e-17,
+   "n": 79869
+  },
+  "pw_maternal": {
+   "beta": 0.0176,
+   "p": 0.00213,
+   "n": 61228
+  },
+  "pw_fetal": {
+   "beta": 0.003,
+   "p": 0.5893,
+   "n": 65405
+  },
+  "bw_maternal": {
+   "beta": -0.011494,
+   "p": 0.000198,
+   "n": 210264,
+   "note": "joined by pos37"
+  },
+  "bw_fetal": {
+   "beta": -0.0212,
+   "p": 6.157e-08,
+   "n": 297347
+  },
+  "regional": {
+   "gdm_vs_pw": {
+    "rho": 0.006,
+    "p": 0.731,
+    "n": 3044
+   },
+   "gdm_vs_bw": {
+    "rho": -0.086,
+    "p": 2.63e-06,
+    "n": 2968
+   },
+   "pw_vs_bw": {
+    "rho": 0.108,
+    "p": 4.13e-09,
+    "n": 2968
+   }
+  }
+ }
+}

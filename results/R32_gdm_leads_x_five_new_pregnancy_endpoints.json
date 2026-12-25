@@ -1,0 +1,430 @@
+{
+ "method": "45 GDM leads (R32 encoding-corrected authoritative table v2) scanned file-level in five new FinnGen R13 pregnancy endpoints (same bucket, beta=ALT convention aligned to discovery effect allele; palindromics resolved by af_alt vs discovery EAF nearest match)",
+ "endpoints": {
+  "ICP": {
+   "label": "Intrahepatic cholestasis of pregnancy (wide)",
+   "n_tested": 45,
+   "concordant": 22,
+   "binom_p": 1.0,
+   "pearson_r": 0.11282887693189594,
+   "n_gws": 2,
+   "excluded": [
+    "rs113851927"
+   ],
+   "pairs": [
+    {
+     "rs": "rs4665972",
+     "discovery_beta": -0.1255,
+     "endpoint_beta_aligned": -0.239091,
+     "endpoint_se": 0.0250972,
+     "p": 1.62517e-21,
+     "gene": "SNX17",
+     "concordant": true
+    },
+    {
+     "rs": "rs10762264",
+     "discovery_beta": 0.1281,
+     "endpoint_beta_aligned": 0.198124,
+     "endpoint_se": 0.0283154,
+     "p": 2.61397e-12,
+     "gene": "AL596223.1",
+     "concordant": true
+    },
+    {
+     "rs": "rs10487796",
+     "discovery_beta": -0.0683,
+     "endpoint_beta_aligned": -0.0555988,
+     "endpoint_se": 0.0241096,
+     "p": 0.0211057,
+     "gene": "NA",
+     "concordant": true
+    },
+    {
+     "rs": "rs7933420",
+     "discovery_beta": -0.0357,
+     "endpoint_beta_aligned": 0.0519808,
+     "endpoint_se": 0.0242306,
+     "p": 0.0319323,
+     "gene": "CRY2",
+     "concordant": false
+    },
+    {
+     "rs": "rs6975024",
+     "discovery_beta": -0.1831,
+     "endpoint_beta_aligned": 0.0764693,
+     "endpoint_se": 0.0387922,
+     "p": 0.0486945,
+     "gene": "GCK",
+     "concordant": false
+    },
+    {
+     "rs": "rs7903146",
+     "discovery_beta": 0.0904,
+     "endpoint_beta_aligned": 0.0529135,
+     "endpoint_se": 0.030074,
+     "p": 0.0785019,
+     "gene": "TCF7L2",
+     "concordant": true
+    },
+    {
+     "rs": "rs613937",
+     "discovery_beta": 0.0813,
+     "endpoint_beta_aligned": -0.0478826,
+     "endpoint_se": 0.0275224,
+     "p": 0.0818993,
+     "gene": "STARD10",
+     "concordant": false
+    },
+    {
+     "rs": "rs77864822",
+     "discovery_beta": 0.1327,
+     "endpoint_beta_aligned": -0.071142,
+     "endpoint_se": 0.0418316,
+     "p": 0.0890041,
+     "gene": "RMST",
+     "concordant": false
+    }
+   ]
+  },
+  "EARLY_BLEED": {
+   "label": "Haemorrhage in early pregnancy",
+   "n_tested": 45,
+   "concordant": 31,
+   "binom_p": 0.016094360031274846,
+   "pearson_r": 0.39380256778936784,
+   "n_gws": 0,
+   "excluded": [
+    "rs113851927"
+   ],
+   "pairs": [
+    {
+     "rs": "rs10466351",
+     "discovery_beta": 0.4485,
+     "endpoint_beta_aligned": 0.0370362,
+     "endpoint_se": 0.0131047,
+     "p": 0.00471064,
+     "gene": "MTNR1B",
+     "concordant": true
+    },
+    {
+     "rs": "rs35859536",
+     "discovery_beta": -0.1844,
+     "endpoint_beta_aligned": -0.0342268,
+     "endpoint_se": 0.0131566,
+     "p": 0.00928197,
+     "gene": "SLC30A8",
+     "concordant": true
+    },
+    {
+     "rs": "rs11558471",
+     "discovery_beta": 0.1902,
+     "endpoint_beta_aligned": 0.0329606,
+     "endpoint_se": 0.0131054,
+     "p": 0.011902,
+     "gene": "SLC30A8",
+     "concordant": true
+    },
+    {
+     "rs": "rs9348441",
+     "discovery_beta": 0.2529,
+     "endpoint_beta_aligned": 0.0332418,
+     "endpoint_se": 0.0135135,
+     "p": 0.0138979,
+     "gene": "CDKAL1",
+     "concordant": true
+    },
+    {
+     "rs": "rs10830963",
+     "discovery_beta": -0.4579,
+     "endpoint_beta_aligned": -0.0319128,
+     "endpoint_se": 0.0133274,
+     "p": 0.0166422,
+     "gene": "MTNR1B",
+     "concordant": true
+    },
+    {
+     "rs": "rs6021276",
+     "discovery_beta": -0.0236,
+     "endpoint_beta_aligned": -0.030734,
+     "endpoint_se": 0.0129154,
+     "p": 0.0173301,
+     "gene": "NFATC2",
+     "concordant": true
+    },
+    {
+     "rs": "rs28642213",
+     "discovery_beta": -0.0615,
+     "endpoint_beta_aligned": 0.0303426,
+     "endpoint_se": 0.0138269,
+     "p": 0.0282014,
+     "gene": "GPSM1",
+     "concordant": false
+    },
+    {
+     "rs": "rs142406759",
+     "discovery_beta": 0.0939,
+     "endpoint_beta_aligned": -0.0777259,
+     "endpoint_se": 0.0409972,
+     "p": 0.0579749,
+     "gene": "NA",
+     "concordant": false
+    }
+   ]
+  },
+  "SPONT_ABORT": {
+   "label": "Spontaneous abortion",
+   "n_tested": 45,
+   "concordant": 18,
+   "binom_p": 0.23269319190831084,
+   "pearson_r": -0.1696671639200587,
+   "n_gws": 0,
+   "excluded": [
+    "rs113851927"
+   ],
+   "pairs": [
+    {
+     "rs": "rs1975283",
+     "discovery_beta": 0.1191,
+     "endpoint_beta_aligned": 0.0224859,
+     "endpoint_se": 0.010213,
+     "p": 0.0276866,
+     "gene": "AL157902.1",
+     "concordant": true
+    },
+    {
+     "rs": "rs6122141",
+     "discovery_beta": -0.0299,
+     "endpoint_beta_aligned": 0.0172593,
+     "endpoint_se": 0.00991811,
+     "p": 0.0818258,
+     "gene": "AL357033.1",
+     "concordant": false
+    },
+    {
+     "rs": "rs41279738",
+     "discovery_beta": -0.1087,
+     "endpoint_beta_aligned": 0.0332923,
+     "endpoint_se": 0.0210957,
+     "p": 0.114529,
+     "gene": "GPR61",
+     "concordant": false
+    },
+    {
+     "rs": "rs10036439",
+     "discovery_beta": -0.0975,
+     "endpoint_beta_aligned": -0.0162502,
+     "endpoint_se": 0.0105175,
+     "p": 0.122331,
+     "gene": "AC104123.1",
+     "concordant": true
+    },
+    {
+     "rs": "rs2882298",
+     "discovery_beta": 0.1052,
+     "endpoint_beta_aligned": 0.0161878,
+     "endpoint_se": 0.0105157,
+     "p": 0.123708,
+     "gene": "PCSK1",
+     "concordant": true
+    },
+    {
+     "rs": "rs10758593",
+     "discovery_beta": 0.1854,
+     "endpoint_beta_aligned": -0.0145475,
+     "endpoint_se": 0.00985484,
+     "p": 0.139896,
+     "gene": "GLIS3",
+     "concordant": false
+    },
+    {
+     "rs": "rs1574285",
+     "discovery_beta": -0.1627,
+     "endpoint_beta_aligned": 0.014271,
+     "endpoint_se": 0.00984993,
+     "p": 0.147382,
+     "gene": "GLIS3",
+     "concordant": false
+    },
+    {
+     "rs": "rs6975024",
+     "discovery_beta": -0.1831,
+     "endpoint_beta_aligned": 0.0194937,
+     "endpoint_se": 0.0158463,
+     "p": 0.218634,
+     "gene": "GCK",
+     "concordant": false
+    }
+   ]
+  },
+  "CAESAR": {
+   "label": "Single delivery by caesarean section",
+   "n_tested": 45,
+   "concordant": 22,
+   "binom_p": 1.0,
+   "pearson_r": 0.26939030208725573,
+   "n_gws": 0,
+   "excluded": [
+    "rs113851927"
+   ],
+   "pairs": [
+    {
+     "rs": "rs10466351",
+     "discovery_beta": 0.4485,
+     "endpoint_beta_aligned": 0.0275197,
+     "endpoint_se": 0.0117924,
+     "p": 0.0196124,
+     "gene": "MTNR1B",
+     "concordant": true
+    },
+    {
+     "rs": "rs1975283",
+     "discovery_beta": 0.1191,
+     "endpoint_beta_aligned": 0.0274782,
+     "endpoint_se": 0.0119795,
+     "p": 0.0218042,
+     "gene": "AL157902.1",
+     "concordant": true
+    },
+    {
+     "rs": "rs6975024",
+     "discovery_beta": -0.1831,
+     "endpoint_beta_aligned": -0.0420868,
+     "endpoint_se": 0.0184676,
+     "p": 0.0226699,
+     "gene": "GCK",
+     "concordant": true
+    },
+    {
+     "rs": "rs6113722",
+     "discovery_beta": -0.1555,
+     "endpoint_beta_aligned": -0.0689813,
+     "endpoint_se": 0.0312183,
+     "p": 0.02713,
+     "gene": "LINC00261",
+     "concordant": true
+    },
+    {
+     "rs": "rs10830963",
+     "discovery_beta": -0.4579,
+     "endpoint_beta_aligned": -0.0229778,
+     "endpoint_se": 0.0119395,
+     "p": 0.05429,
+     "gene": "MTNR1B",
+     "concordant": true
+    },
+    {
+     "rs": "rs11087387",
+     "discovery_beta": 0.1467,
+     "endpoint_beta_aligned": 0.0510537,
+     "endpoint_se": 0.0280971,
+     "p": 0.0692102,
+     "gene": "LINC00261",
+     "concordant": true
+    },
+    {
+     "rs": "rs9379084",
+     "discovery_beta": -0.1142,
+     "endpoint_beta_aligned": 0.032325,
+     "endpoint_se": 0.0182011,
+     "p": 0.0757338,
+     "gene": "RREB1",
+     "concordant": false
+    },
+    {
+     "rs": "rs5831573",
+     "discovery_beta": 0.0843,
+     "endpoint_beta_aligned": 0.0208126,
+     "endpoint_se": 0.0145409,
+     "p": 0.152341,
+     "gene": "NA",
+     "concordant": true
+    }
+   ]
+  },
+  "POSTPART_HAEM": {
+   "label": "Postpartum haemorrhage (all definitions)",
+   "n_tested": 45,
+   "concordant": 23,
+   "binom_p": 1.0,
+   "pearson_r": 0.07232950662553628,
+   "n_gws": 0,
+   "excluded": [
+    "rs113851927"
+   ],
+   "pairs": [
+    {
+     "rs": "rs1182412",
+     "discovery_beta": -0.1517,
+     "endpoint_beta_aligned": 0.045208,
+     "endpoint_se": 0.0202777,
+     "p": 0.025784,
+     "gene": "UBE3C",
+     "concordant": false
+    },
+    {
+     "rs": "rs560887",
+     "discovery_beta": -0.0712,
+     "endpoint_beta_aligned": 0.0304359,
+     "endpoint_se": 0.0143914,
+     "p": 0.0344413,
+     "gene": "G6PC2",
+     "concordant": false
+    },
+    {
+     "rs": "rs77864822",
+     "discovery_beta": 0.1327,
+     "endpoint_beta_aligned": -0.0453641,
+     "endpoint_se": 0.0229114,
+     "p": 0.0477057,
+     "gene": "RMST",
+     "concordant": false
+    },
+    {
+     "rs": "rs76895963",
+     "discovery_beta": 0.3095,
+     "endpoint_beta_aligned": 0.075091,
+     "endpoint_se": 0.0399279,
+     "p": 0.0600178,
+     "gene": "CCND2",
+     "concordant": true
+    },
+    {
+     "rs": "rs613937",
+     "discovery_beta": 0.0813,
+     "endpoint_beta_aligned": 0.0250816,
+     "endpoint_se": 0.0151667,
+     "p": 0.0981838,
+     "gene": "STARD10",
+     "concordant": true
+    },
+    {
+     "rs": "rs6113722",
+     "discovery_beta": -0.1555,
+     "endpoint_beta_aligned": -0.04721,
+     "endpoint_se": 0.0351523,
+     "p": 0.179268,
+     "gene": "LINC00261",
+     "concordant": true
+    },
+    {
+     "rs": "rs55872725",
+     "discovery_beta": 0.0981,
+     "endpoint_beta_aligned": -0.017923,
+     "endpoint_se": 0.0134083,
+     "p": 0.181317,
+     "gene": "FTO",
+     "concordant": false
+    },
+    {
+     "rs": "rs28642213",
+     "discovery_beta": -0.0615,
+     "endpoint_beta_aligned": 0.0192802,
+     "endpoint_se": 0.0144328,
+     "p": 0.181595,
+     "gene": "GPSM1",
+     "concordant": false
+    }
+   ]
+  }
+ }
+}

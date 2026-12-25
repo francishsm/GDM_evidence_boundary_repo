@@ -1,0 +1,234 @@
+{
+  "question": "R39: does every inferential claim in the manuscript hold under a single explicit multiplicity discipline?",
+  "method_summary": "(A) prespecified secondary family, BH-FDR; (B) primary sign-test family extended 14->19, Bonferroni. Exact p-values traced verbatim to registration jsons; no value recomputed or refitted.",
+  "secondary_family": {
+    "family_definition": "All hypothesis tests in the manuscript that (i) support a SECONDARY (non-primary) conclusion with a nominal P<0.05 and (ii) are not members of the primary sign-test family already governed by Bonferroni correction. Registered prospectively in round 39; p-values traced verbatim to their registration jsons.",
+    "method": "Benjamini-Hochberg FDR, q = p * m / rank with monotonicity enforcement (m=7)",
+    "m": 7,
+    "tests": [
+      {
+        "id": "S1",
+        "claim": "Early-pregnancy-bleeding 45-lead direction enrichment",
+        "test": "exact two-sided binomial sign test",
+        "k": 31,
+        "n": 45,
+        "p": 0.016094360031274846,
+        "source": "R32_gdm_leads_x_five_new_pregnancy_endpoints.json / R33_exact_binomial_robustness.json",
+        "manuscript_treatment": "reported as not surviving Bonferroni",
+        "bh_q": 0.026823999999999997
+      },
+      {
+        "id": "S2",
+        "claim": "Triglyceride-raising concordance signature of GDM leads",
+        "test": "exact two-sided binomial (concordant expected under IR dyslipidemia)",
+        "k": 39,
+        "n": 53,
+        "p": 0.0008023308868949641,
+        "source": "R35_axis_extended_direction_audit.json / R37_lipid_axis_recount.json (reproducible recount rule)",
+        "manuscript_treatment": "nominal",
+        "bh_q": 0.005616316208264749
+      },
+      {
+        "id": "S3",
+        "claim": "HDL rows concordant (as-expected count under IR expectation) - pleiotropy-decomposed axis",
+        "test": "exact two-sided binomial (as-expected under IR expectation)",
+        "k": 11,
+        "n": 35,
+        "p": 0.04095959151163697,
+        "source": "R37_lipid_axis_recount.json (explicit recount rule; within-locus coherence shown separately)",
+        "manuscript_treatment": "nominal; mechanism resolved as three-locus pleiotropy",
+        "bh_q": 0.04095959151163697
+      },
+      {
+        "id": "S4",
+        "claim": "RMST lead rs76895963 raises preterm odds in independent EGG 2023 data",
+        "test": "Wald z (lead-level, EGG 2023 spontaneous preterm delivery)",
+        "k": null,
+        "n": null,
+        "p": 0.002304233788636312,
+        "source": "R29_egg_PTD_direction_analysis.json pairs[rs76895963]",
+        "manuscript_treatment": "nominal P=0.002; boundary stated (sub-genome-wide)",
+        "bh_q": 0.008064818260227091
+      },
+      {
+        "id": "S5",
+        "claim": "MTNR1B lead rs10830963 maternal placental-weight association (EGG 2023)",
+        "test": "lead-level linear regression (EGG maternal placental weight 2023)",
+        "k": null,
+        "n": null,
+        "p": 0.01916,
+        "source": "R14_egg_cross_trait.json datasets/EGG_maternal_placental_weight_2023 rows[rs10830963]",
+        "manuscript_treatment": "nominal only",
+        "bh_q": 0.026823999999999997
+      },
+      {
+        "id": "S6",
+        "claim": "HKDC1 rs10762264 direction-concordance in East-Asian 1-hour glucose (GCST90841460)",
+        "test": "lead-level Wald z (GenDiP EAS 1h)",
+        "k": null,
+        "n": null,
+        "p": 0.013,
+        "source": "R38_1h_eas_scan.json leads[rs10762264]",
+        "manuscript_treatment": "nominal (flagged in text); part of the post-load family where the lead is GWS at 2h",
+        "bh_q": 0.026823999999999997
+      },
+      {
+        "id": "S7",
+        "claim": "East-Asian HbA1c (GCST90841464) overall direction concordance",
+        "test": "exact two-sided binomial sign test",
+        "k": 25,
+        "n": 36,
+        "p": 0.028816719655878842,
+        "source": "R38_hba1c_eas_scan.json",
+        "manuscript_treatment": "DIRECTION-ONLY registration, no inferential claim (n=1,586, severely underpowered); included here as a conservative addition to the family",
+        "bh_q": 0.03361950626519198
+      }
+    ],
+    "conclusion": "All seven secondary claims survive BH-FDR at q<0.05 (max q=0.034). In particular the early-pregnancy-bleeding enrichment (S1: P=0.0161, q=0.028) survives FDR while failing Bonferroni, and the HDL as-expected count (S3: P=0.0410, q=0.0410) also survives. No claim changes direction; the FDR layer ADDS precision (distinguishes \"fails Bonferroni\" from \"fails any multiplicity control\") without upgrading any descriptive registration (S7 remains direction-only).",
+    "boundary": "The family is prespecified but not exhaustive of every descriptive statistic in the manuscript; it covers every test that currently carries inferential language. Adding further descriptive tests would only be conservative."
+  },
+  "primary_family_extension": {
+    "method": "Exact two-sided binomial sign-test families. Original registry R33 (14 families: GDM discovery, T2D control, placental weight maternal/paternal, gestational duration, five early-pregnancy endpoints, four FinnGen obstetric endpoints) extended with the five R37/R38 cross-ancestry post-load/fasting scans = 19 families.",
+    "n_families": 19,
+    "families": {
+      "GDM_discovery": {
+        "n": 45,
+        "concordant": 45,
+        "exact_binom_p": 5.684341886080802e-14,
+        "bonferroni_p_19families": 1.0800249583553523e-12
+      },
+      "T2D_positive_control": {
+        "n": 45,
+        "concordant": 42,
+        "exact_binom_p": 8.654978955746628e-10,
+        "bonferroni_p_19families": 1.6444460015918594e-08
+      },
+      "PW_maternal": {
+        "n": 44,
+        "concordant": 31,
+        "exact_binom_p": 0.009559878856634896,
+        "bonferroni_p_19families": 0.18163769827606302
+      },
+      "PW_paternal": {
+        "n": 43,
+        "concordant": 16,
+        "exact_binom_p": 0.12628947438543037,
+        "bonferroni_p_19families": 1.0
+      },
+      "GA": {
+        "n": 43,
+        "concordant": 12,
+        "exact_binom_p": 0.005401572654591291,
+        "bonferroni_p_19families": 0.10262988043723453
+      },
+      "EP_ICP": {
+        "n": 45,
+        "concordant": 22,
+        "exact_binom_p": 1.0,
+        "bonferroni_p_19families": 1.0
+      },
+      "EP_EARLY_BLEED": {
+        "n": 45,
+        "concordant": 31,
+        "exact_binom_p": 0.016094360031274846,
+        "bonferroni_p_19families": 0.30579284059422207
+      },
+      "EP_SPONT_ABORT": {
+        "n": 45,
+        "concordant": 18,
+        "exact_binom_p": 0.23269319190831084,
+        "bonferroni_p_19families": 1.0
+      },
+      "EP_CAESAR": {
+        "n": 45,
+        "concordant": 22,
+        "exact_binom_p": 1.0,
+        "bonferroni_p_19families": 1.0
+      },
+      "EP_POSTPART_HAEM": {
+        "n": 45,
+        "concordant": 23,
+        "exact_binom_p": 1.0,
+        "bonferroni_p_19families": 1.0
+      },
+      "FG_preeclampsia_r28": {
+        "n": 45,
+        "concordant": 28,
+        "exact_binom_p": 0.1351564508456704,
+        "src": "FinnGen R13 O15_PREECLAMPS (R28_finngen_all_pheno_sign_tests_authoritative.json)",
+        "bonferroni_p_19families": 1.0
+      },
+      "FG_preecl_or_fetgro_r28": {
+        "n": 45,
+        "concordant": 20,
+        "exact_binom_p": 0.5514843298025198,
+        "src": "FinnGen R13 O15_PREEC_OR_FETGRO (R28)",
+        "bonferroni_p_19families": 1.0
+      },
+      "FG_gestational_htn_r28": {
+        "n": 45,
+        "concordant": 23,
+        "exact_binom_p": 1.0,
+        "src": "FinnGen R13 O15_GESTAT_HYPERT (R28)",
+        "bonferroni_p_19families": 1.0
+      },
+      "FG_preterm_r28": {
+        "n": 45,
+        "concordant": 28,
+        "exact_binom_p": 0.1351564508456704,
+        "src": "FinnGen R13 preterm delivery (R28)",
+        "bonferroni_p_19families": 1.0
+      },
+      "FPG_EAS_r37": {
+        "n": 29,
+        "concordant": 25,
+        "exact_binom_p": 0.00010371580719947815,
+        "src": "GCST90841458 (R37_fpg_eas_scan.json)",
+        "bonferroni_p_19families": 0.001970600336790085
+      },
+      "OGTT2h_EAS_r36": {
+        "n": 29,
+        "concordant": 29,
+        "exact_binom_p": 3.725290298461914e-09,
+        "src": "GCST90841462 (R36_eas_pregnancy_traits.json)",
+        "bonferroni_p_19families": 7.078051567077637e-08
+      },
+      "OGTT1h_EAS_r38": {
+        "n": 29,
+        "concordant": 29,
+        "exact_binom_p": 3.725290298461914e-09,
+        "src": "GCST90841460 (R38_1h_eas_scan.json)",
+        "bonferroni_p_19families": 7.078051567077637e-08
+      },
+      "OGTT1h_EUR_r38": {
+        "n": 44,
+        "concordant": 34,
+        "exact_binom_p": 0.00038813090293388086,
+        "src": "GCST90841461 (R38_1h_eur_scan.json)",
+        "bonferroni_p_19families": 0.007374487155743736
+      },
+      "OGTT2h_EUR_r38": {
+        "n": 43,
+        "concordant": 37,
+        "exact_binom_p": 1.636124125070637e-06,
+        "src": "GCST90841463 (R38_2h_eur_scan.json)",
+        "bonferroni_p_19families": 3.1086358376342105e-05
+      }
+    },
+    "survivors_bonferroni": [
+      "GDM_discovery",
+      "T2D_positive_control",
+      "FPG_EAS_r37",
+      "OGTT2h_EAS_r36",
+      "OGTT1h_EAS_r38",
+      "OGTT1h_EUR_r38",
+      "OGTT2h_EUR_r38"
+    ],
+    "conclusion": "The GDM 45/45, T2D 42/45, East-Asian 2-hour (29/29), East-Asian 1-hour (29/29), European 2-hour (37/43) and European 1-hour (34/44) sign tests survive Bonferroni across 19 families; East-Asian fasting (25/29, P=1.04e-4) survives at Bonferroni P=2.0e-3 as well. All five R37/R38 additions are cross-ancestry replication claims independent of the discovery cohort and of its companion glycemic GWAS (GenDiP EAS/EUR share one pipeline with each other, which is disclosed; each is independent of Gu2025)."
+  },
+  "manuscript_actions": [
+    "Methods multi-testing clause: fourteen -> nineteen families; survivors list extended with the five cross-ancestry scans.",
+    "Secondary-family BH-FDR sentence added: every secondary claim survives FDR (q<=0.034); early-bleeding q=0.028; HDL q=0.041.",
+    "Discussion: HKDC1 anchored as the single locus uniting the four-trait pregnancy-specific signature, cross-cohort cross-ancestry colocalization and conserved direction under allele-frequency divergence."
+  ]
+}

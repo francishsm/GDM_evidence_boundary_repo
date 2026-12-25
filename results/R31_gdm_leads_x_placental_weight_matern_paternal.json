@@ -1,0 +1,965 @@
+{
+ "method": "45 GDM leads (authoritative discovery effect alleles, R28 convention) scanned file-level in EGG 2023 placental-weight GWAMA full statistics, sex and gestational-duration adjusted models: maternal (589,202,515 bytes, n per-SNP ~61-65k) and paternal (496,069,039 bytes). EGG GWAMA Effect is Allele1-referenced; aligned to the discovery effect allele, palindromic pairs resolved by Freq1 vs discovery EAF nearest match. Paternal side is the natural negative control for intrauterine maternal effects (paternal alleles act through the fetal genome, not the intrauterine environment).",
+ "maternal": {
+  "n_tested": 44,
+  "excluded": [
+   "rs5831573"
+  ],
+  "concordant": 31,
+  "discordant": 13,
+  "binom_p_two_sided": 0.009559878856634896,
+  "pearson_r": 0.3190640196551127,
+  "n_p_lt_1e-3": 5,
+  "top5": [
+   {
+    "rs": "rs6975024",
+    "discovery_beta": -0.1831,
+    "pw_maternal_beta": -0.0389,
+    "pw_maternal_se": 0.0078,
+    "pw_maternal_p": 5.891e-07,
+    "concordant": true,
+    "n": "60558",
+    "gene": ""
+   },
+   {
+    "rs": "rs10830963",
+    "discovery_beta": -0.4579,
+    "pw_maternal_beta": -0.0276,
+    "pw_maternal_se": 0.0063,
+    "pw_maternal_p": 1.362e-05,
+    "concordant": true,
+    "n": "60618",
+    "gene": ""
+   },
+   {
+    "rs": "rs2299620",
+    "discovery_beta": -0.153,
+    "pw_maternal_beta": 0.0628,
+    "pw_maternal_se": 0.0152,
+    "pw_maternal_p": 3.526e-05,
+    "concordant": false,
+    "n": "60883",
+    "gene": ""
+   },
+   {
+    "rs": "rs55872725",
+    "discovery_beta": 0.0981,
+    "pw_maternal_beta": 0.0203,
+    "pw_maternal_se": 0.0057,
+    "pw_maternal_p": 0.0003998,
+    "concordant": true,
+    "n": "60655",
+    "gene": ""
+   },
+   {
+    "rs": "rs6021276",
+    "discovery_beta": -0.0236,
+    "pw_maternal_beta": -0.02,
+    "pw_maternal_se": 0.0059,
+    "pw_maternal_p": 0.0006643,
+    "concordant": true,
+    "n": "60480",
+    "gene": ""
+   }
+  ],
+  "pairs": [
+   {
+    "rs": "rs41279738",
+    "discovery_beta": -0.1087,
+    "pw_maternal_beta": -0.0477,
+    "pw_maternal_se": 0.0165,
+    "pw_maternal_p": 0.003875,
+    "concordant": true,
+    "n": "60777",
+    "gene": ""
+   },
+   {
+    "rs": "rs1975283",
+    "discovery_beta": 0.1191,
+    "pw_maternal_beta": 0.0164,
+    "pw_maternal_se": 0.0061,
+    "pw_maternal_p": 0.006685,
+    "concordant": true,
+    "n": "61099",
+    "gene": ""
+   },
+   {
+    "rs": "rs4665972",
+    "discovery_beta": -0.1255,
+    "pw_maternal_beta": -0.0053,
+    "pw_maternal_se": 0.0059,
+    "pw_maternal_p": 0.3735,
+    "concordant": true,
+    "n": "61205",
+    "gene": ""
+   },
+   {
+    "rs": "rs560887",
+    "discovery_beta": -0.0712,
+    "pw_maternal_beta": -0.005,
+    "pw_maternal_se": 0.0062,
+    "pw_maternal_p": 0.4175,
+    "concordant": true,
+    "n": "60639",
+    "gene": ""
+   },
+   {
+    "rs": "rs72964564",
+    "discovery_beta": 0.3652,
+    "pw_maternal_beta": -0.0012,
+    "pw_maternal_se": 0.0066,
+    "pw_maternal_p": 0.86,
+    "concordant": false,
+    "n": "60590",
+    "gene": ""
+   },
+   {
+    "rs": "rs10036439",
+    "discovery_beta": -0.0975,
+    "pw_maternal_beta": -0.0027,
+    "pw_maternal_se": 0.0062,
+    "pw_maternal_p": 0.6637,
+    "concordant": true,
+    "n": "60604",
+    "gene": ""
+   },
+   {
+    "rs": "rs2882298",
+    "discovery_beta": 0.1052,
+    "pw_maternal_beta": 0.0033,
+    "pw_maternal_se": 0.0062,
+    "pw_maternal_p": 0.5886,
+    "concordant": true,
+    "n": "61110",
+    "gene": ""
+   },
+   {
+    "rs": "rs9379084",
+    "discovery_beta": -0.1142,
+    "pw_maternal_beta": -0.0217,
+    "pw_maternal_se": 0.0101,
+    "pw_maternal_p": 0.03189,
+    "concordant": true,
+    "n": "61080",
+    "gene": ""
+   },
+   {
+    "rs": "rs142406759",
+    "discovery_beta": 0.0939,
+    "pw_maternal_beta": -0.0391,
+    "pw_maternal_se": 0.0362,
+    "pw_maternal_p": 0.2804,
+    "concordant": false,
+    "n": "26195",
+    "gene": ""
+   },
+   {
+    "rs": "rs9348441",
+    "discovery_beta": 0.2529,
+    "pw_maternal_beta": 0.0132,
+    "pw_maternal_se": 0.0064,
+    "pw_maternal_p": 0.03855,
+    "concordant": true,
+    "n": "60625",
+    "gene": ""
+   },
+   {
+    "rs": "rs537224022",
+    "discovery_beta": -0.3837,
+    "pw_maternal_beta": 0.0013,
+    "pw_maternal_se": 0.0414,
+    "pw_maternal_p": 0.9742,
+    "concordant": false,
+    "n": "38209",
+    "gene": ""
+   },
+   {
+    "rs": "rs7767938",
+    "discovery_beta": -0.0765,
+    "pw_maternal_beta": -0.0108,
+    "pw_maternal_se": 0.0066,
+    "pw_maternal_p": 0.09902,
+    "concordant": true,
+    "n": "61148",
+    "gene": ""
+   },
+   {
+    "rs": "rs10487796",
+    "discovery_beta": -0.0683,
+    "pw_maternal_beta": 0.009,
+    "pw_maternal_se": 0.0057,
+    "pw_maternal_p": 0.1134,
+    "concordant": false,
+    "n": "60543",
+    "gene": ""
+   },
+   {
+    "rs": "rs849134",
+    "discovery_beta": 0.089,
+    "pw_maternal_beta": 0.0079,
+    "pw_maternal_se": 0.0056,
+    "pw_maternal_p": 0.1613,
+    "concordant": true,
+    "n": "60632",
+    "gene": ""
+   },
+   {
+    "rs": "rs6975024",
+    "discovery_beta": -0.1831,
+    "pw_maternal_beta": -0.0389,
+    "pw_maternal_se": 0.0078,
+    "pw_maternal_p": 5.891e-07,
+    "concordant": true,
+    "n": "60558",
+    "gene": ""
+   },
+   {
+    "rs": "rs1182412",
+    "discovery_beta": -0.1517,
+    "pw_maternal_beta": -0.015,
+    "pw_maternal_se": 0.0073,
+    "pw_maternal_p": 0.04094,
+    "concordant": true,
+    "n": "61058",
+    "gene": ""
+   },
+   {
+    "rs": "rs11558471",
+    "discovery_beta": 0.1902,
+    "pw_maternal_beta": 0.008,
+    "pw_maternal_se": 0.006,
+    "pw_maternal_p": 0.1795,
+    "concordant": true,
+    "n": "61111",
+    "gene": ""
+   },
+   {
+    "rs": "rs35859536",
+    "discovery_beta": -0.1844,
+    "pw_maternal_beta": -0.008,
+    "pw_maternal_se": 0.0061,
+    "pw_maternal_p": 0.1855,
+    "concordant": true,
+    "n": "60565",
+    "gene": ""
+   },
+   {
+    "rs": "rs1574285",
+    "discovery_beta": -0.1627,
+    "pw_maternal_beta": -0.0221,
+    "pw_maternal_se": 0.007,
+    "pw_maternal_p": 0.001586,
+    "concordant": true,
+    "n": "41356",
+    "gene": ""
+   },
+   {
+    "rs": "rs10758593",
+    "discovery_beta": 0.1854,
+    "pw_maternal_beta": 0.0176,
+    "pw_maternal_se": 0.0057,
+    "pw_maternal_p": 0.00213,
+    "concordant": true,
+    "n": "60493",
+    "gene": ""
+   },
+   {
+    "rs": "rs7018475",
+    "discovery_beta": -0.0144,
+    "pw_maternal_beta": 0.0022,
+    "pw_maternal_se": 0.0065,
+    "pw_maternal_p": 0.7298,
+    "concordant": false,
+    "n": "60580",
+    "gene": ""
+   },
+   {
+    "rs": "rs28642213",
+    "discovery_beta": -0.0615,
+    "pw_maternal_beta": 0.0022,
+    "pw_maternal_se": 0.0065,
+    "pw_maternal_p": 0.7407,
+    "concordant": false,
+    "n": "60688",
+    "gene": ""
+   },
+   {
+    "rs": "rs10795945",
+    "discovery_beta": 0.1003,
+    "pw_maternal_beta": 0.0142,
+    "pw_maternal_se": 0.0062,
+    "pw_maternal_p": 0.02131,
+    "concordant": true,
+    "n": "61108",
+    "gene": ""
+   },
+   {
+    "rs": "rs11257655",
+    "discovery_beta": 0.0916,
+    "pw_maternal_beta": 0.0127,
+    "pw_maternal_se": 0.0067,
+    "pw_maternal_p": 0.05936,
+    "concordant": true,
+    "n": "60575",
+    "gene": ""
+   },
+   {
+    "rs": "rs10762264",
+    "discovery_beta": 0.1281,
+    "pw_maternal_beta": 0.0178,
+    "pw_maternal_se": 0.0063,
+    "pw_maternal_p": 0.004523,
+    "concordant": true,
+    "n": "61127",
+    "gene": ""
+   },
+   {
+    "rs": "rs11187141",
+    "discovery_beta": 0.1299,
+    "pw_maternal_beta": -0.0026,
+    "pw_maternal_se": 0.0058,
+    "pw_maternal_p": 0.6532,
+    "concordant": false,
+    "n": "61167",
+    "gene": ""
+   },
+   {
+    "rs": "rs7903146",
+    "discovery_beta": 0.0904,
+    "pw_maternal_beta": 0.0173,
+    "pw_maternal_se": 0.0064,
+    "pw_maternal_p": 0.006939,
+    "concordant": true,
+    "n": "60539",
+    "gene": ""
+   },
+   {
+    "rs": "rs2299620",
+    "discovery_beta": -0.153,
+    "pw_maternal_beta": 0.0628,
+    "pw_maternal_se": 0.0152,
+    "pw_maternal_p": 3.526e-05,
+    "concordant": false,
+    "n": "60883",
+    "gene": ""
+   },
+   {
+    "rs": "rs4148646",
+    "discovery_beta": 0.0378,
+    "pw_maternal_beta": -0.0098,
+    "pw_maternal_se": 0.0058,
+    "pw_maternal_p": 0.08972,
+    "concordant": false,
+    "n": "61176",
+    "gene": ""
+   },
+   {
+    "rs": "rs7933420",
+    "discovery_beta": -0.0357,
+    "pw_maternal_beta": -0.0037,
+    "pw_maternal_se": 0.0057,
+    "pw_maternal_p": 0.5108,
+    "concordant": true,
+    "n": "60613",
+    "gene": ""
+   },
+   {
+    "rs": "rs613937",
+    "discovery_beta": 0.0813,
+    "pw_maternal_beta": -0.0093,
+    "pw_maternal_se": 0.007,
+    "pw_maternal_p": 0.1846,
+    "concordant": false,
+    "n": "61095",
+    "gene": ""
+   },
+   {
+    "rs": "rs10466351",
+    "discovery_beta": 0.4485,
+    "pw_maternal_beta": 0.0138,
+    "pw_maternal_se": 0.0059,
+    "pw_maternal_p": 0.01916,
+    "concordant": true,
+    "n": "60616",
+    "gene": ""
+   },
+   {
+    "rs": "rs10830963",
+    "discovery_beta": -0.4579,
+    "pw_maternal_beta": -0.0276,
+    "pw_maternal_se": 0.0063,
+    "pw_maternal_p": 1.362e-05,
+    "concordant": true,
+    "n": "60618",
+    "gene": ""
+   },
+   {
+    "rs": "rs76895963",
+    "discovery_beta": -0.3095,
+    "pw_maternal_beta": -0.0141,
+    "pw_maternal_se": 0.0265,
+    "pw_maternal_p": 0.5942,
+    "concordant": true,
+    "n": "41356",
+    "gene": ""
+   },
+   {
+    "rs": "rs77864822",
+    "discovery_beta": -0.0219,
+    "pw_maternal_beta": 0.0125,
+    "pw_maternal_se": 0.0113,
+    "pw_maternal_p": 0.2672,
+    "concordant": false,
+    "n": "61119",
+    "gene": ""
+   },
+   {
+    "rs": "rs7970695",
+    "discovery_beta": -0.0403,
+    "pw_maternal_beta": -0.0061,
+    "pw_maternal_se": 0.0058,
+    "pw_maternal_p": 0.2968,
+    "concordant": true,
+    "n": "61203",
+    "gene": ""
+   },
+   {
+    "rs": "rs3751297",
+    "discovery_beta": 0.0762,
+    "pw_maternal_beta": -0.0031,
+    "pw_maternal_se": 0.0077,
+    "pw_maternal_p": 0.6873,
+    "concordant": false,
+    "n": "41356",
+    "gene": ""
+   },
+   {
+    "rs": "rs149336329",
+    "discovery_beta": -0.2461,
+    "pw_maternal_beta": -0.0003,
+    "pw_maternal_se": 0.0134,
+    "pw_maternal_p": 0.9839,
+    "concordant": true,
+    "n": "60971",
+    "gene": ""
+   },
+   {
+    "rs": "rs55872725",
+    "discovery_beta": 0.0981,
+    "pw_maternal_beta": 0.0203,
+    "pw_maternal_se": 0.0057,
+    "pw_maternal_p": 0.0003998,
+    "concordant": true,
+    "n": "60655",
+    "gene": ""
+   },
+   {
+    "rs": "rs11087387",
+    "discovery_beta": 0.1467,
+    "pw_maternal_beta": 0.0283,
+    "pw_maternal_se": 0.0139,
+    "pw_maternal_p": 0.04234,
+    "concordant": true,
+    "n": "60568",
+    "gene": ""
+   },
+   {
+    "rs": "rs6113722",
+    "discovery_beta": -0.1555,
+    "pw_maternal_beta": -0.0273,
+    "pw_maternal_se": 0.0152,
+    "pw_maternal_p": 0.07293,
+    "concordant": true,
+    "n": "60570",
+    "gene": ""
+   },
+   {
+    "rs": "rs6021276",
+    "discovery_beta": -0.0236,
+    "pw_maternal_beta": -0.02,
+    "pw_maternal_se": 0.0059,
+    "pw_maternal_p": 0.0006643,
+    "concordant": true,
+    "n": "60480",
+    "gene": ""
+   },
+   {
+    "rs": "rs6122141",
+    "discovery_beta": -0.0299,
+    "pw_maternal_beta": -0.0123,
+    "pw_maternal_se": 0.0073,
+    "pw_maternal_p": 0.09022,
+    "concordant": true,
+    "n": "40951",
+    "gene": ""
+   },
+   {
+    "rs": "rs77090130",
+    "discovery_beta": 0.0587,
+    "pw_maternal_beta": -0.0702,
+    "pw_maternal_se": 0.1037,
+    "pw_maternal_p": 0.4986,
+    "concordant": false,
+    "n": "7208",
+    "gene": ""
+   }
+  ]
+ },
+ "paternal": {
+  "n_tested": 43,
+  "excluded": [
+   "rs5831573",
+   "rs77090130"
+  ],
+  "concordant": 16,
+  "discordant": 27,
+  "binom_p_two_sided": 0.12628947438543037,
+  "pearson_r": -0.30523096461157495,
+  "n_p_lt_1e-3": 1,
+  "top5": [
+   {
+    "rs": "rs72964564",
+    "discovery_beta": 0.3652,
+    "pw_paternal_beta": -0.0307,
+    "pw_paternal_se": 0.007,
+    "pw_paternal_p": 1.241e-05,
+    "concordant": false,
+    "n": "52269",
+    "gene": ""
+   }
+  ],
+  "pairs": [
+   {
+    "rs": "rs41279738",
+    "discovery_beta": -0.1087,
+    "pw_paternal_beta": -0.0286,
+    "pw_paternal_se": 0.0178,
+    "pw_paternal_p": 0.1076,
+    "concordant": true,
+    "n": "52025",
+    "gene": ""
+   },
+   {
+    "rs": "rs1975283",
+    "discovery_beta": 0.1191,
+    "pw_paternal_beta": 0.0036,
+    "pw_paternal_se": 0.0065,
+    "pw_paternal_p": 0.5782,
+    "concordant": true,
+    "n": "52264",
+    "gene": ""
+   },
+   {
+    "rs": "rs4665972",
+    "discovery_beta": -0.1255,
+    "pw_paternal_beta": -0.0088,
+    "pw_paternal_se": 0.0064,
+    "pw_paternal_p": 0.1662,
+    "concordant": true,
+    "n": "52365",
+    "gene": ""
+   },
+   {
+    "rs": "rs560887",
+    "discovery_beta": -0.0712,
+    "pw_paternal_beta": 0.0198,
+    "pw_paternal_se": 0.0067,
+    "pw_paternal_p": 0.003065,
+    "concordant": false,
+    "n": "52320",
+    "gene": ""
+   },
+   {
+    "rs": "rs72964564",
+    "discovery_beta": 0.3652,
+    "pw_paternal_beta": -0.0307,
+    "pw_paternal_se": 0.007,
+    "pw_paternal_p": 1.241e-05,
+    "concordant": false,
+    "n": "52269",
+    "gene": ""
+   },
+   {
+    "rs": "rs10036439",
+    "discovery_beta": -0.0975,
+    "pw_paternal_beta": -0.008,
+    "pw_paternal_se": 0.0067,
+    "pw_paternal_p": 0.2304,
+    "concordant": true,
+    "n": "52312",
+    "gene": ""
+   },
+   {
+    "rs": "rs2882298",
+    "discovery_beta": 0.1052,
+    "pw_paternal_beta": 0.0073,
+    "pw_paternal_se": 0.0067,
+    "pw_paternal_p": 0.274,
+    "concordant": true,
+    "n": "52300",
+    "gene": ""
+   },
+   {
+    "rs": "rs9379084",
+    "discovery_beta": -0.1142,
+    "pw_paternal_beta": 0.0009,
+    "pw_paternal_se": 0.0108,
+    "pw_paternal_p": 0.9352,
+    "concordant": false,
+    "n": "52255",
+    "gene": ""
+   },
+   {
+    "rs": "rs142406759",
+    "discovery_beta": 0.0939,
+    "pw_paternal_beta": 0.0264,
+    "pw_paternal_se": 0.0353,
+    "pw_paternal_p": 0.454,
+    "concordant": true,
+    "n": "26517",
+    "gene": ""
+   },
+   {
+    "rs": "rs9348441",
+    "discovery_beta": 0.2529,
+    "pw_paternal_beta": -0.0136,
+    "pw_paternal_se": 0.0068,
+    "pw_paternal_p": 0.04703,
+    "concordant": false,
+    "n": "52317",
+    "gene": ""
+   },
+   {
+    "rs": "rs537224022",
+    "discovery_beta": -0.3837,
+    "pw_paternal_beta": -0.0221,
+    "pw_paternal_se": 0.0441,
+    "pw_paternal_p": 0.6169,
+    "concordant": true,
+    "n": "31092",
+    "gene": ""
+   },
+   {
+    "rs": "rs7767938",
+    "discovery_beta": -0.0765,
+    "pw_paternal_beta": 0.0068,
+    "pw_paternal_se": 0.007,
+    "pw_paternal_p": 0.3358,
+    "concordant": false,
+    "n": "52303",
+    "gene": ""
+   },
+   {
+    "rs": "rs10487796",
+    "discovery_beta": -0.0683,
+    "pw_paternal_beta": 0.0048,
+    "pw_paternal_se": 0.0061,
+    "pw_paternal_p": 0.4269,
+    "concordant": false,
+    "n": "52243",
+    "gene": ""
+   },
+   {
+    "rs": "rs849134",
+    "discovery_beta": 0.089,
+    "pw_paternal_beta": -0.0032,
+    "pw_paternal_se": 0.0061,
+    "pw_paternal_p": 0.5997,
+    "concordant": false,
+    "n": "52336",
+    "gene": ""
+   },
+   {
+    "rs": "rs6975024",
+    "discovery_beta": -0.1831,
+    "pw_paternal_beta": 0.0025,
+    "pw_paternal_se": 0.0084,
+    "pw_paternal_p": 0.7692,
+    "concordant": false,
+    "n": "52267",
+    "gene": ""
+   },
+   {
+    "rs": "rs1182412",
+    "discovery_beta": -0.1517,
+    "pw_paternal_beta": -0.0004,
+    "pw_paternal_se": 0.0079,
+    "pw_paternal_p": 0.9607,
+    "concordant": true,
+    "n": "52250",
+    "gene": ""
+   },
+   {
+    "rs": "rs11558471",
+    "discovery_beta": 0.1902,
+    "pw_paternal_beta": -0.0012,
+    "pw_paternal_se": 0.0065,
+    "pw_paternal_p": 0.8547,
+    "concordant": false,
+    "n": "52279",
+    "gene": ""
+   },
+   {
+    "rs": "rs35859536",
+    "discovery_beta": -0.1844,
+    "pw_paternal_beta": 0.0016,
+    "pw_paternal_se": 0.0065,
+    "pw_paternal_p": 0.8077,
+    "concordant": false,
+    "n": "52273",
+    "gene": ""
+   },
+   {
+    "rs": "rs1574285",
+    "discovery_beta": -0.1627,
+    "pw_paternal_beta": 0.0147,
+    "pw_paternal_se": 0.008,
+    "pw_paternal_p": 0.06573,
+    "concordant": false,
+    "n": "31714",
+    "gene": ""
+   },
+   {
+    "rs": "rs10758593",
+    "discovery_beta": 0.1854,
+    "pw_paternal_beta": -0.0055,
+    "pw_paternal_se": 0.0061,
+    "pw_paternal_p": 0.3688,
+    "concordant": false,
+    "n": "52195",
+    "gene": ""
+   },
+   {
+    "rs": "rs7018475",
+    "discovery_beta": -0.0144,
+    "pw_paternal_beta": 0.0053,
+    "pw_paternal_se": 0.0069,
+    "pw_paternal_p": 0.4425,
+    "concordant": false,
+    "n": "52289",
+    "gene": ""
+   },
+   {
+    "rs": "rs28642213",
+    "discovery_beta": -0.0615,
+    "pw_paternal_beta": 0.0142,
+    "pw_paternal_se": 0.007,
+    "pw_paternal_p": 0.04147,
+    "concordant": false,
+    "n": "52247",
+    "gene": ""
+   },
+   {
+    "rs": "rs10795945",
+    "discovery_beta": 0.1003,
+    "pw_paternal_beta": 0.0121,
+    "pw_paternal_se": 0.0067,
+    "pw_paternal_p": 0.07097,
+    "concordant": true,
+    "n": "52260",
+    "gene": ""
+   },
+   {
+    "rs": "rs11257655",
+    "discovery_beta": 0.0916,
+    "pw_paternal_beta": 0.0108,
+    "pw_paternal_se": 0.0073,
+    "pw_paternal_p": 0.1367,
+    "concordant": true,
+    "n": "52266",
+    "gene": ""
+   },
+   {
+    "rs": "rs10762264",
+    "discovery_beta": 0.1281,
+    "pw_paternal_beta": 0.0174,
+    "pw_paternal_se": 0.0068,
+    "pw_paternal_p": 0.01022,
+    "concordant": true,
+    "n": "52303",
+    "gene": ""
+   },
+   {
+    "rs": "rs11187141",
+    "discovery_beta": 0.1299,
+    "pw_paternal_beta": -0.0044,
+    "pw_paternal_se": 0.0063,
+    "pw_paternal_p": 0.4889,
+    "concordant": false,
+    "n": "52325",
+    "gene": ""
+   },
+   {
+    "rs": "rs7903146",
+    "discovery_beta": 0.0904,
+    "pw_paternal_beta": -0.0032,
+    "pw_paternal_se": 0.0068,
+    "pw_paternal_p": 0.6376,
+    "concordant": false,
+    "n": "52233",
+    "gene": ""
+   },
+   {
+    "rs": "rs2299620",
+    "discovery_beta": -0.153,
+    "pw_paternal_beta": 0.0257,
+    "pw_paternal_se": 0.0165,
+    "pw_paternal_p": 0.1177,
+    "concordant": false,
+    "n": "52043",
+    "gene": ""
+   },
+   {
+    "rs": "rs4148646",
+    "discovery_beta": 0.0378,
+    "pw_paternal_beta": -0.0105,
+    "pw_paternal_se": 0.0063,
+    "pw_paternal_p": 0.09296,
+    "concordant": false,
+    "n": "52319",
+    "gene": ""
+   },
+   {
+    "rs": "rs7933420",
+    "discovery_beta": -0.0357,
+    "pw_paternal_beta": -0.0028,
+    "pw_paternal_se": 0.0061,
+    "pw_paternal_p": 0.6442,
+    "concordant": true,
+    "n": "52306",
+    "gene": ""
+   },
+   {
+    "rs": "rs613937",
+    "discovery_beta": 0.0813,
+    "pw_paternal_beta": 0.0075,
+    "pw_paternal_se": 0.0076,
+    "pw_paternal_p": 0.3244,
+    "concordant": true,
+    "n": "52274",
+    "gene": ""
+   },
+   {
+    "rs": "rs10466351",
+    "discovery_beta": 0.4485,
+    "pw_paternal_beta": -0.0203,
+    "pw_paternal_se": 0.0063,
+    "pw_paternal_p": 0.001355,
+    "concordant": false,
+    "n": "52305",
+    "gene": ""
+   },
+   {
+    "rs": "rs10830963",
+    "discovery_beta": -0.4579,
+    "pw_paternal_beta": 0.0215,
+    "pw_paternal_se": 0.0068,
+    "pw_paternal_p": 0.001516,
+    "concordant": false,
+    "n": "52305",
+    "gene": ""
+   },
+   {
+    "rs": "rs76895963",
+    "discovery_beta": -0.3095,
+    "pw_paternal_beta": -0.0035,
+    "pw_paternal_se": 0.0307,
+    "pw_paternal_p": 0.9083,
+    "concordant": true,
+    "n": "31473",
+    "gene": ""
+   },
+   {
+    "rs": "rs77864822",
+    "discovery_beta": -0.0219,
+    "pw_paternal_beta": 0.0116,
+    "pw_paternal_se": 0.0122,
+    "pw_paternal_p": 0.3431,
+    "concordant": false,
+    "n": "52261",
+    "gene": ""
+   },
+   {
+    "rs": "rs7970695",
+    "discovery_beta": -0.0403,
+    "pw_paternal_beta": 0.0067,
+    "pw_paternal_se": 0.0063,
+    "pw_paternal_p": 0.2824,
+    "concordant": false,
+    "n": "52362",
+    "gene": ""
+   },
+   {
+    "rs": "rs3751297",
+    "discovery_beta": 0.0762,
+    "pw_paternal_beta": 0.0011,
+    "pw_paternal_se": 0.0087,
+    "pw_paternal_p": 0.9017,
+    "concordant": true,
+    "n": "31714",
+    "gene": ""
+   },
+   {
+    "rs": "rs149336329",
+    "discovery_beta": -0.2461,
+    "pw_paternal_beta": 0.0246,
+    "pw_paternal_se": 0.0143,
+    "pw_paternal_p": 0.08628,
+    "concordant": false,
+    "n": "52150",
+    "gene": ""
+   },
+   {
+    "rs": "rs55872725",
+    "discovery_beta": 0.0981,
+    "pw_paternal_beta": 0.0095,
+    "pw_paternal_se": 0.0061,
+    "pw_paternal_p": 0.1208,
+    "concordant": true,
+    "n": "52360",
+    "gene": ""
+   },
+   {
+    "rs": "rs11087387",
+    "discovery_beta": 0.1467,
+    "pw_paternal_beta": -0.0087,
+    "pw_paternal_se": 0.0147,
+    "pw_paternal_p": 0.5513,
+    "concordant": false,
+    "n": "52255",
+    "gene": ""
+   },
+   {
+    "rs": "rs6113722",
+    "discovery_beta": -0.1555,
+    "pw_paternal_beta": 0.0092,
+    "pw_paternal_se": 0.0162,
+    "pw_paternal_p": 0.572,
+    "concordant": false,
+    "n": "52259",
+    "gene": ""
+   },
+   {
+    "rs": "rs6021276",
+    "discovery_beta": -0.0236,
+    "pw_paternal_beta": 0.0014,
+    "pw_paternal_se": 0.0063,
+    "pw_paternal_p": 0.8245,
+    "concordant": false,
+    "n": "52120",
+    "gene": ""
+   },
+   {
+    "rs": "rs6122141",
+    "discovery_beta": -0.0299,
+    "pw_paternal_beta": 0.0045,
+    "pw_paternal_se": 0.0082,
+    "pw_paternal_p": 0.5857,
+    "concordant": false,
+    "n": "31714",
+    "gene": ""
+   }
+  ]
+ },
+ "R32_note": "UNVERIFIED for the two corrected SD4 leads (rs76895963, rs77864822): their per-lead concordant flags swap one-for-one under the corrected encoding, so set-level summaries (31/44 maternal, 16/43 paternal, contrast statistics) are unchanged; see R32_post_correction_sign_tests.json."
+}

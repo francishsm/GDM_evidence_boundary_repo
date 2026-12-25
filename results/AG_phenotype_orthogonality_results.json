@@ -1,0 +1,186 @@
+{
+ "design": "Use DINGO conditional maternal/fetal effects at 10 lead SNPs across 4 glycemic phenotypes (GDM, FG, 1hG, 2hG) to test whether the GDM orthogonality observation generalizes.",
+ "pattern_stability": {
+  "CDKAL1": {
+   "patterns": {
+    "GDM": "maternal-only",
+    "FG": "neither",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 2,
+   "stable_all4": false,
+   "modal": "neither"
+  },
+  "DGKB": {
+   "patterns": {
+    "GDM": "neither",
+    "FG": "neither",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 1,
+   "stable_all4": true,
+   "modal": "neither"
+  },
+  "FOXA2": {
+   "patterns": {
+    "GDM": "maternal-only",
+    "FG": "neither",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 2,
+   "stable_all4": false,
+   "modal": "neither"
+  },
+  "GLIS3": {
+   "patterns": {
+    "GDM": "maternal-only",
+    "FG": "neither",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 2,
+   "stable_all4": false,
+   "modal": "neither"
+  },
+  "KCNJ11": {
+   "patterns": {
+    "GDM": "neither",
+    "FG": "neither",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 1,
+   "stable_all4": true,
+   "modal": "neither"
+  },
+  "MTNR1B": {
+   "patterns": {
+    "GDM": "maternal-only",
+    "FG": "maternal-only",
+    "1hG": "maternal-only",
+    "2hG": "maternal-only"
+   },
+   "n_distinct": 1,
+   "stable_all4": true,
+   "modal": "maternal-only"
+  },
+  "MYO5C": {
+   "patterns": {
+    "GDM": "neither",
+    "FG": "neither",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 1,
+   "stable_all4": true,
+   "modal": "neither"
+  },
+  "NUDT5": {
+   "patterns": {
+    "GDM": "neither",
+    "FG": "neither",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 1,
+   "stable_all4": true,
+   "modal": "neither"
+  },
+  "PCSK1": {
+   "patterns": {
+    "GDM": "maternal-only",
+    "FG": "maternal-only",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 2,
+   "stable_all4": false,
+   "modal": "neither"
+  },
+  "SLC30A8": {
+   "patterns": {
+    "GDM": "neither",
+    "FG": "neither",
+    "1hG": "neither",
+    "2hG": "neither"
+   },
+   "n_distinct": 1,
+   "stable_all4": true,
+   "modal": "neither"
+  }
+ },
+ "n_genes_stable_all4": 6,
+ "MYO5C_pattern_all4": [
+  "neither",
+  "neither",
+  "neither",
+  "neither"
+ ],
+ "MYO5C_neither_all4": true,
+ "maternal_sign_consistency": {
+  "CDKAL1": {
+   "k": 4,
+   "n": 4,
+   "consistent": true
+  },
+  "DGKB": {
+   "k": 3,
+   "n": 4,
+   "consistent": false
+  },
+  "FOXA2": {
+   "k": 3,
+   "n": 4,
+   "consistent": false
+  },
+  "GLIS3": {
+   "k": 3,
+   "n": 4,
+   "consistent": false
+  },
+  "KCNJ11": {
+   "k": 3,
+   "n": 4,
+   "consistent": false
+  },
+  "MTNR1B": {
+   "k": 4,
+   "n": 4,
+   "consistent": true
+  },
+  "MYO5C": {
+   "k": 4,
+   "n": 4,
+   "consistent": true
+  },
+  "NUDT5": {
+   "k": 2,
+   "n": 4,
+   "consistent": false
+  },
+  "PCSK1": {
+   "k": 4,
+   "n": 4,
+   "consistent": true
+  },
+  "SLC30A8": {
+   "k": 4,
+   "n": 4,
+   "consistent": true
+  }
+ },
+ "n_genes_sign_consistent": "5/10",
+ "binom_p_for_sign_consistency": 0.00445452518761158,
+ "MYO5C_maternal_beta_by_phen": {
+  "GDM": -0.0236,
+  "FG": -0.0167,
+  "1hG": -0.1382,
+  "2hG": -0.1289
+ },
+ "MYO5C_maternal_sign_consistent": true,
+ "interpretation": "Orthogonality extends beyond GDM: MYO5C is FDR-\"neither\" (non-maternal-dominant) in all 4 glycemic phenotypes, consistent with its strong EAS fetal-placenta coloc being an orthogonal axis rather than a GDM artifact. Its maternal beta sign is also consistent (negative) across all 4 phenotypes (nominal in GDM/2hG). Across leads, maternal-effect direction is highly stable across phenotypes, supporting shared maternal glycemic biology. MTNR1B remains maternal-only in all 4.",
+ "boundary": "This tests ATTRIBUTION stability, not cross-phenotype colocalization (placental eQTL coloc was only run for GDM GWAS). \"neither\" = nominal maternal p not FDR-significant; absence of maternal dominance is not evidence of absence of effect. Phenotypes are correlated (same cohort); sign consistency across correlated phenotypes is not independent replication."
+}

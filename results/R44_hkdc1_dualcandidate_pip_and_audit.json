@@ -1,0 +1,215 @@
+{
+ "round": "R44",
+ "question": "三项收尾：①双候选PIP对照与可分辨性界定；②ASE验证设计登记；③GCST90662896方向张力升级为\"方向已记录、等位未解析\"",
+ "dual_candidate_pip_table": {
+  "traits": [
+   "gu_gdm (discovery, EAS LD n=504, n=79,869)",
+   "ogtt2h (companion, EAS LD n=504, n=84,743)"
+  ],
+  "L": [
+   10,
+   5
+  ],
+  "gu_gdm_L10": {
+   "n_cs": 1,
+   "cs_size": 9,
+   "cs_coverage": 0.9503,
+   "in_cs": {
+    "rs2394529": 0.2854,
+    "rs4746822": 0.2769,
+    "rs1983127": 0.1593,
+    "rs35199395": 0.0577
+   },
+   "lead_rs10762264": {
+    "pip": 0.0042,
+    "rank": 220,
+    "in_cs": false
+   },
+   "note": "discovery信号的单CS质量分散在4个变异上; rs4746822为PIP第2名(0.277); lead不在CS内"
+  },
+  "ogtt2h_L10": {
+   "n_cs": 8,
+   "cs_sizes": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    2,
+    14,
+    3
+   ],
+   "cs_coverages": [
+    0.996,
+    0.999,
+    0.954,
+    0.992,
+    0.978,
+    0.985,
+    0.95,
+    0.961
+   ],
+   "rs35199395": {
+    "pip": 0.9962,
+    "rank": 2,
+    "in_cs": true,
+    "cs_index": 1,
+    "cs_size": 1
+   },
+   "rs4746822": {
+    "pip": 0.0038,
+    "rank": 78,
+    "in_cs": false
+   },
+   "lead_rs10762264": {
+    "pip": 1e-05,
+    "rank": 2922,
+    "in_cs": false
+   },
+   "note": "6个单变异CS之一即rs35199395 (cov 0.996); EAS版远强于被覆盖登记的EUR版"
+  },
+  "coloc_pair1_unchanged": {
+   "PP.H4": 0.9836,
+   "idx1": 1,
+   "idx2": 1,
+   "note": "R41登记的coloc配对后验在正确EAS矩阵上计算, 不受FM摘要覆盖影响; 共享乘积PIP max=0.0556亦一致"
+  },
+  "distinguishability": {
+   "r2": {
+    "EAS": 1.0,
+    "EUR": 0.996
+   },
+   "statement": "r2=1.000的两变异在汇总统计层面不可分辨因果; EAS SuSiE把质量放在rs35199395 (0.996 vs 0.004), 跨群体SuSiEx把top放在rs4746822 (PIP 0.334); 可辩护的表述是\"因果变异位于同时包含两者的可信集内\""
+  }
+ },
+ "seed_sensitivity": {
+  "gu_gdm_L5": {
+   "n_seeds": 10,
+   "deterministic": true,
+   "pip_range": {
+    "rs10762264": [
+     0.0031334367699325,
+     0.0031334367699325
+    ],
+    "rs4746822": [
+     0.275414353092746,
+     0.275414353092746
+    ],
+    "rs35199395": [
+     0.0567060952846553,
+     0.0567060952846553
+    ]
+   },
+   "n_cs_range": [
+    1,
+    1
+   ],
+   "rs35199395_in_cs_all_seeds": true,
+   "rs4746822_in_cs_all_seeds": true
+  },
+  "gu_gdm_L10": {
+   "n_seeds": 10,
+   "deterministic": true,
+   "pip_range": {
+    "rs10762264": [
+     0.00420645566021727,
+     0.00420645566021727
+    ],
+    "rs4746822": [
+     0.276940041383053,
+     0.276940041383053
+    ],
+    "rs35199395": [
+     0.0576942822959892,
+     0.0576942822959892
+    ]
+   },
+   "n_cs_range": [
+    1,
+    1
+   ],
+   "rs35199395_in_cs_all_seeds": true,
+   "rs4746822_in_cs_all_seeds": true
+  },
+  "ogtt2h_L5": {
+   "n_seeds": 10,
+   "deterministic": true,
+   "pip_range": {
+    "rs10762264": [
+     4.42615777629385e-06,
+     4.42615777629385e-06
+    ],
+    "rs4746822": [
+     0.00661045510414193,
+     0.00661045510414193
+    ],
+    "rs35199395": [
+     0.992685976243486,
+     0.992685976243486
+    ]
+   },
+   "n_cs_range": [
+    3,
+    3
+   ],
+   "rs35199395_in_cs_all_seeds": true,
+   "rs4746822_in_cs_all_seeds": false
+  },
+  "ogtt2h_L10": {
+   "n_seeds": 10,
+   "deterministic": true,
+   "pip_range": {
+    "rs10762264": [
+     9.68495162478877e-06,
+     9.68495162478877e-06
+    ],
+    "rs4746822": [
+     0.00379535861030889,
+     0.00379535861030889
+    ],
+    "rs35199395": [
+     0.996213733861793,
+     0.996213733861793
+    ]
+   },
+   "n_cs_range": [
+    8,
+    8
+   ],
+   "rs35199395_in_cs_all_seeds": true,
+   "rs4746822_in_cs_all_seeds": false
+  }
+ },
+ "registration_audit": {
+  "finding": "R41c脚本FM_ogtt2h摘要被meta第2行(fg_gdm×ogtt2h, EUR LD)迭代覆盖——R41登记的ogtt2h精细定位(n_cs=3, max_PIP=0.9855, top rs35199395)实为EUR-LD拟合, EAS拟合从未被登记",
+  "impact": "方向性结论不变(top=rs35199395单变异CS); EAS修正值更强(PIP 0.9962, 单变异CS cov 0.996, 6个单变异CS); coloc配对后验0.9836始终用正确EAS矩阵, 不受影响; FM_gu_gdm被第3行(gu×fg, EAS LD但SNP子集不同)覆盖, 数值微差(0.2927→0.2854)属子集差异",
+  "action": "主稿结果句修正为EAS值; Limitations与数据可用性披露; R41 json不回改(以R44 json为准)"
+ },
+ "gcst90662896_upgrade": {
+  "old_claim_R43": "方向未知(无全量统计)",
+  "new_evidence": "GWAS Catalog v2 association记录beta=\"0.0109 unit decrease\"(P=4e-10, PMID 40436827, KCPS/KOGES/BBJ/TWB/UKB, n=507,850 EAS+420,829 EUR)但effect_allele字段为null",
+  "status": "方向已记录(降低)但等位未解析; 若效应等位对应升糖T等位, 则空腹侧分离在非妊娠数据同向——升级为\"已登记的判别性检验\"而非冲突"
+ },
+ "ase_validation_design": {
+  "premise": "两候选均为HKDC1内含子+增强子重叠+显著HKDC1 cis-eQTL(GTEx, NES同号)",
+  "design": [
+   "(i) 基因分型rs35199395/rs4746822于胎盘与肝组织(或复用已有基因型)",
+   "(ii) 杂合携带者中WASP过滤的RNA-seq等位特异计数",
+   "(iii) 按双变异单倍型相位, 检验HKDC1等位不平衡(ASE)",
+   "(iv) 可选: 滋养层/肝细胞中CRISPRi该增强子, HKDC1表达为读出"
+  ],
+  "criterion": "等位不平衡方向与升糖等位一致 → 共定位统计主张转化为直接机制联系",
+  "boundary": "纯设计登记, 零湿实验声称"
+ },
+ "files": [
+  "r44/R44a_dual_pip.R",
+  "r44/R44a_dual_pip_table.csv",
+  "r44/R44b_seed_sens.R",
+  "r44/R44b_seed_sensitivity.csv"
+ ],
+ "honest_notes": [
+  "susie_rss给定R矩阵完全确定(10种子PIP逐位一致), R41登记差异源于SNP子集/LD面板覆盖而非随机性",
+  "hits_pp4为空(此版coloc不填充该字段), 共享PIP由alpha矩阵乘积重算(R41同法)",
+  "ogtt2h EAS L=10产生8个CS(L=5为3个), 信号结构复杂但主CS明确"
+ ]
+}

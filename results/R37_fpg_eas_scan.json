@@ -1,0 +1,254 @@
+{
+ "label": "FPG_EAS",
+ "acc": "GCST90841458",
+ "desc": "Fasting glucose during pregnancy, East Asian ancestry (GenDiP 2026, n=30,188)",
+ "bytes_downloaded": 2775184,
+ "total_bytes": 124854055,
+ "n_tested": 29,
+ "concordant": 25,
+ "binom_p": 0.00010371580719947815,
+ "n_gws": 7,
+ "n_nominal": 16,
+ "leads": [
+  {
+   "rs": "rs10466351",
+   "disc_beta": 0.4485,
+   "beta_aligned": 0.0811,
+   "p": 2.107e-22,
+   "af_dist": 0.0173,
+   "concordant": true
+  },
+  {
+   "rs": "rs2882298",
+   "disc_beta": 0.1052,
+   "beta_aligned": 0.0698,
+   "p": 7.54e-22,
+   "af_dist": 0.0011,
+   "concordant": true
+  },
+  {
+   "rs": "rs10036439",
+   "disc_beta": -0.0975,
+   "beta_aligned": -0.0682,
+   "p": 1.714e-21,
+   "af_dist": 0.0175,
+   "concordant": true
+  },
+  {
+   "rs": "rs10830963",
+   "disc_beta": -0.4579,
+   "beta_aligned": -0.0745,
+   "p": 1.989e-20,
+   "af_dist": 0.015,
+   "concordant": true
+  },
+  {
+   "rs": "rs6113722",
+   "disc_beta": -0.1555,
+   "beta_aligned": -0.0867,
+   "p": 8.606e-14,
+   "af_dist": 0.0133,
+   "concordant": true
+  },
+  {
+   "rs": "rs6975024",
+   "disc_beta": -0.1831,
+   "beta_aligned": -0.0784,
+   "p": 5.78e-13,
+   "af_dist": 0.0406,
+   "concordant": true
+  },
+  {
+   "rs": "rs11087387",
+   "disc_beta": 0.1467,
+   "beta_aligned": 0.063,
+   "p": 9.134e-09,
+   "af_dist": 0.0002,
+   "concordant": true
+  },
+  {
+   "rs": "rs9348441",
+   "disc_beta": 0.2529,
+   "beta_aligned": 0.0368,
+   "p": 7.235e-07,
+   "af_dist": 0.0696,
+   "concordant": true
+  },
+  {
+   "rs": "rs11558471",
+   "disc_beta": 0.1902,
+   "beta_aligned": 0.0368,
+   "p": 1.061e-05,
+   "af_dist": 0.0197,
+   "concordant": true
+  },
+  {
+   "rs": "rs1975283",
+   "disc_beta": 0.1191,
+   "beta_aligned": 0.0533,
+   "p": 1.899e-05,
+   "af_dist": 0.0128,
+   "concordant": true
+  },
+  {
+   "rs": "rs35859536",
+   "disc_beta": -0.1844,
+   "beta_aligned": -0.0326,
+   "p": 2.324e-05,
+   "af_dist": 0.013,
+   "concordant": true
+  },
+  {
+   "rs": "rs1574285",
+   "disc_beta": -0.1627,
+   "beta_aligned": -0.028,
+   "p": 8.079e-05,
+   "af_dist": 0.0237,
+   "concordant": true
+  },
+  {
+   "rs": "rs10762264",
+   "disc_beta": 0.1281,
+   "beta_aligned": -0.0319,
+   "p": 0.0001001,
+   "af_dist": 0.0221,
+   "concordant": false
+  },
+  {
+   "rs": "rs4148646",
+   "disc_beta": 0.0378,
+   "beta_aligned": -0.028,
+   "p": 0.0002077,
+   "af_dist": 0.0429,
+   "concordant": false
+  },
+  {
+   "rs": "rs10487796",
+   "disc_beta": -0.0683,
+   "beta_aligned": -0.021,
+   "p": 0.006317,
+   "af_dist": 0.0572,
+   "concordant": true
+  },
+  {
+   "rs": "rs10758593",
+   "disc_beta": 0.1854,
+   "beta_aligned": 0.0208,
+   "p": 0.01944,
+   "af_dist": 0.0239,
+   "concordant": true
+  },
+  {
+   "rs": "rs613937",
+   "disc_beta": 0.0813,
+   "beta_aligned": 0.0232,
+   "p": 0.07745,
+   "af_dist": 0.0102,
+   "concordant": true
+  },
+  {
+   "rs": "rs6122141",
+   "disc_beta": -0.0299,
+   "beta_aligned": -0.0134,
+   "p": 0.1161,
+   "af_dist": 0.0622,
+   "concordant": true
+  },
+  {
+   "rs": "rs7970695",
+   "disc_beta": -0.0403,
+   "beta_aligned": 0.0125,
+   "p": 0.1489,
+   "af_dist": 0.0141,
+   "concordant": false
+  },
+  {
+   "rs": "rs7767938",
+   "disc_beta": -0.0765,
+   "beta_aligned": -0.0099,
+   "p": 0.1756,
+   "af_dist": 0.0266,
+   "concordant": true
+  },
+  {
+   "rs": "rs11257655",
+   "disc_beta": 0.0916,
+   "beta_aligned": 0.0066,
+   "p": 0.3875,
+   "af_dist": 0.0368,
+   "concordant": true
+  },
+  {
+   "rs": "rs11187141",
+   "disc_beta": 0.1299,
+   "beta_aligned": 0.0053,
+   "p": 0.5154,
+   "af_dist": 0.027,
+   "concordant": true
+  },
+  {
+   "rs": "rs9379084",
+   "disc_beta": -0.1142,
+   "beta_aligned": -0.0108,
+   "p": 0.6315,
+   "af_dist": 0.0101,
+   "concordant": true
+  },
+  {
+   "rs": "rs7933420",
+   "disc_beta": -0.0357,
+   "beta_aligned": -0.0033,
+   "p": 0.6666,
+   "af_dist": 0.0566,
+   "concordant": true
+  },
+  {
+   "rs": "rs849134",
+   "disc_beta": 0.089,
+   "beta_aligned": 0.0036,
+   "p": 0.7139,
+   "af_dist": 0.005,
+   "concordant": true
+  },
+  {
+   "rs": "rs28642213",
+   "disc_beta": -0.0615,
+   "beta_aligned": -0.0063,
+   "p": 0.7562,
+   "af_dist": 0.008,
+   "concordant": true
+  },
+  {
+   "rs": "rs1182412",
+   "disc_beta": -0.1517,
+   "beta_aligned": 0.0072,
+   "p": 0.8112,
+   "af_dist": 0.0161,
+   "concordant": false
+  },
+  {
+   "rs": "rs55872725",
+   "disc_beta": 0.0981,
+   "beta_aligned": 0.0023,
+   "p": 0.8227,
+   "af_dist": 0.0779,
+   "concordant": true
+  },
+  {
+   "rs": "rs7903146",
+   "disc_beta": 0.0904,
+   "beta_aligned": 0.0046,
+   "p": 0.8275,
+   "af_dist": 0.0085,
+   "concordant": true
+  }
+ ],
+ "hkdc1": {
+  "rs": "rs10762264",
+  "disc_beta": 0.1281,
+  "beta_aligned": -0.0319,
+  "p": 0.0001001,
+  "af_dist": 0.0221,
+  "concordant": false
+ }
+}

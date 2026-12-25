@@ -1,0 +1,134 @@
+{
+ "GLIS3": {
+  "gwas_n": 1419,
+  "qtl_n": 977,
+  "aligned_n": 812,
+  "qtl_p05": 72,
+  "allele": {
+   "same": 0,
+   "flip": 812,
+   "other": 1
+  },
+  "lead_eqtl_p": 0.366209
+ },
+ "PAX4": {
+  "gwas_n": 729,
+  "qtl_n": 0,
+  "aligned_n": 0,
+  "qtl_p05": 0,
+  "allele": {
+   "same": 0,
+   "flip": 0,
+   "other": 0
+  },
+  "lead_eqtl_p": null
+ },
+ "SLC30A8": {
+  "gwas_n": 840,
+  "qtl_n": 521,
+  "aligned_n": 443,
+  "qtl_p05": 1,
+  "allele": {
+   "same": 0,
+   "flip": 443,
+   "other": 0
+  },
+  "lead_eqtl_p": 0.515442
+ },
+ "KCNJ11": {
+  "gwas_n": 920,
+  "qtl_n": 0,
+  "aligned_n": 0,
+  "qtl_p05": 0,
+  "allele": {
+   "same": 0,
+   "flip": 0,
+   "other": 0
+  },
+  "lead_eqtl_p": null
+ },
+ "MTNR1B": {
+  "gwas_n": 805,
+  "qtl_n": 553,
+  "aligned_n": 371,
+  "qtl_p05": 36,
+  "allele": {
+   "same": 0,
+   "flip": 371,
+   "other": 0
+  },
+  "lead_eqtl_p": 0.324384
+ },
+ "DGKB": {
+  "gwas_n": 1241,
+  "qtl_n": 0,
+  "aligned_n": 0,
+  "qtl_p05": 0,
+  "allele": {
+   "same": 0,
+   "flip": 0,
+   "other": 0
+  },
+  "lead_eqtl_p": null
+ },
+ "CDKAL1": {
+  "gwas_n": 1018,
+  "qtl_n": 788,
+  "aligned_n": 632,
+  "qtl_p05": 41,
+  "allele": {
+   "same": 0,
+   "flip": 632,
+   "other": 1
+  },
+  "lead_eqtl_p": 0.830427
+ },
+ "PCSK1": {
+  "gwas_n": 782,
+  "qtl_n": 449,
+  "aligned_n": 351,
+  "qtl_p05": 105,
+  "allele": {
+   "same": 0,
+   "flip": 351,
+   "other": 0
+  },
+  "lead_eqtl_p": 0.344131
+ },
+ "FOXA2": {
+  "gwas_n": 978,
+  "qtl_n": 0,
+  "aligned_n": 0,
+  "qtl_p05": 0,
+  "allele": {
+   "same": 0,
+   "flip": 0,
+   "other": 0
+  },
+  "lead_eqtl_p": null
+ },
+ "NUDT5": {
+  "gwas_n": 1171,
+  "qtl_n": 631,
+  "aligned_n": 491,
+  "qtl_p05": 39,
+  "allele": {
+   "same": 0,
+   "flip": 491,
+   "other": 3
+  },
+  "lead_eqtl_p": 0.106946
+ },
+ "MYO5C": {
+  "gwas_n": 1010,
+  "qtl_n": 518,
+  "aligned_n": 435,
+  "qtl_p05": 24,
+  "allele": {
+   "same": 0,
+   "flip": 435,
+   "other": 1
+  },
+  "lead_eqtl_p": null
+ }
+}

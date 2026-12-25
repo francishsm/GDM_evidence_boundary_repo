@@ -1,0 +1,142 @@
+{
+ "method": "Palindromic arbitration residual-risk quantification (R36b): note distribution from R33 full 45-lead early-bleed scan (same arbitration pipeline as all R32-R35 cross-phenotype scans); worst-case = all palindrome-eaf rows arbitr wrongly (opposite alignment)",
+ "arbitration_counts": {
+  "n": 45,
+  "exact": 17,
+  "flip": 19,
+  "palindrome": 9,
+  "other": 0
+ },
+ "palindrome_leads": [
+  {
+   "rs": "rs9348441",
+   "gene": "CDKAL1",
+   "af_dist": 0.07963399999999998,
+   "eaf": 0.4088
+  },
+  {
+   "rs": "rs10830963",
+   "gene": "MTNR1B",
+   "af_dist": 0.07433800000000002,
+   "eaf": 0.5735
+  },
+  {
+   "rs": "rs11187141",
+   "gene": "HHEX",
+   "af_dist": 0.37448700000000007,
+   "eaf": 0.2334
+  },
+  {
+   "rs": "rs4148646",
+   "gene": "ABCC8",
+   "af_dist": 0.07650000000000001,
+   "eaf": 0.3929
+  },
+  {
+   "rs": "rs6122141",
+   "gene": "LINC02970",
+   "af_dist": 0.19527400000000006,
+   "eaf": 0.7691
+  },
+  {
+   "rs": "rs10487796",
+   "gene": "AGMO",
+   "af_dist": 0.18747299999999995,
+   "eaf": 0.3553
+  },
+  {
+   "rs": "rs10036439",
+   "gene": "CAST",
+   "af_dist": 0.02207199999999998,
+   "eaf": 0.3403
+  },
+  {
+   "rs": "rs7933420",
+   "gene": "CRY2",
+   "af_dist": 0.214043,
+   "eaf": 0.2411
+  },
+  {
+   "rs": "rs537224022",
+   "gene": "ESR1",
+   "af_dist": 0.0011565999999999538,
+   "eaf": 0.011499999999999955
+  }
+ ],
+ "high_risk_af_dist_lt_0_05": [
+  {
+   "rs": "rs10036439",
+   "gene": "CAST",
+   "af_dist": 0.02207199999999998,
+   "eaf": 0.3403
+  },
+  {
+   "rs": "rs537224022",
+   "gene": "ESR1",
+   "af_dist": 0.0011565999999999538,
+   "eaf": 0.011499999999999955
+  }
+ ],
+ "worst_case_sensitivity": [
+  {
+   "flips": 0,
+   "concordant": 45,
+   "binom_p": 5.684341886080802e-14,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 1,
+   "concordant": 44,
+   "binom_p": 2.6147972675971687e-12,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 2,
+   "concordant": 43,
+   "binom_p": 5.88897819397971e-11,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 3,
+   "concordant": 42,
+   "binom_p": 8.654978955746628e-10,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 4,
+   "concordant": 41,
+   "binom_p": 9.334883088740753e-09,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 5,
+   "concordant": 40,
+   "binom_p": 7.878384167270269e-08,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 6,
+   "concordant": 39,
+   "binom_p": 5.417768988991156e-07,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 7,
+   "concordant": 38,
+   "binom_p": 3.1213096463034162e-06,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 8,
+   "concordant": 37,
+   "binom_p": 1.5374090196473844e-05,
+   "survives_bonferroni_14": true
+  },
+  {
+   "flips": 9,
+   "concordant": 36,
+   "binom_p": 6.57466324582856e-05,
+   "survives_bonferroni_14": true
+  }
+ ]
+}

@@ -1,0 +1,37 @@
+{
+ "method": "Axis-extended direction audit (R35): anthropometric stratified into ADIPOSITY (sign expectation: concordant with GDM risk alleles if adiposity-driven), HEIGHT (no expectation), lipid stratified TG (concordant expected under insulin-resistance dyslipidemia) / HDL (discordant expected) / LDL-TC-APOB (no expectation), pregnancy/offspring descriptive; dual study-family exclusion as R34",
+ "adiposity": {
+  "n": 74,
+  "concordant": 31,
+  "rate": 0.4189,
+  "binom_p": 0.20067820312938572
+ },
+ "lipid": {
+  "TG": {
+   "n": 53,
+   "expected": "concordant",
+   "favorable": 39,
+   "binom_p": 0.0008023308868949641
+  },
+  "HDL": {
+   "n": 33,
+   "expected": "discordant",
+   "favorable": 11,
+   "binom_p": 0.08014331245794892
+  },
+  "LDL_TC_APOB": {
+   "n": 79,
+   "expected": "no-expectation",
+   "favorable": null,
+   "binom_p": null
+  }
+ },
+ "note": "Axis-extended direction audit (R35) with dual study-family exclusion: anthropometric stratified (ADIPOSITY 31/74, P=0.20; HEIGHT/OTHER excluded from inference), lipid stratified (TG 39/53 concordant P=8.0e-4; HDL 22/33 concordant against expectation P=0.08; LDL/TC/APOB no expectation), pregnancy/offspring descriptive (8 birth-weight rows). Exploratory nominal results only, no multiplicity correction claimed across axis families.",
+ "interpretation": {
+  "adiposity": "31/74 (41.9%, P=0.20): NOT significantly below chance after removing height and other-body rows; consistent with weak/no adiposity signature but depletion is NOT claimed",
+  "triglyceride": "39/53 (73.6%, P=8.0e-4, nominal): significant concordance with TG-raising alleles - an insulin-resistance dyslipidemia signature that supports the maternal-metabolic reading",
+  "hdl": "22/33 concordant where discordant expected (P=0.08 nominal): opposite of the insulin-resistance expectation, not significant, reported as an unexplained nominal observation",
+  "exploratory_flag": "This axis extension is exploratory; TG/HDL results are nominal and not corrected across the axis families; treated as hypothesis-generating only",
+  "pregnancy_offspring": "8 GWS rows all birth-weight related; 6/8 concordant; rs76895963 (GPR61 lead) is discordant in 3 birth-weight rows (maternal-genotype rows) while rs10830963/rs7903146/rs9379084/rs560887 parental-genotype rows are concordant; semantics of maternal-vs-fetal genotype rows differ and rows are reported descriptively"
+ }
+}

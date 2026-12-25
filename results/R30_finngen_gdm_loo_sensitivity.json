@@ -1,0 +1,508 @@
+{
+ "method": "Leave-one-out (LOO) sensitivity: recompute 44-lead sign test dropping each lead in turn; plus |discovery beta|-weighted concordance.",
+ "full_45": {
+  "n": 45,
+  "concordant": 43,
+  "discordant": 2,
+  "binom_p": 5.88897819397971e-11,
+  "pearson_r": 0.730764035920044
+ },
+ "weighted": {
+  "weighted_concordance": 0.9469726062467999,
+  "weighted_n_concordant": 5.918200000000001,
+  "weighted_total": 6.2496
+ },
+ "loo_min_concordant": {
+  "dropped_rs": "rs41279738",
+  "dropped_gene": "GPR61",
+  "n": 44,
+  "concordant": 42,
+  "discordant": 2,
+  "binom_p": 1.1266365618212149e-10,
+  "pearson_r": 0.7282904852547094,
+  "p_change_fold": 1.9131274131274132
+ },
+ "loo_p_range": [
+  5.115907697472721e-12,
+  1.1266365618212149e-10
+ ],
+ "discordant_leads": [
+  {
+   "rs": "rs76895963",
+   "method": "swap",
+   "finngen_beta_aligned": 0.2553,
+   "finngen_se_aligned": 0.03469,
+   "discovery_beta": -0.3095,
+   "discovery_src": "SD4-EUR",
+   "concordant": false,
+   "p": "1.834e-13",
+   "gene": "CCND2",
+   "EA": "T"
+  },
+  {
+   "rs": "rs77864822",
+   "method": "swap",
+   "finngen_beta_aligned": 0.11573,
+   "finngen_se_aligned": 0.01918,
+   "discovery_beta": -0.0219,
+   "discovery_src": "Gu2025",
+   "concordant": false,
+   "p": "1.60265e-09",
+   "gene": "RMST",
+   "EA": "A"
+  }
+ ],
+ "loo": [
+  {
+   "dropped_rs": "rs41279738",
+   "dropped_gene": "GPR61",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7282904852547094,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs1975283",
+   "dropped_gene": "AL157902.1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7282177416238655,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs4665972",
+   "dropped_gene": "SNX17",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7275151253818813,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs5831573",
+   "dropped_gene": "NA",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7290941608936955,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs560887",
+   "dropped_gene": "G6PC2",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7299056853494519,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs72964564",
+   "dropped_gene": "ADCY5",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7433992960879487,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs10036439",
+   "dropped_gene": "AC104123.1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.730374463627605,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs2882298",
+   "dropped_gene": "PCSK1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7285433347976105,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs9379084",
+   "dropped_gene": "RREB1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7284297255125528,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs142406759",
+   "dropped_gene": "NA",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.729354623523482,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs9348441",
+   "dropped_gene": "CDKAL1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7270130373700286,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs537224022",
+   "dropped_gene": "ESR1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.6929250341837913,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs7767938",
+   "dropped_gene": "RGS17",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7307117201487927,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs10487796",
+   "dropped_gene": "NA",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7307466681879168,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs849134",
+   "dropped_gene": "JAZF1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7292321565764986,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs6975024",
+   "dropped_gene": "GCK",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7268720216515487,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs1182412",
+   "dropped_gene": "UBE3C",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7293076404358277,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs11558471",
+   "dropped_gene": "SLC30A8",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7278628887039963,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs35859536",
+   "dropped_gene": "SLC30A8",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.728126460968624,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs1574285",
+   "dropped_gene": "GLIS3",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7297248741633924,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs10758593",
+   "dropped_gene": "GLIS3",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7304292873426341,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs7018475",
+   "dropped_gene": "NA",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.733072540119027,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs28642213",
+   "dropped_gene": "GPSM1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.730329506457099,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs10795945",
+   "dropped_gene": "NA",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7327398532419748,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs11257655",
+   "dropped_gene": "NA",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7306009930905928,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs10762264",
+   "dropped_gene": "AL596223.1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7295178395543831,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs11187141",
+   "dropped_gene": "RF00019",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7300779126007055,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs7903146",
+   "dropped_gene": "TCF7L2",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.730635815616656,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs2299620",
+   "dropped_gene": "KCNQ1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7258223363353155,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs4148646",
+   "dropped_gene": "ABCC8",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7303256662439317,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs7933420",
+   "dropped_gene": "CRY2",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7311007810071208,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs613937",
+   "dropped_gene": "STARD10",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7291367683376915,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs10466351",
+   "dropped_gene": "MTNR1B",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.6875028048965749,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs10830963",
+   "dropped_gene": "MTNR1B",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.6760196967422702,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs76895963",
+   "dropped_gene": "CCND2",
+   "n": 44,
+   "concordant": 43,
+   "discordant": 1,
+   "binom_p": 5.115907697472721e-12,
+   "pearson_r": 0.8874400333040391,
+   "p_change_fold": 0.08687258687258688
+  },
+  {
+   "dropped_rs": "rs77864822",
+   "dropped_gene": "RMST",
+   "n": 44,
+   "concordant": 43,
+   "discordant": 1,
+   "binom_p": 5.115907697472721e-12,
+   "pearson_r": 0.7404682072250784,
+   "p_change_fold": 0.08687258687258688
+  },
+  {
+   "dropped_rs": "rs7970695",
+   "dropped_gene": "HNF1A",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7305858178173786,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs3751297",
+   "dropped_gene": "FBRSL1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7295674688026903,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs149336329",
+   "dropped_gene": "MYO5C",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.735227892627719,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs55872725",
+   "dropped_gene": "FTO",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7291724357179221,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs11087387",
+   "dropped_gene": "LINC00261",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7251568050789725,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs6113722",
+   "dropped_gene": "LINC00261",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7256120666051191,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs6021276",
+   "dropped_gene": "NFATC2",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7318797532646685,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs6122141",
+   "dropped_gene": "AL357033.1",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7306694023532628,
+   "p_change_fold": 1.9131274131274132
+  },
+  {
+   "dropped_rs": "rs77090130",
+   "dropped_gene": "NA",
+   "n": 44,
+   "concordant": 42,
+   "discordant": 2,
+   "binom_p": 1.1266365618212149e-10,
+   "pearson_r": 0.7303726431145627,
+   "p_change_fold": 1.9131274131274132
+  }
+ ],
+ "R32_note": "SUPERSEDED by R32: under the corrected encoding the LOO is 44/44 at every removal (P=1.1e-12 constant, weighted concordance 100%). This file reflects the pre-correction 42-43/44 state."
+}

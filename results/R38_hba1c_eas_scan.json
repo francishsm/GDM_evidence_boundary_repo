@@ -1,0 +1,312 @@
+{
+ "label": "HBA1C_EAS",
+ "acc": "GCST90841464",
+ "desc": "HbA1c during pregnancy, East Asian ancestry (GenDiP 2026, PMID 42225636, n=1,586; underpowered, direction-only)",
+ "bytes_downloaded": 2805434,
+ "total_bytes": 180239332,
+ "n_tested": 36,
+ "concordant": 25,
+ "binom_p": 0.028816719655878842,
+ "n_gws": 0,
+ "n_nominal": 6,
+ "leads": [
+  {
+   "rs": "rs10795945",
+   "disc_beta": 0.1003,
+   "beta_aligned": 0.0403,
+   "p": 0.002751,
+   "af_dist": 0.0454,
+   "concordant": true
+  },
+  {
+   "rs": "rs2299620",
+   "disc_beta": -0.153,
+   "beta_aligned": -0.0422,
+   "p": 0.005363,
+   "af_dist": 0.037,
+   "concordant": true
+  },
+  {
+   "rs": "rs11257655",
+   "disc_beta": 0.0916,
+   "beta_aligned": 0.037,
+   "p": 0.005888,
+   "af_dist": 0.0531,
+   "concordant": true
+  },
+  {
+   "rs": "rs4665972",
+   "disc_beta": -0.1255,
+   "beta_aligned": -0.0379,
+   "p": 0.006678,
+   "af_dist": 0.1158,
+   "concordant": true
+  },
+  {
+   "rs": "rs2882298",
+   "disc_beta": 0.1052,
+   "beta_aligned": 0.0382,
+   "p": 0.007718,
+   "af_dist": 0.0034,
+   "concordant": true
+  },
+  {
+   "rs": "rs10036439",
+   "disc_beta": -0.0975,
+   "beta_aligned": -0.0301,
+   "p": 0.03478,
+   "af_dist": 0.0204,
+   "concordant": true
+  },
+  {
+   "rs": "rs6113722",
+   "disc_beta": -0.1555,
+   "beta_aligned": -0.0517,
+   "p": 0.08483,
+   "af_dist": 0.0117,
+   "concordant": true
+  },
+  {
+   "rs": "rs10830963",
+   "disc_beta": -0.4579,
+   "beta_aligned": -0.0234,
+   "p": 0.09215,
+   "af_dist": 0.016,
+   "concordant": true
+  },
+  {
+   "rs": "rs7767938",
+   "disc_beta": -0.0765,
+   "beta_aligned": -0.0222,
+   "p": 0.112,
+   "af_dist": 0.0325,
+   "concordant": true
+  },
+  {
+   "rs": "rs849134",
+   "disc_beta": 0.089,
+   "beta_aligned": 0.0311,
+   "p": 0.1894,
+   "af_dist": 0.0342,
+   "concordant": true
+  },
+  {
+   "rs": "rs1182412",
+   "disc_beta": -0.1517,
+   "beta_aligned": 0.0822,
+   "p": 0.2356,
+   "af_dist": 0.0178,
+   "concordant": false
+  },
+  {
+   "rs": "rs10487796",
+   "disc_beta": -0.0683,
+   "beta_aligned": -0.0171,
+   "p": 0.2567,
+   "af_dist": 0.0681,
+   "concordant": true
+  },
+  {
+   "rs": "rs6122141",
+   "disc_beta": -0.0299,
+   "beta_aligned": -0.0166,
+   "p": 0.2711,
+   "af_dist": 0.0879,
+   "concordant": true
+  },
+  {
+   "rs": "rs4148646",
+   "disc_beta": 0.0378,
+   "beta_aligned": -0.0152,
+   "p": 0.2931,
+   "af_dist": 0.0439,
+   "concordant": false
+  },
+  {
+   "rs": "rs6021276",
+   "disc_beta": -0.0236,
+   "beta_aligned": 0.0239,
+   "p": 0.2966,
+   "af_dist": 0.0507,
+   "concordant": false
+  },
+  {
+   "rs": "rs1574285",
+   "disc_beta": -0.1627,
+   "beta_aligned": -0.0135,
+   "p": 0.3224,
+   "af_dist": 0.0283,
+   "concordant": true
+  },
+  {
+   "rs": "rs7970695",
+   "disc_beta": -0.0403,
+   "beta_aligned": 0.0225,
+   "p": 0.3465,
+   "af_dist": 0.112,
+   "concordant": false
+  },
+  {
+   "rs": "rs35859536",
+   "disc_beta": -0.1844,
+   "beta_aligned": -0.0132,
+   "p": 0.3674,
+   "af_dist": 0.0245,
+   "concordant": true
+  },
+  {
+   "rs": "rs11558471",
+   "disc_beta": 0.1902,
+   "beta_aligned": 0.0126,
+   "p": 0.3913,
+   "af_dist": 0.0189,
+   "concordant": true
+  },
+  {
+   "rs": "rs11087387",
+   "disc_beta": 0.1467,
+   "beta_aligned": 0.0241,
+   "p": 0.4108,
+   "af_dist": 0.0029,
+   "concordant": true
+  },
+  {
+   "rs": "rs5831573",
+   "disc_beta": 0.0843,
+   "beta_aligned": -0.012,
+   "p": 0.4177,
+   "af_dist": 0.1431,
+   "concordant": false
+  },
+  {
+   "rs": "rs9348441",
+   "disc_beta": 0.2529,
+   "beta_aligned": 0.0112,
+   "p": 0.4442,
+   "af_dist": 0.0784,
+   "concordant": true
+  },
+  {
+   "rs": "rs10466351",
+   "disc_beta": 0.4485,
+   "beta_aligned": 0.0168,
+   "p": 0.4553,
+   "af_dist": 0.0397,
+   "concordant": true
+  },
+  {
+   "rs": "rs613937",
+   "disc_beta": 0.0813,
+   "beta_aligned": 0.0151,
+   "p": 0.5295,
+   "af_dist": 0.0098,
+   "concordant": true
+  },
+  {
+   "rs": "rs149336329",
+   "disc_beta": -0.2461,
+   "beta_aligned": -0.0196,
+   "p": 0.5475,
+   "af_dist": 0.0027,
+   "concordant": true
+  },
+  {
+   "rs": "rs7903146",
+   "disc_beta": 0.0904,
+   "beta_aligned": 0.023,
+   "p": 0.551,
+   "af_dist": 0.0108,
+   "concordant": true
+  },
+  {
+   "rs": "rs1975283",
+   "disc_beta": 0.1191,
+   "beta_aligned": -0.0133,
+   "p": 0.5761,
+   "af_dist": 0.0129,
+   "concordant": false
+  },
+  {
+   "rs": "rs77864822",
+   "disc_beta": 0.1327,
+   "beta_aligned": 0.0164,
+   "p": 0.6287,
+   "af_dist": 0.0439,
+   "concordant": true
+  },
+  {
+   "rs": "rs72964564",
+   "disc_beta": 0.3652,
+   "beta_aligned": -0.0309,
+   "p": 0.6678,
+   "af_dist": 0.0191,
+   "concordant": false
+  },
+  {
+   "rs": "rs28642213",
+   "disc_beta": -0.0615,
+   "beta_aligned": -0.0176,
+   "p": 0.7291,
+   "af_dist": 0.0138,
+   "concordant": true
+  },
+  {
+   "rs": "rs11187141",
+   "disc_beta": 0.1299,
+   "beta_aligned": -0.0042,
+   "p": 0.7853,
+   "af_dist": 0.038,
+   "concordant": false
+  },
+  {
+   "rs": "rs6975024",
+   "disc_beta": -0.1831,
+   "beta_aligned": 0.0052,
+   "p": 0.7902,
+   "af_dist": 0.0519,
+   "concordant": false
+  },
+  {
+   "rs": "rs55872725",
+   "disc_beta": 0.0981,
+   "beta_aligned": -0.0065,
+   "p": 0.7908,
+   "af_dist": 0.1489,
+   "concordant": false
+  },
+  {
+   "rs": "rs7933420",
+   "disc_beta": -0.0357,
+   "beta_aligned": 0.0039,
+   "p": 0.7924,
+   "af_dist": 0.0658,
+   "concordant": false
+  },
+  {
+   "rs": "rs10758593",
+   "disc_beta": 0.1854,
+   "beta_aligned": 0.0005,
+   "p": 0.9817,
+   "af_dist": 0.0394,
+   "concordant": true
+  },
+  {
+   "rs": "rs10762264",
+   "disc_beta": 0.1281,
+   "beta_aligned": 2.2250738585072014e-308,
+   "p": 0.9976,
+   "af_dist": 0.0274,
+   "concordant": true
+  }
+ ],
+ "hkdc1": {
+  "rs": "rs10762264",
+  "disc_beta": 0.1281,
+  "beta_aligned": 2.2250738585072014e-308,
+  "p": 0.9976,
+  "af_dist": 0.0274,
+  "concordant": true
+ },
+ "pipeline": "identical to R37e/R38a (targeted BGZF retrieval, authoritative-allele convention, EAF nearest-match palindrome arbitration)",
+ "note": "n=1,586 East Asian females: >10x smaller than other GenDiP EAS traits; power for typical lead effects is minimal. Results are registered as direction-only observations with NO inferential claim; nominal counts are reported for transparency only."
+}

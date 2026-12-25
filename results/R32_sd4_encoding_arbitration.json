@@ -1,0 +1,77 @@
+{
+ "description": "SD4-EUR per-ancestry row encoding arbitration vs FinnGen R13 (European ancestry, same population class)",
+ "rows": [
+  {
+   "rs": "rs142406759",
+   "encoding": "H1_EA",
+   "zdiff_H1": 1.36,
+   "p_H1": "0.17",
+   "zdiff_H2": 4.33,
+   "p_H2": "1.5e-05",
+   "eaf_semantics": "EA",
+   "eaf_dist_EA": 0.0017,
+   "eaf_dist_NEA": 0.9525,
+   "consistent": true
+  },
+  {
+   "rs": "rs41279738",
+   "encoding": "H1_EA",
+   "zdiff_H1": 0.82,
+   "p_H1": "0.41",
+   "zdiff_H2": 10.0,
+   "p_H2": "0",
+   "eaf_semantics": "EA",
+   "eaf_dist_EA": 0.0006,
+   "eaf_dist_NEA": 0.887,
+   "consistent": true
+  },
+  {
+   "rs": "rs537224022",
+   "encoding": "H1_EA",
+   "zdiff_H1": 1.87,
+   "p_H1": "0.062",
+   "zdiff_H2": 12.95,
+   "p_H2": "0",
+   "eaf_semantics": "EA",
+   "eaf_dist_EA": 0.0013,
+   "eaf_dist_NEA": 0.9783,
+   "consistent": true
+  },
+  {
+   "rs": "rs76895963",
+   "encoding": "H2_NEA",
+   "zdiff_H1": 16.88,
+   "p_H1": "0",
+   "zdiff_H2": 2.16,
+   "p_H2": "0.031",
+   "eaf_semantics": "NEA",
+   "eaf_dist_EA": 0.942,
+   "eaf_dist_NEA": 0.0024,
+   "consistent": true
+  },
+  {
+   "rs": "rs77864822",
+   "encoding": "H2_NEA",
+   "zdiff_H1": 14.03,
+   "p_H1": "0",
+   "zdiff_H2": 1.96,
+   "p_H2": "0.05",
+   "eaf_semantics": "NEA",
+   "eaf_dist_EA": 0.8167,
+   "eaf_dist_NEA": 0.0021,
+   "consistent": true
+  },
+  {
+   "rs": "rs77090130",
+   "encoding": "H1_EA",
+   "zdiff_H1": 0.57,
+   "p_H1": "0.57",
+   "zdiff_H2": 3.28,
+   "p_H2": "0.001",
+   "eaf_semantics": "EA",
+   "eaf_dist_EA": 0.0039,
+   "eaf_dist_NEA": 0.9693,
+   "consistent": true
+  }
+ ]
+}

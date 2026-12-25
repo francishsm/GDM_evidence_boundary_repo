@@ -1,0 +1,153 @@
+{
+ "question": "Do GDM loci colocalize with independent whole-blood cis-mQTL (GoDMC, best-CpG approximation)?",
+ "window_bp": 20000,
+ "tissue": "whole blood",
+ "method": "coloc.abf pvals mode; mQTL pvals = best (minimum) p-value across CpGs per SNP; prior-independent BF4/BF3 also reported",
+ "leads": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "chr": "9",
+   "pos": 4292083,
+   "n_godmc": 311,
+   "n_common": 139,
+   "lead_mqtl": {
+    "p": 5.332e-63,
+    "cpg": "cg10836809",
+    "beta": -0.1453621,
+    "a1": "A",
+    "se": 0.0086765,
+    "n": 27229,
+    "rsid": "rs10758593"
+   },
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "chr": "7",
+   "pos": 127613496,
+   "n_godmc": 1216,
+   "n_common": 0,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "chr": "8",
+   "pos": 117179236,
+   "n_godmc": 0,
+   "n_common": 0,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "chr": "11",
+   "pos": 17393643,
+   "n_godmc": 1522,
+   "n_common": 1,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "chr": "11",
+   "pos": 92964815,
+   "n_godmc": 715,
+   "n_common": 0,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "chr": "7",
+   "pos": 15023805,
+   "n_godmc": 105,
+   "n_common": 0,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "chr": "6",
+   "pos": 20680447,
+   "n_godmc": 196,
+   "n_common": 0,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "chr": "5",
+   "pos": 96391471,
+   "n_godmc": 495,
+   "n_common": 0,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "chr": "20",
+   "pos": 22576461,
+   "n_godmc": 216,
+   "n_common": 1,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "chr": "10",
+   "pos": 12260608,
+   "n_godmc": 683,
+   "n_common": 0,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "chr": "15",
+   "pos": 52295543,
+   "n_godmc": 302,
+   "n_common": 0,
+   "lead_mqtl": null,
+   "h4_p12e5": null,
+   "h4_p12e6": null,
+   "bf4_bf3": null
+  }
+ ],
+ "summary": {
+  "n_eval": 0,
+  "n_h4_ge_08": 0,
+  "n_bf4_bf3_gt_1": 0
+ }
+}

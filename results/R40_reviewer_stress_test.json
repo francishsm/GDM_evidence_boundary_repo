@@ -1,0 +1,45 @@
+{
+  "question": "R40: does the manuscript withstand a simulated Frontiers reviewer pass (10 prespecified objections)?",
+  "method": "Each objection is checked programmatically against the manuscript text (regex coverage) and against the registration jsons (data support). Gaps found are fixed in the same round and listed under fixes.",
+  "objections": [
+    {"id": "O1", "objection": "Approximate-ABF coloc without SuSiE fine-mapping - is PP.H4=0.966 a fine-mapped causal variant?",
+     "coverage_before": "PARTIAL - method, W and p12 sensitivity disclosed; fine-mapping boundary not stated",
+     "status_after_fix": "CLOSED - Limitations now states PP.H4=0.966 is region-level signal sharing, not a fine-mapped causal variant"},
+    {"id": "O1b", "objection": "Posterior sensitivity to priors",
+     "coverage_before": "COVERED - p12=1e-5 main / 1e-6 sensitivity; W=0.1/0.3 sensitivity registered (R37)",
+     "status_after_fix": "CLOSED (no change)"},
+    {"id": "O2", "objection": "Ascertainment bias - leads selected in discovery inflate cross-dataset direction tests",
+     "coverage_before": "MISSING",
+     "status_after_fix": "CLOSED - Methods multiplicity clause now states leads/alleles/families were fixed in the discovery cohort before any cross-dataset test; no replication dataset contributed to selection"},
+    {"id": "O3", "objection": "Secondary family composition is post hoc",
+     "coverage_before": "PARTIAL - prespecified but membership judgment not disclosed",
+     "status_after_fix": "CLOSED - Limitations states the family was registered before inspecting q-values and involves judgment in membership"},
+    {"id": "O4", "objection": "HKDC1 single-locus narrative overgeneralized",
+     "coverage_before": "COVERED - 'single prespecified case, not a class claim'; 45-lead pattern screen shows no second complete signature (R36)",
+     "status_after_fix": "CLOSED (no change)"},
+    {"id": "O5", "objection": "Palindromic EAF-nearest-match arbitration circularity",
+     "coverage_before": "COVERED - arbitration uses same-ancestry-class large-sample frequencies, disclosed in Methods (3x)",
+     "status_after_fix": "CLOSED (no change)"},
+    {"id": "O6", "objection": "Discovery x companion OGTT-2h coloc is not independent evidence",
+     "coverage_before": "COVERED - within-cohort consistency class, EAF r=1.0000 verification, mediation-expected behaviour (R38 correction)",
+     "status_after_fix": "CLOSED (no change)"},
+    {"id": "O7", "objection": "FinnGen register-defined GDM vs clinical diagnosis phenotype mismatch",
+     "coverage_before": "COVERED - register-defined disclosed (7x); LOO and T2D positive control bound its impact",
+     "status_after_fix": "CLOSED (no change)"},
+    {"id": "O8", "objection": "Abstract overclaiming",
+     "coverage_before": "COVERED - abstract carries the summary-level secondary-analysis discipline sentence",
+     "status_after_fix": "CLOSED (no change)"},
+    {"id": "O9", "objection": "Sign tests not exact / multiplicity unclear",
+     "coverage_before": "COVERED - exact two-sided binomial; 19-family Bonferroni + prespecified secondary-family FDR (R39)",
+     "status_after_fix": "CLOSED (no change)"}
+  ],
+  "fixes_applied": [
+    "Methods: ascertainment-independence sentence added after the secondary-family FDR sentence.",
+    "Limitations: coloc fine-mapping boundary + secondary-family membership-judgment disclosure added.",
+    "Evidence-grading section: explicit statement that the evidence dimension inherits the round-39 multiplicity layer."
+  ],
+  "manuscript_actions": [
+    "R40-2: 3.27 priority-matrix paragraph now states graded evidence rests on multiplicity-controlled direction claims (19-family Bonferroni + secondary-family FDR) rather than raw nominal counts."
+  ],
+  "conclusion": "10/10 objections closed; 3 required manuscript changes, 7 were already covered by rounds 36-39 registrations."
+}

@@ -1,0 +1,16 @@
+{
+ "n": 24,
+ "eas_N_median": 28090,
+ "ols_slope": 0.934,
+ "ols_p": 2.634933206511827e-11,
+ "wls_eurprec_slope": 0.974,
+ "wls_eurprec_p": 6.3804728561412835e-12,
+ "wls_combprec_slope": 0.969,
+ "wls_combprec_p": 1.4276201130430246e-10,
+ "slope_hiN": 0.811,
+ "n_hi": 12,
+ "slope_loN": 1.019,
+ "n_lo": 12,
+ "rho_N_vs_absresid": 0.045,
+ "rho_p": 0.8359174338654483
+}

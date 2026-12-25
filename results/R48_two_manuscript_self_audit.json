@@ -1,0 +1,37 @@
+{
+ "round": "R48",
+ "date": "2026-12-24",
+ "task": "pre-submission self-audit of the two submission-bound manuscripts (main EN + methods)",
+ "main_en": {
+  "fixed_this_round": [
+   "Figure 13 in-text citation added at end of Results 3.25 ('...from same-locus to same-causal-variant (Figure 13)')",
+   "Figure 14 in-text citation added ('...structurally specific to the HKDC1 signal (Figure 14).')",
+   "title-page word count updated 11,424 -> 28,211 (measured Abstract->References, words incl. captions; Frontiers excludes references)"
+  ],
+  "passed": [
+   "key numbers uniform per R45 calibration: 0.984/0.966/0.991/0.053/0.887/0/180; rs4746822/rs35199395/rs10762264 present",
+   "legacy values absent: 0.9855/0.2927/PIP=0.985/0.886 all 0",
+   "14 figures + 7 tables numbered; Figures 1-12 all cited in text",
+   "keywords, data/code availability (Zenodo/GitHub), AI-tool disclosure, ORCID, no placeholders"
+  ],
+  "blockers": [
+   "Abstract 854 words vs Frontiers 350-word limit -> must be compressed before submission",
+   "citation system: reference list has 32 numbered entries [1]-[32] but ZERO [n] citations in body (narrative mentions + 12 inline PMIDs only) -> needs a full citation-linking pass"
+  ]
+ },
+ "methods": {
+  "passed": [
+   "citation system healthy: 46 in-text [n] vs 45 entries, full coverage",
+   "own tables 1-13 all present (表27/29 are the cited 1KCP paper's supplementary tables, not broken numbering)",
+   "literature-authenticity self-check table, honesty boundary assessment, prespecified Go/No-Go clauses present",
+   "low overlap with main (R47)"
+  ],
+  "blockers": [
+   "Figure 1 referenced in 4.1 ('如图1所示') but 0 embedded images -> technical-route figure must be created",
+   "duplicate section numbering: two 9.x blocks (real-data validation and translational layer)",
+   "full Chinese text + proposal-style structure (hypotheses/work-packages/expected outcomes) -> needs English translation and restructuring into standard methods-article format"
+  ]
+ },
+ "verdict": "main: content-level ready, two compliance blockers (abstract length, citation linkage); methods: content ready, three blockers (missing figure, section renumber, translation+restructure)",
+ "manuscript_saved": true
+}

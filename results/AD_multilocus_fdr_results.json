@@ -1,0 +1,35 @@
+{
+ "design": "7 genes with both EAS fetal-placenta (n=102) and EUR placenta (n=149) H4 at p12=1e-5. Contrast delta=H4_EAS-H4_EUR. Two nulls: (1) max-statistic sign-flip permutation; (2) MYO5C vs other-gene delta empirical tail; BH-FDR across 7 genes.",
+ "delta_H4": {
+  "GLIS3": 0.0005,
+  "SLC30A8": 0.0102,
+  "MTNR1B": 0.0241,
+  "CDKAL1": 0.3639,
+  "PCSK1": -0.0436,
+  "NUDT5": -0.0118,
+  "MYO5C": 0.4103
+ },
+ "MYO5C_delta": 0.4103,
+ "p_maxstat_signflip": 0.4957,
+ "p_MYO5C_vs_other_genes": 0.0769,
+ "per_gene_p": {
+  "GLIS3": 0.5385,
+  "SLC30A8": 0.4615,
+  "MTNR1B": 0.3077,
+  "CDKAL1": 0.1538,
+  "PCSK1": 0.8462,
+  "NUDT5": 0.6923,
+  "MYO5C": 0.0769
+ },
+ "per_gene_q_BH": {
+  "GLIS3": 0.7538,
+  "SLC30A8": 0.7538,
+  "MTNR1B": 0.7179,
+  "CDKAL1": 0.5385,
+  "PCSK1": 0.8462,
+  "NUDT5": 0.8077,
+  "MYO5C": 0.5385
+ },
+ "interpretation": "MYO5C shows the numerically largest EAS-vs-EUR placental contrast (delta=0.410), but it is NOT statistically distinguishable once placed in the 7-gene multiple-testing context: max-statistic sign-flip P=0.496, MYO5C-vs-other-genes P=0.077, BH q=0.538. CDKAL1 shows a similarly large contrast (delta=0.364), so the ancestry gap is not unique to MYO5C. This is an honest NEGATIVE/DOWNGRADE result: the single-locus permutation (Z/AD precision-matched P=0.001-0.002) remains valid as a within-locus test, but must NOT be presented as a genome-wide locus-specific ancestry finding. The multi-locus evidence does not survive correction.",
+ "boundary": "Only 7 genes have both ancestries; summary H4 (not individual SNP-level) used; per-gene p from a 7-gene empirical null is coarse (min resolution ~1/14). EUR placenta (maternal-fetal interface) vs EAS fetal placenta differ in tissue source, platform and n (149 vs 102); contrast is not purely ancestry. Exploratory only, not causal."
+}

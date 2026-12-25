@@ -1,0 +1,389 @@
+{
+ "R5": {
+  "snapshot_date": "2026-12-22",
+  "n_refs": 30,
+  "n_with_pmid": 28,
+  "n_verified": 28,
+  "rows": [
+   {
+    "ref": 1,
+    "pmid": "40325049",
+    "status": "verified",
+    "title": "Genetic architecture and risk prediction of gestational diabetes mellitus in Chinese pregnancies.",
+    "journal": null,
+    "pubYear": "2025",
+    "doi": "10.1038/s41467-025-59442-6",
+    "citedBy": 36
+   },
+   {
+    "ref": 2,
+    "pmid": "33045747",
+    "status": "verified",
+    "title": "Open Targets Genetics: systematic identification of trait-associated genes using large-scale genetics and functional genomics.",
+    "journal": null,
+    "pubYear": "2021",
+    "doi": "10.1093/nar/gkaa840",
+    "citedBy": 655
+   },
+   {
+    "ref": 3,
+    "pmid": "24830394",
+    "status": "verified",
+    "title": "Bayesian test for colocalisation between pairs of genetic association studies using summary statistics.",
+    "journal": null,
+    "pubYear": "2014",
+    "doi": "10.1371/journal.pgen.1004383",
+    "citedBy": 4359
+   },
+   {
+    "ref": 4,
+    "pmid": "32310995",
+    "status": "verified",
+    "title": "Eliciting priors and relaxing the single causal variant assumption in colocalisation analyses.",
+    "journal": null,
+    "pubYear": "2020",
+    "doi": "10.1371/journal.pgen.1008720",
+    "citedBy": 416
+   },
+   {
+    "ref": 5,
+    "pmid": "37220626",
+    "status": "verified",
+    "title": "A simple new approach to variable selection in regression, with application to genetic fine mapping.",
+    "journal": null,
+    "pubYear": "2020",
+    "doi": "10.1111/rssb.12388",
+    "citedBy": 1259
+   },
+   {
+    "ref": 6,
+    "pmid": "35853082",
+    "status": "verified",
+    "title": "Fine-mapping from summary data with the \"Sum of Single Effects\" model.",
+    "journal": null,
+    "pubYear": "2022",
+    "doi": "10.1371/journal.pgen.1010299",
+    "citedBy": 534
+   },
+   {
+    "ref": 7,
+    "pmid": "36653562",
+    "status": "verified",
+    "title": "FinnGen provides genetic insights from a well-phenotyped isolated population.",
+    "journal": null,
+    "pubYear": "2023",
+    "doi": "10.1038/s41586-022-05473-8",
+    "citedBy": 3992
+   },
+   {
+    "ref": 8,
+    "pmid": "42225636",
+    "status": "verified",
+    "title": "Multi-ancestry, trans-generational GWAS meta-analysis of gestational diabetes and glycaemic traits during pregnancy reveals limited evidence",
+    "journal": null,
+    "pubYear": "2026",
+    "doi": "10.1038/s41467-026-73509-y",
+    "citedBy": 2
+   },
+   {
+    "ref": 9,
+    "pmid": "34594039",
+    "status": "verified",
+    "title": "A cross-population atlas of genetic associations for 220 human phenotypes.",
+    "journal": null,
+    "pubYear": "2021",
+    "doi": "10.1038/s41588-021-00931-x",
+    "citedBy": 1968
+   },
+   {
+    "ref": 10,
+    "pmid": "39024449",
+    "status": "verified",
+    "title": "Diversity and scale: Genetic architecture of 2068 traits in the VA Million Veteran Program.",
+    "journal": null,
+    "pubYear": "2024",
+    "doi": "10.1126/science.adj1182",
+    "citedBy": 602
+   },
+   {
+    "ref": 11,
+    "pmid": "31074570",
+    "status": "verified",
+    "title": "Use of real-world evidence from healthcare utilization data to evaluate drug safety during pregnancy.",
+    "journal": null,
+    "pubYear": "2019",
+    "doi": "10.1002/pds.4789",
+    "citedBy": 132
+   },
+   {
+    "ref": 12,
+    "pmid": "27185156",
+    "status": "verified",
+    "title": "Increased Melatonin Signaling Is a Risk Factor for Type 2 Diabetes.",
+    "journal": null,
+    "pubYear": "2016",
+    "doi": "10.1016/j.cmet.2016.04.009",
+    "citedBy": 204
+   },
+   {
+    "ref": 13,
+    "pmid": "40069456",
+    "status": "verified",
+    "title": "Atlas of genetic and phenotypic associations across 42 female reproductive health diagnoses.",
+    "journal": null,
+    "pubYear": "2025",
+    "doi": "10.1038/s41591-025-03543-8",
+    "citedBy": 24
+   },
+   {
+    "ref": 14,
+    "pmid": "34587156",
+    "status": "verified",
+    "title": "A more accurate method for colocalisation analysis allowing for multiple causal variants.",
+    "journal": null,
+    "pubYear": "2021",
+    "doi": "10.1371/journal.pgen.1009440",
+    "citedBy": 501
+   },
+   {
+    "ref": 15,
+    "pmid": "34475573",
+    "status": "verified",
+    "title": "Large-scale cis- and trans-eQTL analyses identify thousands of genetic loci and polygenic scores that regulate blood gene expression.",
+    "journal": null,
+    "pubYear": "2021",
+    "doi": "10.1038/s41588-021-00913-z",
+    "citedBy": 2208
+   },
+   {
+    "ref": 16,
+    "pmid": "36350656",
+    "status": "verified",
+    "title": "The NHGRI-EBI GWAS Catalog: knowledgebase and deposition resource.",
+    "journal": null,
+    "pubYear": "2023",
+    "doi": "10.1093/nar/gkac1010",
+    "citedBy": 1704
+   },
+   {
+    "ref": 17,
+    "pmid": "42509370",
+    "status": "verified",
+    "title": "Genome-wide association analyses of gestational phenotypes identify context-specific genetic effects.",
+    "journal": null,
+    "pubYear": "2026",
+    "doi": "10.1038/s41588-026-02677-w",
+    "citedBy": 0
+   },
+   {
+    "ref": 18,
+    "pmid": "26624892",
+    "status": "verified",
+    "title": "Transcript Expression Data from Human Islets Links Regulatory Signals from Genome-Wide Association Studies for Type 2 Diabetes and Glycemic ",
+    "journal": null,
+    "pubYear": "2015",
+    "doi": "10.1371/journal.pgen.1005694",
+    "citedBy": 178
+   },
+   {
+    "ref": 19,
+    "pmid": "33264613",
+    "status": "verified",
+    "title": "Persistent or Transient Human β Cell Dysfunction Induced by Metabolic Stress: Specific Signatures and Shared Gene Expression with Type 2 Dia",
+    "journal": null,
+    "pubYear": "2020",
+    "doi": "10.1016/j.celrep.2020.108466",
+    "citedBy": 101
+   },
+   {
+    "ref": 20,
+    "pmid": "37721944",
+    "status": "verified",
+    "title": "eQTL Catalogue 2023: New datasets, X chromosome QTLs, and improved detection and visualisation of transcript-level QTLs.",
+    "journal": null,
+    "pubYear": "2023",
+    "doi": "10.1371/journal.pgen.1010932",
+    "citedBy": 60
+   },
+   {
+    "ref": 21,
+    "pmid": null,
+    "status": "no_pmid",
+    "title": "ClinicalTrials.gov. Available from: https://clinicaltrials.gov/ (accessed 21 December 2026)."
+   },
+   {
+    "ref": 22,
+    "pmid": "3802833",
+    "status": "verified",
+    "title": "Meta-analysis in clinical trials.",
+    "journal": null,
+    "pubYear": "1986",
+    "doi": "10.1016/0197-2456(86)90046-2",
+    "citedBy": 32211
+   },
+   {
+    "ref": 23,
+    "pmid": "22426310",
+    "status": "verified",
+    "title": "Conditional and joint multiple-SNP analysis of GWAS summary statistics identifies additional variants influencing complex traits.",
+    "journal": null,
+    "pubYear": "2012",
+    "doi": "10.1038/ng.2213",
+    "citedBy": 1672
+   },
+   {
+    "ref": 24,
+    "pmid": "30596636",
+    "status": "verified",
+    "title": "Genetic regulation of the placental transcriptome underlies birth weight and risk of childhood obesity.",
+    "journal": null,
+    "pubYear": "2018",
+    "doi": "10.1371/journal.pgen.1007799",
+    "citedBy": 53
+   },
+   {
+    "ref": 25,
+    "pmid": "18628523",
+    "status": "verified",
+    "title": "Zinc transporter-8 gene (SLC30A8) is associated with type 2 diabetes in Chinese.",
+    "journal": null,
+    "pubYear": "2008",
+    "doi": "10.1210/jc.2008-0161",
+    "citedBy": 60
+   },
+   {
+    "ref": 26,
+    "pmid": "31808503",
+    "status": "verified",
+    "title": "A functional polymorphism rs10830963 in melatonin receptor 1B associated with the risk of gestational diabetes mellitus.",
+    "journal": null,
+    "pubYear": "2019",
+    "doi": "10.1042/bsr20190744",
+    "citedBy": 15
+   },
+   {
+    "ref": 27,
+    "pmid": null,
+    "status": "no_pmid",
+    "title": "NI J, ZHANG W, ZHANG T. PAV-aware evidence tiers for UK Biobank Pharma Proteomics Project plasma cis-pQTLs: resource, co"
+   },
+   {
+    "ref": 28,
+    "pmid": "37794186",
+    "status": "verified",
+    "title": "Plasma proteomic associations with genetics and health in the UK Biobank.",
+    "journal": null,
+    "pubYear": "2023",
+    "doi": "10.1038/s41586-023-06592-6",
+    "citedBy": 1817
+   },
+   {
+    "ref": 29,
+    "pmid": "37794188",
+    "status": "verified",
+    "title": "Large-scale plasma proteomics comparisons through genetics and disease associations.",
+    "journal": null,
+    "pubYear": "2023",
+    "doi": "10.1038/s41586-023-06563-x",
+    "citedBy": 625
+   },
+   {
+    "ref": 30,
+    "pmid": "35501419",
+    "status": "verified",
+    "title": "Plasma proteome analyses in individuals of European and African ancestry identify cis-pQTLs and models for proteome-wide association studies",
+    "journal": null,
+    "pubYear": "2022",
+    "doi": "10.1038/s41588-022-01051-w",
+    "citedBy": 412
+   }
+  ]
+ },
+ "R6": {
+  "数据源": "ClinicalTrials.gov API v2 (2026-12-22快照)",
+  "目的": "以完全独立于Open Targets的临床试验注册量检验内部转化排序的外部效度",
+  "n_genes": 11,
+  "spearman_rho": 0.5196,
+  "spearman_p": 0.1014,
+  "rows": [
+   {
+    "gene": "GLIS3",
+    "internal_score": 0.697,
+    "ct_total": 2,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "PAX4",
+    "internal_score": 0.033,
+    "ct_total": 0,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "SLC30A8",
+    "internal_score": 1.086,
+    "ct_total": 24,
+    "ct_gdm": 0,
+    "ct_pregnancy": 1
+   },
+   {
+    "gene": "KCNJ11",
+    "internal_score": 0.958,
+    "ct_total": 13,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "MTNR1B",
+    "internal_score": 1.07,
+    "ct_total": 12,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "DGKB",
+    "internal_score": 0.802,
+    "ct_total": 0,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "CDKAL1",
+    "internal_score": 1.328,
+    "ct_total": 1,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "PCSK1",
+    "internal_score": 0.73,
+    "ct_total": 22,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "FOXA2",
+    "internal_score": 0.658,
+    "ct_total": 5,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "NUDT5",
+    "internal_score": 0.373,
+    "ct_total": 1,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   },
+   {
+    "gene": "MYO5C",
+    "internal_score": 0.468,
+    "ct_total": 0,
+    "ct_gdm": 0,
+    "ct_pregnancy": 0
+   }
+  ],
+  "boundary": "试验注册计数受基因名歧义/搜索词覆盖/适应性试验与观察性研究混杂影响，仅作外部效度的粗粒度一致性检验，不是药物开发成功率或因果验证；与内部评分共享\"该靶点受关注\"这一潜在混淆。"
+ }
+}

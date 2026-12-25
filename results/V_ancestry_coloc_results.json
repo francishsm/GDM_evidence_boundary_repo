@@ -1,0 +1,19 @@
+{
+ "design": "Same GDM GWAS (GCST90566419, N=79869), same ±50kb window, same beta/SE coloc model; only QTL ancestry differs",
+ "EAS_fetal_placenta": {
+  "n_snp": 165,
+  "qtl_n": 102,
+  "H4_p12e5": 0.8351,
+  "H4_p12e6": 0.3361,
+  "lead_in_set": true
+ },
+ "EUR_placenta": {
+  "n_snp": 220,
+  "qtl_n": 149,
+  "H4_p12e5": 0.1516,
+  "H4_p12e6": 0.0176,
+  "lead_in_set": false
+ },
+ "H4_ratio_p12e5": 5.51,
+ "boundary": "两侧QTL样本量(102 vs 149)、组织来源(胎儿胎盘 vs 胎盘)、平台不同，H4差异不能纯归因于祖先；lead rs149336329不在EUR对齐集(该数据集未覆盖该SNP的QTL)，无法做lead级_direct对比；p12=1e-6时两侧H4均下降(0.336 vs 0.018)，为探索性祖先差异，非祖先因果定论。"
+}

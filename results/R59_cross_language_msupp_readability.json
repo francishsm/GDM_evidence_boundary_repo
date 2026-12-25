@@ -1,0 +1,30 @@
+{
+ "round": "R59",
+ "date": "2026-12-24",
+ "scope": "cross-language consistency, methods-supplement deep read, readability and terminology pass",
+ "backup": "/workspace/存档_R59可读性终审前_20261224/ (six files incl. the Chinese compressed version)",
+ "chinese_version_check": {
+  "result": "论文正文_中文压缩版.docx contains NO occurrence of the corrected sign-test value in either form (5.7×10⁻¹³ or 5.7×10⁻¹⁴): the Chinese rendition does not carry the 45/45 FinnGen replication statistic at all, so the R56 decade-slip never propagated to it. Its own ⁻¹⁴ occurrences (1.1×10⁻¹⁴, 1.06×10⁻¹⁴) are unrelated pQTL values and its spot-checked statistics (0.931/0.900/0.032/0.688/2/30 ×8/×7 hits) match the English manuscript. Zero changes needed."
+ },
+ "methods_supplement_deep_read": {
+  "tables": "all 8 tables read row-by-row: S1 argument-chain QC complete (6 links), S2 reviewer matrix complete (16 items, matching its caption), S3 schedule complete (all 4 columns filled), S4 grading, S5 Bayesian template, S6 wording boundaries, S7 data checklist, S8 literature-authenticity checklist — content coherent, no truncation",
+  "citation_superscript_overreach_fixed": "R56's blanket [n]→superscript(n) conversion had also superscripted the 12 first-column LIST-ITEM enumerators of Table S8 ('(1) 1KCP…', '(2)…', '(15)…', '(25)-(30)…' etc.) — these are checklist numbering matching the methods reference list, not in-text citations; reverted to baseline (12 ranges). True in-text citations in Table S2 (8 occurrences) correctly remain superscript; the 3 plain (n) in S8 are journal volume(issue):pages — correctly plain."
+ },
+ "readability_scan": {
+  "long_sentences": "only 8 sentences >55 words across main+meth body (~16k words); all are enumeration/statistics-dense sentences (gene lists, multi-locus parameter chains) where splitting would harm precision — left as-is, documented",
+  "phrase_repetition": "qualifier motifs (hypothesis-generating ×4/×9, exploratory ×4/×5, cross-ancestry ×12/×16) are the paper's deliberate honest-boundaries design, not accidental repetition — retained"
+ },
+ "terminology_unification": [
+  "supp 'undetectable at the lead SNP' → 'at the lead variant' (main-dominant term); 'lead rsID itself' kept (semantically refers to the rsID identifier)",
+  "adjective/noun hyphenation verified correct and consistent package-wide: credible-set(adj)/credible set(noun), sign-test(adj)/sign test(noun), fine-mapping always hyphenated, whole-blood(adj) — no fixes needed"
+ ],
+ "minor_notes": [
+  "title-page email-line wording differs cosmetically between main ('Emails: …') and methods ('Other author emails: …') — both unambiguous, left as-is",
+  "methods abstract 274 words — within limits"
+ ],
+ "verified_clean": [
+  "Chinese compressed version consistent with the English final (no stale values)",
+  "msupp: 30 in-text citation tokens in tables — 27 superscripted by design, 3 correctly plain (volume numbers), 12 list enumerators now baseline",
+  "no new long-sentence or repetition defects introduced"
+ ]
+}

@@ -1,0 +1,47 @@
+{
+ "round": "R47",
+ "date": "2026-12-24",
+ "task": "four-manuscript overlap audit for multi-journal submission boundary",
+ "manuscripts": {
+  "main_en": "/workspace/投稿稿件_Frontiers英文稿_审稿终版.docx (202,346 chars, R37-R46 final)",
+  "cn_compressed": "/workspace/论文正文_中文压缩版.docx (96,351 chars)",
+  "sister_cn": "/workspace/原创论文_跨表型整合与跨族群独立复制_糖代谢靶点.docx (100,853 chars)",
+  "methods": "/workspace/方法学论文_中国人群复杂变异妊娠并发症计算框架.docx (53,569 chars)"
+ },
+ "findings": {
+  "cn_vs_sister": {
+   "verdict": "SAME manuscript in two forms (compressed derivative)",
+   "evidence": [
+    "abstract 1200-char prefix verbatim identical",
+    "conclusion paragraph verbatim identical",
+    "25-char shingle Jaccard 0.125 (6,468 shared passages, by far the highest pair)",
+    "entity overlap 100%: GCST 14/14, rs 28/28, PMID 8/8, genes 12/12",
+    "5/7 sampled 300-char sister fragments found verbatim in cn"
+   ],
+   "implication": "must be treated as ONE manuscript; simultaneous submission of both = duplicate publication"
+  },
+  "cn_sister_vs_main": {
+   "verdict": "same study, same data, same core conclusions; cn/sister = Chinese-language snapshot of main at ~R38-R40 stage",
+   "evidence": [
+    "shared: Gu Y 2025 six-trait discovery (GCST90566419-24 etc. 12 accessions), 11-gene list identical, NUDT5 0.931 / MYO5C 0.900 orthogonal coloc, evidence grading A8/B1/C2, FinnGen R13, GenDiP",
+    "main-only advances absent in cn/sister: SuSiEx cross-population fine-mapping (0 mentions), HKDC1 six-stage evidence chain, two-layer + cross-region negative control, dual-candidate PIP/ASE design, R41-R45 audit chain"
+   ],
+   "overlap_risk": "HIGH if both submitted: identical discovery cohort, identical 11-gene conclusions; Chinese-English dual publication of one study needs explicit editor disclosure or differentiation"
+  },
+  "methods_vs_main": {
+   "verdict": "LOW overlap, safe companion paper",
+   "evidence": [
+    "GCST 1/27 shared (only GCST90566419 concept-validation), rs 6/40, PMID 2/12, no FinnGen R13, no posterior values (0/5 key numbers)",
+    "different framing: framework + real-data proof-of-concept vs full empirical study"
+   ],
+   "implication": "can be submitted independently with mutual citation"
+  },
+  "author_consistency": "sister_cn lists He†/Tian†/Li co-first; main now Tian first, Li, He* per user 2026-12-24 — cross-manuscript author lists are inconsistent and must be harmonized by the user"
+ },
+ "recommended_boundaries": [
+  "主线英文稿 -> Frontiers in Endocrinology (唯一投稿版, 其余两个英文版本归档)",
+  "中文稿(cn/sister 二选一保留, 建议保留信息更全的 sister 版) -> 仅作为中文成果载体(学位论文/中文期刊), 若投中文期刊须向编辑部声明与英文稿同源, 或删除与主线重复的新增分析前先行差异化改写",
+  "方法学论文 -> 可独立投计算/方法类期刊, 与主线互引",
+  "任何同数据双发前先核对目标期刊的 prior publication / redundant publication 条款"
+ ]
+}

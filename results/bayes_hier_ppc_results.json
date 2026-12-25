@@ -1,0 +1,54 @@
+{
+ "weights": {
+  "coloc_null": 0.3,
+  "placenta_eqtl_weak": 1.0,
+  "no_tractability": 1.5
+ },
+ "hierarchical": {
+  "lambda_median": 0.0845,
+  "P_top4": {
+   "CDKAL1": 1.0,
+   "DGKB": 0.0,
+   "FOXA2": 0.0,
+   "GLIS3": 0.0,
+   "KCNJ11": 1.0,
+   "MTNR1B": 1.0,
+   "MYO5C": 0.0,
+   "NUDT5": 0.0,
+   "PCSK1": 0.0,
+   "SLC30A8": 1.0
+  },
+  "PPC_spearman_median": 0.952,
+  "accept": 0.407
+ },
+ "equal_weight_O": {
+  "lambda_median": 0.0694,
+  "P_top4": {
+   "CDKAL1": 1.0,
+   "DGKB": 0.0,
+   "FOXA2": 0.0,
+   "GLIS3": 0.0,
+   "KCNJ11": 1.0,
+   "MTNR1B": 1.0,
+   "MYO5C": 0.0,
+   "NUDT5": 0.0,
+   "PCSK1": 0.0,
+   "SLC30A8": 1.0
+  },
+  "PPC_spearman_median": 0.952,
+  "accept": 0.35
+ },
+ "rho_hier_vs_equal": 1.0,
+ "top4_hier": [
+  "CDKAL1",
+  "KCNJ11",
+  "MTNR1B",
+  "SLC30A8"
+ ],
+ "top4_equal": [
+  "CDKAL1",
+  "KCNJ11",
+  "MTNR1B",
+  "SLC30A8"
+ ]
+}

@@ -1,0 +1,650 @@
+{
+ "question": "Do the 11 GDM leads have independent cis-mQTL support in GoDMC (whole blood, n=27,229, 35 cohorts)?",
+ "source": "http://api.godmc.org.uk/v0.1/assoc_meta/rsid/<rsid> (GoDMC meta-analysis, Meffil/Matrix eQTL/random METAL)",
+ "tissue": "whole blood (NOT placenta)",
+ "leads": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "chr": "9",
+   "pos": "4292083",
+   "n_assoc": 2,
+   "n_cis": 2,
+   "n_cis_gws": 2,
+   "best_cis": [
+    {
+     "cpg": "cg10836809",
+     "p": 5.332e-63,
+     "beta_a1": -0.1453621,
+     "a1": "A",
+     "a2": "G",
+     "samplesize": 27229,
+     "info": [
+      {
+       "weighted_mean": 0.192275968145677,
+       "name": "cg10836809",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 4300203,
+       "chr": 9,
+       "samplesize": 28181,
+       "weighted_sd": 0.0121348382547082,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg01619345",
+     "p": 6.994e-51,
+     "beta_a1": -0.1301098,
+     "a1": "A",
+     "a2": "G",
+     "samplesize": 27229,
+     "info": [
+      {
+       "weighted_mean": 0.0491909470249218,
+       "name": "cg01619345",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 4297433,
+       "chr": 9,
+       "samplesize": 28181,
+       "weighted_sd": 0.00456683746694752,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "chr": "7",
+   "pos": "127613496",
+   "n_assoc": 0,
+   "n_cis": 0,
+   "n_cis_gws": 0,
+   "best_cis": [],
+   "error": "HTTP Error 404: NOT FOUND"
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "chr": "8",
+   "pos": "117179236",
+   "n_assoc": 2,
+   "n_cis": 1,
+   "n_cis_gws": 1,
+   "best_cis": [
+    {
+     "cpg": "cg05548393",
+     "p": 1.588e-45,
+     "beta_a1": -0.1321819,
+     "a1": "T",
+     "a2": "C",
+     "samplesize": 26620,
+     "info": [
+      {
+       "weighted_mean": 0.827653155923719,
+       "name": "cg05548393",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 118186764,
+       "chr": 8,
+       "samplesize": 28181,
+       "weighted_sd": 0.0105043939752644,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "chr": "11",
+   "pos": "17393643",
+   "n_assoc": 17,
+   "n_cis": 17,
+   "n_cis_gws": 16,
+   "best_cis": [
+    {
+     "cpg": "cg01153817",
+     "p": 0.0,
+     "beta_a1": -0.5385582,
+     "a1": "C",
+     "a2": "G",
+     "samplesize": 24140,
+     "info": [
+      {
+       "weighted_mean": 0.66334586975234,
+       "name": "cg01153817",
+       "probetype": "i",
+       "qc_zhou": 0,
+       "pos": 17409509,
+       "chr": 11,
+       "samplesize": 24988,
+       "weighted_sd": 0.0131152757447859,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg01251548",
+     "p": 0.0,
+     "beta_a1": 0.5709574,
+     "a1": "C",
+     "a2": "G",
+     "samplesize": 27241,
+     "info": [
+      {
+       "weighted_mean": 0.700884859312257,
+       "name": "cg01251548",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 17372745,
+       "chr": 11,
+       "samplesize": 28181,
+       "weighted_sd": 0.00989677723471082,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg03864215",
+     "p": 0.0,
+     "beta_a1": 0.4067901,
+     "a1": "C",
+     "a2": "G",
+     "samplesize": 25990,
+     "info": [
+      {
+       "weighted_mean": 0.455675421476568,
+       "name": "cg03864215",
+       "probetype": "i",
+       "qc_zhou": 0,
+       "pos": 17408437,
+       "chr": 11,
+       "samplesize": 26903,
+       "weighted_sd": 0.0104591101229486,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "chr": "11",
+   "pos": "92964815",
+   "n_assoc": 1,
+   "n_cis": 1,
+   "n_cis_gws": 1,
+   "best_cis": [
+    {
+     "cpg": "cg26827247",
+     "p": 4.761e-08,
+     "beta_a1": -0.0554972,
+     "a1": "T",
+     "a2": "C",
+     "samplesize": 20381,
+     "info": [
+      {
+       "weighted_mean": 0.233490935306624,
+       "name": "cg26827247",
+       "probetype": "i",
+       "qc_zhou": 0,
+       "pos": 93063208,
+       "chr": 11,
+       "samplesize": 24988,
+       "weighted_sd": 0.0143429902075876,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "chr": "7",
+   "pos": "15023805",
+   "n_assoc": 1,
+   "n_cis": 1,
+   "n_cis_gws": 1,
+   "best_cis": [
+    {
+     "cpg": "cg19272540",
+     "p": 0.0,
+     "beta_a1": 0.9469574,
+     "a1": "A",
+     "a2": "T",
+     "samplesize": 27734,
+     "info": [
+      {
+       "weighted_mean": 0.694033138798797,
+       "name": "cg19272540",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 15055459,
+       "chr": 7,
+       "samplesize": 28181,
+       "weighted_sd": 0.0156870986099489,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "chr": "6",
+   "pos": "20680447",
+   "n_assoc": 3,
+   "n_cis": 3,
+   "n_cis_gws": 3,
+   "best_cis": [
+    {
+     "cpg": "cg14546115",
+     "p": 8.24e-197,
+     "beta_a1": -0.3256088,
+     "a1": "A",
+     "a2": "T",
+     "samplesize": 20256,
+     "info": [
+      {
+       "weighted_mean": 0.77548631183698,
+       "name": "cg14546115",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 20817980,
+       "chr": 6,
+       "samplesize": 21089,
+       "weighted_sd": 0.0264719816397032,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg03523917",
+     "p": 4.117e-51,
+     "beta_a1": -0.1434414,
+     "a1": "A",
+     "a2": "T",
+     "samplesize": 27256,
+     "info": [
+      {
+       "weighted_mean": 0.781867492092738,
+       "name": "cg03523917",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 20662519,
+       "chr": 6,
+       "samplesize": 28181,
+       "weighted_sd": 0.0303479240564731,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg02642117",
+     "p": 1.577e-27,
+     "beta_a1": -0.1039997,
+     "a1": "A",
+     "a2": "T",
+     "samplesize": 27256,
+     "info": [
+      {
+       "weighted_mean": 0.682703703321142,
+       "name": "cg02642117",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 21033836,
+       "chr": 6,
+       "samplesize": 28181,
+       "weighted_sd": 0.0126954981935317,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "chr": "5",
+   "pos": "96391471",
+   "n_assoc": 10,
+   "n_cis": 10,
+   "n_cis_gws": 10,
+   "best_cis": [
+    {
+     "cpg": "cg12434362",
+     "p": 1.327e-65,
+     "beta_a1": -0.1666675,
+     "a1": "G",
+     "a2": "A",
+     "samplesize": 25216,
+     "info": [
+      {
+       "weighted_mean": 0.311233196007325,
+       "name": "cg12434362",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 95419503,
+       "chr": 5,
+       "samplesize": 26094,
+       "weighted_sd": 0.0134827236692801,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg19419291",
+     "p": 2.476e-65,
+     "beta_a1": -0.1599401,
+     "a1": "G",
+     "a2": "A",
+     "samplesize": 27245,
+     "info": [
+      {
+       "weighted_mean": 0.673887726787569,
+       "name": "cg19419291",
+       "probetype": "i",
+       "qc_zhou": 0,
+       "pos": 95295965,
+       "chr": 5,
+       "samplesize": 28181,
+       "weighted_sd": 0.0222222895744484,
+       "qc_twinsuk": 0,
+       "assoc_class": "ambivalent"
+      }
+     ]
+    },
+    {
+     "cpg": "cg06532574",
+     "p": 1.029e-61,
+     "beta_a1": -0.157248,
+     "a1": "G",
+     "a2": "A",
+     "samplesize": 26527,
+     "info": [
+      {
+       "weighted_mean": 0.640831810501218,
+       "name": "cg06532574",
+       "probetype": "i",
+       "qc_zhou": 0,
+       "pos": 95295740,
+       "chr": 5,
+       "samplesize": 27440,
+       "weighted_sd": 0.0236247202375108,
+       "qc_twinsuk": 0,
+       "assoc_class": "ambivalent"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "chr": "20",
+   "pos": "22576461",
+   "n_assoc": 7,
+   "n_cis": 6,
+   "n_cis_gws": 6,
+   "best_cis": [
+    {
+     "cpg": "cg17611686",
+     "p": 0.0,
+     "beta_a1": 0.3482022,
+     "a1": "A",
+     "a2": "G",
+     "samplesize": 18916,
+     "info": [
+      {
+       "weighted_mean": 0.205501988796888,
+       "name": "cg17611686",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 22547532,
+       "chr": 20,
+       "samplesize": 26346,
+       "weighted_sd": 0.0190969769211496,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg19575804",
+     "p": 0.0,
+     "beta_a1": 1.2053739,
+     "a1": "A",
+     "a2": "G",
+     "samplesize": 20706,
+     "info": [
+      {
+       "weighted_mean": 0.248133242716348,
+       "name": "cg19575804",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 22559456,
+       "chr": 20,
+       "samplesize": 28181,
+       "weighted_sd": 0.010349734986633,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg10215507",
+     "p": 4.57e-113,
+     "beta_a1": -0.5682041,
+     "a1": "A",
+     "a2": "G",
+     "samplesize": 20706,
+     "info": [
+      {
+       "weighted_mean": 0.194163116256632,
+       "name": "cg10215507",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 22559305,
+       "chr": 20,
+       "samplesize": 28181,
+       "weighted_sd": 0.0137014683537839,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "chr": "10",
+   "pos": "12260608",
+   "n_assoc": 12,
+   "n_cis": 12,
+   "n_cis_gws": 12,
+   "best_cis": [
+    {
+     "cpg": "cg03575602",
+     "p": 2.71e-224,
+     "beta_a1": -0.2973248,
+     "a1": "T",
+     "a2": "C",
+     "samplesize": 27234,
+     "info": [
+      {
+       "weighted_mean": 0.739144310221903,
+       "name": "cg03575602",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 12390599,
+       "chr": 10,
+       "samplesize": 28181,
+       "weighted_sd": 0.0107784775715616,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg16894855",
+     "p": 3.47e-147,
+     "beta_a1": -0.2487205,
+     "a1": "T",
+     "a2": "C",
+     "samplesize": 25639,
+     "info": [
+      {
+       "weighted_mean": 0.723366780011445,
+       "name": "cg16894855",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 12430878,
+       "chr": 10,
+       "samplesize": 26553,
+       "weighted_sd": 0.0114852459340117,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg22687873",
+     "p": 2.21e-141,
+     "beta_a1": -0.2369548,
+     "a1": "T",
+     "a2": "C",
+     "samplesize": 27234,
+     "info": [
+      {
+       "weighted_mean": 0.884673196077631,
+       "name": "cg22687873",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 12211796,
+       "chr": 10,
+       "samplesize": 28181,
+       "weighted_sd": 0.00569932165675665,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "chr": "15",
+   "pos": "52295543",
+   "n_assoc": 8,
+   "n_cis": 8,
+   "n_cis_gws": 7,
+   "best_cis": [
+    {
+     "cpg": "cg15159995",
+     "p": 8.94e-105,
+     "beta_a1": -0.6076512,
+     "a1": "T",
+     "a2": "G",
+     "samplesize": 17262,
+     "info": [
+      {
+       "weighted_mean": 0.139418765741805,
+       "name": "cg15159995",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 52548793,
+       "chr": 15,
+       "samplesize": 21039,
+       "weighted_sd": 0.0209071021060274,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg19558802",
+     "p": 1.225e-41,
+     "beta_a1": -0.3257791,
+     "a1": "T",
+     "a2": "G",
+     "samplesize": 23071,
+     "info": [
+      {
+       "weighted_mean": 0.619931782665233,
+       "name": "cg19558802",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 51695713,
+       "chr": 15,
+       "samplesize": 28181,
+       "weighted_sd": 0.0115968569796216,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    },
+    {
+     "cpg": "cg20918537",
+     "p": 3.917e-28,
+     "beta_a1": -0.2653603,
+     "a1": "T",
+     "a2": "G",
+     "samplesize": 23071,
+     "info": [
+      {
+       "weighted_mean": 0.674713527834203,
+       "name": "cg20918537",
+       "probetype": "ii",
+       "qc_zhou": 0,
+       "pos": 51913620,
+       "chr": 15,
+       "samplesize": 28181,
+       "weighted_sd": 0.0186931615928444,
+       "qc_twinsuk": 0,
+       "assoc_class": "cis only"
+      }
+     ]
+    }
+   ],
+   "error": null
+  }
+ ],
+ "summary": {
+  "n_leads": 11,
+  "n_with_cis_gws": 10,
+  "total_cis_assocs": 61,
+  "interpretation": "Whole-blood cis-mQTL is an independent molecular layer; lack of support does not test placental methylation."
+ }
+}

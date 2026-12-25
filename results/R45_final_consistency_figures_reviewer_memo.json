@@ -1,0 +1,74 @@
+{
+ "round": "R45",
+ "question": "三项收尾：①全文一致性终审；②两张主图定稿；③模拟审稿对抗+投稿检查清单",
+ "consistency_audit": {
+  "checks": {
+   "旧值残留 (0.9855/0.2927/PIP=0.985/0.9836 原始值)": 0,
+   "审计引用句 (0.985 / 69,223,184 / no current rsID)": "按预期保留于审计披露句",
+   "PP.H4 主值口径": "0.984 (可信集级, 3处) / 0.966 (区域级) / 0.991 (GenDiP) — 统一舍入一致",
+   "关键变异出现次数": {
+    "rs35199395": 20,
+    "rs4746822": 14,
+    "rs10762264": 17
+   },
+   "Zhen 2024 重叠标记": "4处均带 corroborative/NIPT 标记",
+   "NC 零分布口径": "0.053 (4处, 舍入自0.0534) 一致"
+  },
+  "fixes": [
+   {
+    "issue": "lead-rs35199395 r2 写作 0.886 (R41 LD矩阵值)",
+    "fix": "改为 0.887 (R42 plink --ld 仲裁权威值) 并标注仲裁来源",
+    "location": "结果段 SuSiE 句; 已保存"
+   }
+  ]
+ },
+ "figures": {
+  "figure13": {
+   "file": "/workspace/Figure13_HKDC1_evidence_chain.png",
+   "content": "HKDC1 证据链全景: 6 阶段蛇形流程 (发现→队内一致性→区域ABF→可信集SuSiE→跨群体SuSiEx→独立佐证) + 双层阴性对照框 + 功能层框 + 可分辨性声明 + Zhen 重叠脚注",
+   "numbers_source": "R37/R41/R42/R43/R44 登记 json",
+   "qc": "标题溢出修复(v3); 方框无重叠; 箭头蛇形连接正确"
+  },
+  "figure14": {
+   "file": "/workspace/Figure14_two_layer_negative_control.png",
+   "content": "Layer1: 50 次置换 PP.H4 直方图 (max 0.053, mean 0.004) vs 观测 0.984; Layer2: 6 信号空白区域 0/31 CS 形成标注",
+   "numbers_source": "R42b_perm_null.csv (50值) + R43d_perm_all.csv (180行全NA)",
+   "qc": "null max 标注移出重叠区(v2)"
+  }
+ },
+ "reviewer_memo": {
+  "file": "/workspace/R45_模拟审稿对抗与回应备忘录.docx",
+  "n_attacks": 9,
+  "attacks": [
+   "p12先验敏感",
+   "SuSiE/SuSiEx归属矛盾",
+   "NC功效",
+   "队列重叠",
+   "HbA1c阴性选择",
+   "FPG张力",
+   "坐标审计信任",
+   "无实验验证",
+   "叙事过载"
+  ],
+  "policy": "全部回应只引用稿件内已登记数字, 不引入新声明"
+ },
+ "submission_checklist": {
+  "file": "/workspace/R45_投稿检查清单与cover_letter要点.docx",
+  "sections": [
+   "cover letter 要点",
+   "数据可用性核对",
+   "图表清单(12图7表+2新图)",
+   "合规与格式",
+   "R45 终审记录"
+  ],
+  "pending": [
+   "Figure 13/14 插入主稿并补图注 (待确认插入位置后执行)"
+  ]
+ },
+ "manuscript_saved": true,
+ "honest_notes": [
+  "一致性审计未发现除 r2 0.886→0.887 外的数字矛盾",
+  "两张新图尚未插入主稿 docx (登记为待办, 需用户确认插入位置)",
+  "9 条审稿人攻击均为预演, 非真实投稿反馈"
+ ]
+}

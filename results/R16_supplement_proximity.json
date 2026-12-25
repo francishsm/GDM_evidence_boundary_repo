@@ -1,0 +1,223 @@
+{
+ "rs10758593": {
+  "gene": "GLIS3",
+  "chr": "9",
+  "pos": 4292083,
+  "near": {
+   "S1_T2Dindep_replicationGWS": null,
+   "S3_T2Dindep_rg0.1": [
+    104015634,
+    "30",
+    108307717
+   ],
+   "S4_T2Dindep_rg0.2": [
+    104015634,
+    "30",
+    108307717
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs2233580": {
+  "gene": "PAX4",
+  "chr": "7",
+  "pos": 127613496,
+  "near": {
+   "S1_T2Dindep_replicationGWS": null,
+   "S3_T2Dindep_rg0.1": [
+    21127350,
+    "24",
+    148740846
+   ],
+   "S4_T2Dindep_rg0.2": [
+    21127350,
+    "24",
+    148740846
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs35859536": {
+  "gene": "SLC30A8",
+  "chr": "8",
+  "pos": 117179236,
+  "near": {
+   "S1_T2Dindep_replicationGWS": null,
+   "S3_T2Dindep_rg0.1": [
+    13436098,
+    "29",
+    103743138
+   ],
+   "S4_T2Dindep_rg0.2": [
+    13436098,
+    "29",
+    103743138
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs4148646": {
+  "gene": "KCNJ11",
+  "chr": "11",
+  "pos": 17393643,
+  "near": {
+   "S1_T2Dindep_replicationGWS": [
+    74624802,
+    "rs58289264",
+    92018445
+   ],
+   "S3_T2Dindep_rg0.1": [
+    8049443,
+    "33",
+    25443086
+   ],
+   "S4_T2Dindep_rg0.2": [
+    8049443,
+    "33",
+    25443086
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs10466351": {
+  "gene": "MTNR1B",
+  "chr": "11",
+  "pos": 92964815,
+  "near": {
+   "S1_T2Dindep_replicationGWS": [
+    60042,
+    "rs11825153",
+    93024857
+   ],
+   "S3_T2Dindep_rg0.1": [
+    99822,
+    "36",
+    93064637
+   ],
+   "S4_T2Dindep_rg0.2": [
+    99822,
+    "36",
+    93064637
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs10487796": {
+  "gene": "DGKB",
+  "chr": "7",
+  "pos": 15023805,
+  "near": {
+   "S1_T2Dindep_replicationGWS": null,
+   "S3_T2Dindep_rg0.1": [
+    133717041,
+    "24",
+    148740846
+   ],
+   "S4_T2Dindep_rg0.2": [
+    133717041,
+    "24",
+    148740846
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs9348441": {
+  "gene": "CDKAL1",
+  "chr": "6",
+  "pos": 20680447,
+  "near": {
+   "S1_T2Dindep_replicationGWS": null,
+   "S3_T2Dindep_rg0.1": [
+    18009906,
+    "20",
+    38690353
+   ],
+   "S4_T2Dindep_rg0.2": [
+    18009906,
+    "20",
+    38690353
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs2882298": {
+  "gene": "PCSK1",
+  "chr": "5",
+  "pos": 96391471,
+  "near": {
+   "S1_T2Dindep_replicationGWS": [
+    674031,
+    "rs7722200",
+    95717440
+   ],
+   "S3_T2Dindep_rg0.1": [
+    672177,
+    "17",
+    95719294
+   ],
+   "S4_T2Dindep_rg0.2": [
+    672177,
+    "17",
+    95719294
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs6113722": {
+  "gene": "FOXA2",
+  "chr": "20",
+  "pos": 22576461,
+  "near": {
+   "S1_T2Dindep_replicationGWS": null,
+   "S3_T2Dindep_rg0.1": [
+    10973706,
+    "48",
+    11602755
+   ],
+   "S4_T2Dindep_rg0.2": [
+    10973706,
+    "49",
+    11602755
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs10795945": {
+  "gene": "NUDT5",
+  "chr": "10",
+  "pos": 12260608,
+  "near": {
+   "S1_T2Dindep_replicationGWS": null,
+   "S3_T2Dindep_rg0.1": [
+    79563228,
+    "31",
+    91823836
+   ],
+   "S4_T2Dindep_rg0.2": [
+    79563228,
+    "31",
+    91823836
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ },
+ "rs149336329": {
+  "gene": "MYO5C",
+  "chr": "15",
+  "pos": 52295543,
+  "near": {
+   "S1_T2Dindep_replicationGWS": null,
+   "S3_T2Dindep_rg0.1": [
+    32362104,
+    "40",
+    84657647
+   ],
+   "S4_T2Dindep_rg0.2": [
+    32362104,
+    "41",
+    84657647
+   ],
+   "S5_T2Ddep_GWS": null
+  }
+ }
+}

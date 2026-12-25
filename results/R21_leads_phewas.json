@@ -1,0 +1,2269 @@
+{
+ "method": "GWAS Catalog REST v2 associations lookup by rsId; EFO trait keyword bucketing; annotation-level pleiotropy profile for R18 classification orthogonality and R6 translation context. Not significance testing; not independent replication.",
+ "generated": "2026-12-23",
+ "leads": {
+  "rs10758593": {
+   "rsid": "rs10758593",
+   "gene": "GLIS3",
+   "pos37": 4292083,
+   "r18_class": "T2D-shared",
+   "traits": [
+    {
+     "p": 4e-26,
+     "beta": "0.02834 unit decrease",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (fasting status unknown, mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90479626",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-16,
+     "beta": "0.02154 unit decrease",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (fasting status unknown, maximum, inv-norm transformed)"
+     ],
+     "accession": "GCST90479625",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-11,
+     "beta": "0.01999 unit decrease",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c (HbA1c, mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90479501",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-12,
+     "beta": "0.02014 unit decrease",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c (HbA1c, maximum, inv-norm transformed)"
+     ],
+     "accession": "GCST90479500",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-15,
+     "beta": "0.0661 unit increase",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting plasma glucose in pregnancy"
+     ],
+     "accession": "GCST90837241",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-16,
+     "beta": "0.0671 unit increase",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test 2 hour in pregnancy"
+     ],
+     "accession": "GCST90837280",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 5e-10,
+     "beta": "0.056 unit increase",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting blood glucose"
+     ],
+     "accession": "GCST90448607",
+     "first_author": "Jacobs BM",
+     "pubmed_id": "39414775",
+     "is_gu2025": false
+    },
+    {
+     "p": 9.000000000000001e-18,
+     "beta": "-",
+     "efo_traits": [
+      "gestational diabetes"
+     ],
+     "reported_trait": [
+      "Gestational diabetes mellitus"
+     ],
+     "accession": "GCST90860952",
+     "first_author": "Zhao W",
+     "pubmed_id": "42109742",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-38,
+     "beta": "-",
+     "efo_traits": [
+      "diabetes mellitus biomarker"
+     ],
+     "reported_trait": [
+      "Glycemic traits (multi-trait analysis)"
+     ],
+     "accession": "GCST90838670",
+     "first_author": "Troubat L",
+     "pubmed_id": "38627641",
+     "is_gu2025": false
+    },
+    {
+     "p": 6.0000000000000005e-15,
+     "beta": "0.043195527 unit decrease",
+     "efo_traits": [
+      "thyroglobulin measurement"
+     ],
+     "reported_trait": [
+      "TG protein levels"
+     ],
+     "accession": "GCST90470851",
+     "first_author": "Loya H",
+     "pubmed_id": "39789286",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-23,
+     "beta": "0.073 unit increase",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test-1h"
+     ],
+     "accession": "GCST90566422",
+     "first_author": "Gu Y",
+     "pubmed_id": "40325049",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-16,
+     "beta": "0.185 unit increase",
+     "efo_traits": [
+      "gestational diabetes"
+     ],
+     "reported_trait": [
+      "Gestational diabetes mellitus"
+     ],
+     "accession": "GCST90566419",
+     "first_author": "Gu Y",
+     "pubmed_id": "40325049",
+     "is_gu2025": true
+    },
+    {
+     "p": 8e-10,
+     "beta": "-",
+     "efo_traits": [
+      "gestational diabetes"
+     ],
+     "reported_trait": [
+      "ICD10 O24.4: Diabetes mellitus arising in pregnancy"
+     ],
+     "accession": "GCST90454236",
+     "first_author": "Pujol Gualdo N",
+     "pubmed_id": "40069456",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-15,
+     "beta": "0.0316 unit increase",
+     "efo_traits": [
+      "glutamine measurement"
+     ],
+     "reported_trait": [
+      "Glutamine levels"
+     ],
+     "accession": "GCST90301965",
+     "first_author": "Karjalainen MK",
+     "pubmed_id": "38448586",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-08,
+     "beta": "0.09 unit increase",
+     "efo_traits": [
+      "gestational diabetes"
+     ],
+     "reported_trait": [
+      "Gestational diabetes mellitus"
+     ],
+     "accession": "GCST90428870",
+     "first_author": "Li Y",
+     "pubmed_id": "37779084",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-14,
+     "beta": "-",
+     "efo_traits": [
+      "facial morphology trait"
+     ],
+     "reported_trait": [
+      "Facial morphology (segment 3)"
+     ],
+     "accession": "GCST90007246",
+     "first_author": "White JD",
+     "pubmed_id": "33288918",
+     "is_gu2025": false
+    },
+    {
+     "p": 5e-09,
+     "beta": "-",
+     "efo_traits": [
+      "insomnia measurement"
+     ],
+     "reported_trait": [
+      "Insomnia"
+     ],
+     "accession": "GCST007988",
+     "first_author": "Jansen PR",
+     "pubmed_id": "30804565",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-07,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST005047",
+     "first_author": "Morris AP",
+     "pubmed_id": "22885922",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-07,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST005047",
+     "first_author": "Morris AP",
+     "pubmed_id": "22885922",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-06,
+     "beta": "-",
+     "efo_traits": [
+      "type 1 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 1 diabetes"
+     ],
+     "accession": "GCST000244",
+     "first_author": "Grant SF",
+     "pubmed_id": "18840781",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 20,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "blood glucose amount",
+     "glucose measurement",
+     "glucose tolerance test",
+     "hba1c measurement"
+    ],
+    "t2d": [
+     "diabetes mellitus biomarker",
+     "gestational diabetes",
+     "type 1 diabetes mellitus",
+     "type 2 diabetes mellitus"
+    ],
+    "birth_outcome": [
+     "gestational diabetes"
+    ],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 12
+  },
+  "rs2233580": {
+   "rsid": "rs2233580",
+   "gene": "PAX4",
+   "pos37": 127253550,
+   "r18_class": "undetermined",
+   "traits": [
+    {
+     "p": 4.9999999999999994e-151,
+     "beta": "0.279 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST91006133",
+     "first_author": "Saito K",
+     "pubmed_id": "42816531",
+     "is_gu2025": false
+    },
+    {
+     "p": 7e-150,
+     "beta": "0.279 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90854295",
+     "first_author": "Saito K",
+     "pubmed_id": "42816531",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-08,
+     "beta": "0.1348 unit increase",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test 0 hour in pregnancy"
+     ],
+     "accession": "GCST90837281",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-51,
+     "beta": "0.0525 unit increase",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting blood glucose"
+     ],
+     "accession": "GCST90662896",
+     "first_author": "Jee YH",
+     "pubmed_id": "40436827",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-26,
+     "beta": "0.071278 unit increase",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting blood glucose"
+     ],
+     "accession": "GCST90662860",
+     "first_author": "Jee YH",
+     "pubmed_id": "40436827",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-12,
+     "beta": "-",
+     "efo_traits": [
+      "diabetic eye disease"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes with ophthalmic manifestations (PheCode 250.23)"
+     ],
+     "accession": "GCST90651222",
+     "first_author": "Liu TY",
+     "pubmed_id": "40465716",
+     "is_gu2025": false
+    },
+    {
+     "p": 9e-13,
+     "beta": "-",
+     "efo_traits": [
+      "diabetic retinopathy"
+     ],
+     "reported_trait": [
+      "Diabetic retinopathy (PheCode 250.7)"
+     ],
+     "accession": "GCST90651220",
+     "first_author": "Liu TY",
+     "pubmed_id": "40465716",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-57,
+     "beta": "0.227 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes (PheCode 250.2)"
+     ],
+     "accession": "GCST90651113",
+     "first_author": "Liu TY",
+     "pubmed_id": "40465716",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-21,
+     "beta": "0.127 unit increase",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test-2h"
+     ],
+     "accession": "GCST90566423",
+     "first_author": "Gu Y",
+     "pubmed_id": "40325049",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-179,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90492734",
+     "first_author": "Suzuki K",
+     "pubmed_id": "38374256",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-37,
+     "beta": "-",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c levels"
+     ],
+     "accession": "GCST90278632",
+     "first_author": "Chen CY",
+     "pubmed_id": "38116116",
+     "is_gu2025": false
+    },
+    {
+     "p": 6.999999999999999e-19,
+     "beta": "-",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST90278628",
+     "first_author": "Chen CY",
+     "pubmed_id": "38116116",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-15,
+     "beta": "-",
+     "efo_traits": [
+      "diabetes mellitus"
+     ],
+     "reported_trait": [
+      "ICD10 E14: Unspecified diabetes mellitus"
+     ],
+     "accession": "GCST90246054",
+     "first_author": "Walters RG",
+     "pubmed_id": "37601966",
+     "is_gu2025": false
+    },
+    {
+     "p": 9.000000000000001e-17,
+     "beta": "0.1031 unit increase",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c levels"
+     ],
+     "accession": "GCST90244004",
+     "first_author": "Kim YJ",
+     "pubmed_id": "36333282",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-66,
+     "beta": "0.2939 unit increase",
+     "efo_traits": [
+      "Drugs used in diabetes use measurement"
+     ],
+     "reported_trait": [
+      "Medication use (drugs used in diabetes)"
+     ],
+     "accession": "GCST90018981",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-08,
+     "beta": "0.0391 unit decrease",
+     "efo_traits": [
+      "triglyceride measurement"
+     ],
+     "reported_trait": [
+      "Triglycerides"
+     ],
+     "accession": "GCST90018975",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-21,
+     "beta": "0.0669 unit increase",
+     "efo_traits": [
+      "hemoglobin A1 measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c levels"
+     ],
+     "accession": "GCST90018958",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-105,
+     "beta": "0.3441 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90018926",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-66,
+     "beta": "0.29393116 unit increase",
+     "efo_traits": [
+      "Drugs used in diabetes use measurement"
+     ],
+     "reported_trait": [
+      "Medication use (drugs used in diabetes)"
+     ],
+     "accession": "GCST90018761",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-08,
+     "beta": "0.0390841 unit decrease",
+     "efo_traits": [
+      "triglyceride measurement"
+     ],
+     "reported_trait": [
+      "Triglycerides"
+     ],
+     "accession": "GCST90018755",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-21,
+     "beta": "0.0669474 unit increase",
+     "efo_traits": [
+      "hemoglobin A1 measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c levels"
+     ],
+     "accession": "GCST90018738",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-105,
+     "beta": "0.34405524 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90018706",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 5.9999999999999995e-90,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90013693",
+     "first_author": "Ishigaki K",
+     "pubmed_id": "32514122",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-10,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST010436",
+     "first_author": "Cho SB",
+     "pubmed_id": "32794382",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-74,
+     "beta": "0.2764 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST010553",
+     "first_author": "Vujkovic M",
+     "pubmed_id": "32541925",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-132,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST010118",
+     "first_author": "Spracklen CN",
+     "pubmed_id": "32499647",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-74,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST007847",
+     "first_author": "Suzuki K",
+     "pubmed_id": "30718926",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-13,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes (adjusted for BMI)"
+     ],
+     "accession": "GCST007516",
+     "first_author": "Mahajan A",
+     "pubmed_id": "29632382",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-12,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST007515",
+     "first_author": "Mahajan A",
+     "pubmed_id": "29632382",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 29,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "blood glucose amount",
+     "glucose tolerance test",
+     "hba1c measurement"
+    ],
+    "t2d": [
+     "diabetes mellitus",
+     "drugs used in diabetes use measurement",
+     "type 2 diabetes mellitus"
+    ],
+    "birth_outcome": [],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 10
+  },
+  "rs35859536": {
+   "rsid": "rs35859536",
+   "gene": "SLC30A8",
+   "pos37": 118191475,
+   "r18_class": "T2D-shared",
+   "traits": [
+    {
+     "p": 2e-12,
+     "beta": "0.0195 unit decrease",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Glycated hemoglobin levels"
+     ],
+     "accession": "GCST90002243",
+     "first_author": "Chen J",
+     "pubmed_id": "34059833",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-11,
+     "beta": "0.01887 unit increase",
+     "efo_traits": [
+      "blood urea nitrogen amount"
+     ],
+     "reported_trait": [
+      "Blood urea nitrogen (BUN, mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90479525",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-44,
+     "beta": "0.03579 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (fasting status unknown, minimum, inv-norm transformed)"
+     ],
+     "accession": "GCST90479627",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 9e-13,
+     "beta": "0.03956 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (finger stick, mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90479624",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-38,
+     "beta": "0.08807 unit increase",
+     "efo_traits": [
+      "diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Diabetes / \"Sugar\""
+     ],
+     "accession": "GCST90479589",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-113,
+     "beta": "0.07021 unit increase",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c (HbA1c, minimum, inv-norm transformed)"
+     ],
+     "accession": "GCST90475097",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-51,
+     "beta": "0.03903 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (fasting status unknown, minimum, inv-norm transformed)"
+     ],
+     "accession": "GCST90475335",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-179,
+     "beta": "0.08041 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (fasting status unknown, mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90475332",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-23,
+     "beta": "0.087 unit decrease",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test-1h"
+     ],
+     "accession": "GCST90566422",
+     "first_author": "Gu Y",
+     "pubmed_id": "40325049",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-60,
+     "beta": "0.141 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90444202",
+     "first_author": "Huerta-Chagoya A",
+     "pubmed_id": "39379762",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-11,
+     "beta": "-",
+     "efo_traits": [
+      "diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Diabetes (confirmatory factor analysis Factor 28)"
+     ],
+     "accession": "GCST90309362",
+     "first_author": "Carey CE",
+     "pubmed_id": "38965376",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-27,
+     "beta": "0.0297079 unit decrease",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Glycated hemoglobin HbA1c levels"
+     ],
+     "accession": "GCST90161237",
+     "first_author": "Lee CJ",
+     "pubmed_id": "36329257",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-41,
+     "beta": "0.735516 unit decrease",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST90161236",
+     "first_author": "Lee CJ",
+     "pubmed_id": "36329257",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-08,
+     "beta": "0.14491251 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90161239",
+     "first_author": "Lee CJ",
+     "pubmed_id": "36329257",
+     "is_gu2025": false
+    },
+    {
+     "p": 5e-10,
+     "beta": "0.1119 decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes (adjusted for BMI)"
+     ],
+     "accession": "GCST90093110",
+     "first_author": "Loh M",
+     "pubmed_id": "35393509",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-09,
+     "beta": "0.1057 decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type ii diabetes"
+     ],
+     "accession": "GCST90093109",
+     "first_author": "Loh M",
+     "pubmed_id": "35393509",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-11,
+     "beta": "0.0142849 unit increase",
+     "efo_traits": [
+      "triglyceride measurement"
+     ],
+     "reported_trait": [
+      "Triglyceride levels"
+     ],
+     "accession": "GCST010244",
+     "first_author": "Richardson TG",
+     "pubmed_id": "32203549",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 17,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "blood glucose amount",
+     "glucose measurement",
+     "glucose tolerance test",
+     "hba1c measurement"
+    ],
+    "t2d": [
+     "diabetes mellitus",
+     "type 2 diabetes mellitus"
+    ],
+    "birth_outcome": [],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 8
+  },
+  "rs4148646": {
+   "rsid": "rs4148646",
+   "gene": "KCNJ11",
+   "pos37": 17415190,
+   "r18_class": "T2D-shared",
+   "traits": [
+    {
+     "p": 4e-08,
+     "beta": "0.0397 unit increase",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Two-hour glucose"
+     ],
+     "accession": "GCST90002227",
+     "first_author": "Chen J",
+     "pubmed_id": "34059833",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-53,
+     "beta": "0.06199 unit increase",
+     "efo_traits": [
+      "diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Diabetes mellitus (PheCode 250)"
+     ],
+     "accession": "GCST90475658",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-54,
+     "beta": "0.06215 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes (PheCode 250.2)"
+     ],
+     "accession": "GCST90475667",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 5e-16,
+     "beta": "0.05585 unit increase",
+     "efo_traits": [
+      "Drugs used in diabetes use measurement"
+     ],
+     "reported_trait": [
+      "Takes medication for Diabetes/sugar?"
+     ],
+     "accession": "GCST90479588",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-20,
+     "beta": "0.02826 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (fasting status unknown, maximum, inv-norm transformed)"
+     ],
+     "accession": "GCST90479625",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-11,
+     "beta": "0.01765 unit decrease",
+     "efo_traits": [
+      "hemoglobin measurement"
+     ],
+     "reported_trait": [
+      "hemoglobin (minimum, inv-norm transformed)"
+     ],
+     "accession": "GCST90475380",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-14,
+     "beta": "0.02014 unit decrease",
+     "efo_traits": [
+      "hemoglobin measurement"
+     ],
+     "reported_trait": [
+      "hemoglobin (mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90475376",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 3.0000000000000002e-15,
+     "beta": "0.01886 unit increase",
+     "efo_traits": [
+      "blood urea nitrogen amount"
+     ],
+     "reported_trait": [
+      "Blood urea nitrogen (BUN, maximum, inv-norm transformed)"
+     ],
+     "accession": "GCST90475162",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-16,
+     "beta": "0.02173 unit decrease",
+     "efo_traits": [
+      "hematocrit"
+     ],
+     "reported_trait": [
+      "hematocrit (mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90475341",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-53,
+     "beta": "0.04189 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (fasting status unknown, mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90475332",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-34,
+     "beta": "0.06559 unit increase",
+     "efo_traits": [
+      "diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Diabetes / \"Sugar\""
+     ],
+     "accession": "GCST90475265",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-56,
+     "beta": "0.04771 unit increase",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c (HbA1c, mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90475094",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-45,
+     "beta": "0.03745 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose (fasting status unknown, maximum, inv-norm transformed)"
+     ],
+     "accession": "GCST90475329",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-50,
+     "beta": "0.04431 unit increase",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c (HbA1c, maximum, inv-norm transformed)"
+     ],
+     "accession": "GCST90475091",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-26,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST010118",
+     "first_author": "Spracklen CN",
+     "pubmed_id": "32499647",
+     "is_gu2025": false
+    },
+    {
+     "p": 9e-06,
+     "beta": "0.3922 unit decrease",
+     "efo_traits": [
+      "alcohol dependence measurement"
+     ],
+     "reported_trait": [
+      "Alcohol dependence symptom count"
+     ],
+     "accession": "GCST005440",
+     "first_author": "Gelernter J",
+     "pubmed_id": "29460428",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 16,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "glucose measurement",
+     "glucose tolerance test",
+     "hba1c measurement"
+    ],
+    "t2d": [
+     "diabetes mellitus",
+     "drugs used in diabetes use measurement",
+     "type 2 diabetes mellitus"
+    ],
+    "birth_outcome": [],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 10
+  },
+  "rs10466351": {
+   "rsid": "rs10466351",
+   "gene": "MTNR1B",
+   "pos37": 92697981,
+   "r18_class": "pregnancy-specific",
+   "traits": [
+    {
+     "p": 1e-10,
+     "beta": "0.0176 unit increase",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Glycated hemoglobin levels"
+     ],
+     "accession": "GCST90002243",
+     "first_author": "Chen J",
+     "pubmed_id": "34059833",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-48,
+     "beta": "0.1296 unit increase",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test 0 hour in pregnancy"
+     ],
+     "accession": "GCST90837281",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 7e-78,
+     "beta": "0.449 unit increase",
+     "efo_traits": [
+      "gestational diabetes"
+     ],
+     "reported_trait": [
+      "Gestational diabetes mellitus"
+     ],
+     "accession": "GCST90566419",
+     "first_author": "Gu Y",
+     "pubmed_id": "40325049",
+     "is_gu2025": true
+    },
+    {
+     "p": 3.0000000000000004e-08,
+     "beta": "0.058269 unit increase",
+     "efo_traits": [
+      "metabolic syndrome"
+     ],
+     "reported_trait": [
+      "Metabolic syndrome"
+     ],
+     "accession": "GCST90454454",
+     "first_author": "Ho CY",
+     "pubmed_id": "38201907",
+     "is_gu2025": false
+    },
+    {
+     "p": 3.0000000000000003e-13,
+     "beta": "0.07 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose levels"
+     ],
+     "accession": "GCST90132724",
+     "first_author": "Kettunen J",
+     "pubmed_id": "27005778",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 5,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "glucose measurement",
+     "glucose tolerance test",
+     "hba1c measurement"
+    ],
+    "t2d": [
+     "gestational diabetes"
+    ],
+    "birth_outcome": [
+     "gestational diabetes"
+    ],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 5
+  },
+  "rs10487796": {
+   "rsid": "rs10487796",
+   "gene": "DGKB",
+   "pos37": 15063430,
+   "r18_class": "T2D-shared",
+   "traits": [
+    {
+     "p": 5e-52,
+     "beta": "0.0261 unit decrease",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST90002232",
+     "first_author": "Chen J",
+     "pubmed_id": "34059833",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-10,
+     "beta": "0.052 unit decrease",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting plasma glucose in pregnancy"
+     ],
+     "accession": "GCST90837241",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-09,
+     "beta": "0.049 unit decrease",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test 1 hour in pregnancy"
+     ],
+     "accession": "GCST90837279",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-14,
+     "beta": "-",
+     "efo_traits": [
+      "diabetes mellitus biomarker"
+     ],
+     "reported_trait": [
+      "Glycemic traits (multi-trait analysis)"
+     ],
+     "accession": "GCST90838664",
+     "first_author": "Troubat L",
+     "pubmed_id": "38627641",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-19,
+     "beta": "0.075 unit decrease",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting plasma glucose"
+     ],
+     "accession": "GCST90566420",
+     "first_author": "Gu Y",
+     "pubmed_id": "40325049",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 5,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "blood glucose amount",
+     "glucose measurement",
+     "glucose tolerance test"
+    ],
+    "t2d": [
+     "diabetes mellitus biomarker"
+    ],
+    "birth_outcome": [],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 4
+  },
+  "rs9348441": {
+   "rsid": "rs9348441",
+   "gene": "CDKAL1",
+   "pos37": 20680678,
+   "r18_class": "T2D-shared",
+   "traits": [
+    {
+     "p": 4e-20,
+     "beta": "0.0176 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST90002232",
+     "first_author": "Chen J",
+     "pubmed_id": "34059833",
+     "is_gu2025": false
+    },
+    {
+     "p": 6.000000000000001e-08,
+     "beta": "0.0231 unit increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST90002231",
+     "first_author": "Chen J",
+     "pubmed_id": "34059833",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-27,
+     "beta": "0.09538 unit decrease",
+     "efo_traits": [
+      "diabetic eye disease"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes with ophthalmic manifestations (PheCode 250.23)"
+     ],
+     "accession": "GCST90479882",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 6.000000000000001e-13,
+     "beta": "0.06777 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes nephropathy"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes with renal manifestations (PheCode 250.22)"
+     ],
+     "accession": "GCST90479881",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-26,
+     "beta": "0.09233 unit decrease",
+     "efo_traits": [
+      "diabetic retinopathy"
+     ],
+     "reported_trait": [
+      "Diabetic retinopathy (PheCode 250.7)"
+     ],
+     "accession": "GCST90479891",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-11,
+     "beta": "0.07682 unit decrease",
+     "efo_traits": [
+      "diabetic polyneuropathy"
+     ],
+     "reported_trait": [
+      "Polyneuropathy in diabetes (PheCode 250.6)"
+     ],
+     "accession": "GCST90479890",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-13,
+     "beta": "0.08417 unit decrease",
+     "efo_traits": [
+      "diabetic polyneuropathy"
+     ],
+     "reported_trait": [
+      "Polyneuropathy in diabetes (PheCode 250.6)"
+     ],
+     "accession": "GCST90475686",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-16,
+     "beta": "0.08193 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes nephropathy"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes with renal manifestations (PheCode 250.22)"
+     ],
+     "accession": "GCST90475670",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-34,
+     "beta": "0.08875 unit decrease",
+     "efo_traits": [
+      "Drugs used in diabetes use measurement"
+     ],
+     "reported_trait": [
+      "Takes medication for Diabetes/sugar?"
+     ],
+     "accession": "GCST90479588",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-13,
+     "beta": "0.05866 unit decrease",
+     "efo_traits": [
+      "family history of diabetes"
+     ],
+     "reported_trait": [
+      "Biological Father: Diabetes / \"Sugar\""
+     ],
+     "accession": "GCST90479574",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 2.9999999999999997e-67,
+     "beta": "0.05931 unit decrease",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c (HbA1c, minimum, inv-norm transformed)"
+     ],
+     "accession": "GCST90479502",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-70,
+     "beta": "0.06221 unit decrease",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c (HbA1c, mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90479501",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-66,
+     "beta": "0.059 unit decrease",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c (HbA1c, maximum, inv-norm transformed)"
+     ],
+     "accession": "GCST90479500",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-12,
+     "beta": "0.01923 unit increase",
+     "efo_traits": [
+      "hemoglobin measurement"
+     ],
+     "reported_trait": [
+      "hemoglobin (maximum, inv-norm transformed)"
+     ],
+     "accession": "GCST90475372",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-14,
+     "beta": "0.02226 unit increase",
+     "efo_traits": [
+      "hematocrit"
+     ],
+     "reported_trait": [
+      "hematocrit (mean, inv-norm transformed)"
+     ],
+     "accession": "GCST90475341",
+     "first_author": "Verma A",
+     "pubmed_id": "39024449",
+     "is_gu2025": false
+    },
+    {
+     "p": 5.0000000000000005e-22,
+     "beta": "0.0757 unit increase",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test 0 hour in pregnancy"
+     ],
+     "accession": "GCST90837281",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-11,
+     "beta": "0.058 unit increase",
+     "efo_traits": [
+      "HbA1c measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c levels"
+     ],
+     "accession": "GCST90448614",
+     "first_author": "Jacobs BM",
+     "pubmed_id": "39414775",
+     "is_gu2025": false
+    },
+    {
+     "p": 5e-45,
+     "beta": "-",
+     "efo_traits": [
+      "gestational diabetes"
+     ],
+     "reported_trait": [
+      "Gestational diabetes"
+     ],
+     "accession": "GCST90861010",
+     "first_author": "Brito Nunes C",
+     "pubmed_id": "42225636",
+     "is_gu2025": false
+    },
+    {
+     "p": 3.0000000000000002e-25,
+     "beta": "0.0661978 unit decrease",
+     "efo_traits": [
+      "amount of pancreatic prohormone in blood"
+     ],
+     "reported_trait": [
+      "Circulating PPY levels"
+     ],
+     "accession": "GCST90860067",
+     "first_author": "Koprulu M",
+     "pubmed_id": "42097137",
+     "is_gu2025": false
+    },
+    {
+     "p": 5.0000000000000005e-17,
+     "beta": "0.02 mmol/L increase",
+     "efo_traits": [
+      "glycine measurement"
+     ],
+     "reported_trait": [
+      "Glycine levels"
+     ],
+     "accession": "GCST90501110",
+     "first_author": "Zoodsma M",
+     "pubmed_id": "41044249",
+     "is_gu2025": false
+    },
+    {
+     "p": 5e-85,
+     "beta": "0.115 unit increase",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test-1h"
+     ],
+     "accession": "GCST90566422",
+     "first_author": "Gu Y",
+     "pubmed_id": "40325049",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-86,
+     "beta": "0.1707 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90444202",
+     "first_author": "Huerta-Chagoya A",
+     "pubmed_id": "39379762",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-14,
+     "beta": "-",
+     "efo_traits": [
+      "gestational diabetes"
+     ],
+     "reported_trait": [
+      "Gestational diabetes mellitus"
+     ],
+     "accession": "GCST90239750",
+     "first_author": "Pervjakova N",
+     "pubmed_id": "35220425",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-11,
+     "beta": "0.113 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90132186",
+     "first_author": "Mahajan A",
+     "pubmed_id": "35551307",
+     "is_gu2025": false
+    },
+    {
+     "p": 5e-136,
+     "beta": "0.207 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90132185",
+     "first_author": "Mahajan A",
+     "pubmed_id": "35551307",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-83,
+     "beta": "0.137 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90132184",
+     "first_author": "Mahajan A",
+     "pubmed_id": "35551307",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-188,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90132183",
+     "first_author": "Mahajan A",
+     "pubmed_id": "35551307",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-83,
+     "beta": "0.1792308 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90018706",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 28,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "glucose measurement",
+     "glucose tolerance test",
+     "hba1c measurement"
+    ],
+    "t2d": [
+     "drugs used in diabetes use measurement",
+     "family history of diabetes",
+     "gestational diabetes",
+     "type 2 diabetes mellitus",
+     "type 2 diabetes nephropathy"
+    ],
+    "birth_outcome": [
+     "gestational diabetes"
+    ],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 15
+  },
+  "rs2882298": {
+   "rsid": "rs2882298",
+   "gene": "PCSK1",
+   "pos37": 95727175,
+   "r18_class": "pregnancy-specific",
+   "traits": [
+    {
+     "p": 3.0000000000000003e-46,
+     "beta": "0.1105 unit decrease",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test 1 hour in pregnancy"
+     ],
+     "accession": "GCST90837279",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 3.0000000000000002e-18,
+     "beta": "0.02 mmol/L increase",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose levels"
+     ],
+     "accession": "GCST90501109",
+     "first_author": "Zoodsma M",
+     "pubmed_id": "41044249",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-54,
+     "beta": "0.0291 unit increase",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting blood glucose"
+     ],
+     "accession": "GCST90662896",
+     "first_author": "Jee YH",
+     "pubmed_id": "40436827",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-21,
+     "beta": "-",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST90278628",
+     "first_author": "Chen CY",
+     "pubmed_id": "38116116",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 4,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "blood glucose amount",
+     "glucose measurement",
+     "glucose tolerance test"
+    ],
+    "t2d": [],
+    "birth_outcome": [],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 3
+  },
+  "rs6113722": {
+   "rsid": "rs6113722",
+   "gene": "FOXA2",
+   "pos37": 22557099,
+   "r18_class": "undetermined",
+   "traits": [
+    {
+     "p": 8e-25,
+     "beta": "0.0424 unit decrease",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST90002232",
+     "first_author": "Chen J",
+     "pubmed_id": "34059833",
+     "is_gu2025": false
+    },
+    {
+     "p": 7.000000000000001e-09,
+     "beta": "0.0461 unit increase",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST012077",
+     "first_author": "Lagou V",
+     "pubmed_id": "33402679",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-12,
+     "beta": "0.036348 unit increase",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting glucose"
+     ],
+     "accession": "GCST012078",
+     "first_author": "Lagou V",
+     "pubmed_id": "33402679",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-10,
+     "beta": "0.0266998 unit decrease",
+     "efo_traits": [
+      "glucose measurement"
+     ],
+     "reported_trait": [
+      "Glucose levels"
+     ],
+     "accession": "GCST90018735",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-06,
+     "beta": "0.07846487 unit decrease",
+     "efo_traits": [
+      "blood glucose amount"
+     ],
+     "reported_trait": [
+      "Fasting blood glucose"
+     ],
+     "accession": "GCST008032",
+     "first_author": "Wojcik GL",
+     "pubmed_id": "31217584",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 5,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "blood glucose amount",
+     "glucose measurement"
+    ],
+    "t2d": [],
+    "birth_outcome": [],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 2
+  },
+  "rs10795945": {
+   "rsid": "rs10795945",
+   "gene": "NUDT5",
+   "pos37": 12302607,
+   "r18_class": "T2D-shared",
+   "traits": [
+    {
+     "p": 1e-06,
+     "beta": "0.0392 unit decrease",
+     "efo_traits": [
+      "glucose tolerance test"
+     ],
+     "reported_trait": [
+      "Oral glucose tolerance test 0 hour in pregnancy"
+     ],
+     "accession": "GCST90837281",
+     "first_author": "Liu S",
+     "pubmed_id": "42509370",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-09,
+     "beta": "0.0200756 unit increase",
+     "efo_traits": [
+      "body mass index"
+     ],
+     "reported_trait": [
+      "Body mass index"
+     ],
+     "accession": "GCST90018727",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 4e-27,
+     "beta": "0.1013 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST010553",
+     "first_author": "Vujkovic M",
+     "pubmed_id": "32541925",
+     "is_gu2025": false
+    },
+    {
+     "p": 1e-09,
+     "beta": "0.021 unit increase",
+     "efo_traits": [
+      "body mass index"
+     ],
+     "reported_trait": [
+      "Body mass index"
+     ],
+     "accession": "GCST004904",
+     "first_author": "Akiyama M",
+     "pubmed_id": "28892062",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-27,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST007847",
+     "first_author": "Suzuki K",
+     "pubmed_id": "30718926",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 5,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [
+     "glucose tolerance test"
+    ],
+    "t2d": [
+     "type 2 diabetes mellitus"
+    ],
+    "birth_outcome": [],
+    "pregnancy": [],
+    "anthropometric": [
+     "body mass index"
+    ]
+   },
+   "n_distinct_traits": 3
+  },
+  "rs149336329": {
+   "rsid": "rs149336329",
+   "gene": "MYO5C",
+   "pos37": 52587740,
+   "r18_class": "T2D-shared",
+   "traits": [
+    {
+     "p": 1e-14,
+     "beta": "0.114 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST91006133",
+     "first_author": "Saito K",
+     "pubmed_id": "42816531",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-19,
+     "beta": "0.097 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90854295",
+     "first_author": "Saito K",
+     "pubmed_id": "42816531",
+     "is_gu2025": false
+    },
+    {
+     "p": 6e-26,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90492734",
+     "first_author": "Suzuki K",
+     "pubmed_id": "38374256",
+     "is_gu2025": false
+    },
+    {
+     "p": 2.9999999999999995e-21,
+     "beta": "0.0444 unit decrease",
+     "efo_traits": [
+      "hemoglobin A1 measurement"
+     ],
+     "reported_trait": [
+      "Hemoglobin A1c levels"
+     ],
+     "accession": "GCST90018958",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 8e-13,
+     "beta": "0.1063 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90018926",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 3e-10,
+     "beta": "0.12393504 unit decrease",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST90018706",
+     "first_author": "Sakaue S",
+     "pubmed_id": "34594039",
+     "is_gu2025": false
+    },
+    {
+     "p": 3.0000000000000002e-18,
+     "beta": "0.0869 unit increase",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST010557",
+     "first_author": "Vujkovic M",
+     "pubmed_id": "32541925",
+     "is_gu2025": false
+    },
+    {
+     "p": 2e-09,
+     "beta": "-",
+     "efo_traits": [
+      "type 2 diabetes mellitus"
+     ],
+     "reported_trait": [
+      "Type 2 diabetes"
+     ],
+     "accession": "GCST010118",
+     "first_author": "Spracklen CN",
+     "pubmed_id": "32499647",
+     "is_gu2025": false
+    }
+   ],
+   "n_assocs": 8,
+   "status": "OK",
+   "trait_buckets": {
+    "glycemia": [],
+    "t2d": [
+     "type 2 diabetes mellitus"
+    ],
+    "birth_outcome": [],
+    "pregnancy": [],
+    "anthropometric": []
+   },
+   "n_distinct_traits": 2
+  }
+ }
+}

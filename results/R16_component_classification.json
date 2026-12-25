@@ -1,0 +1,22 @@
+{
+ "source": "Chen/West China Second Hospital 2026 GWAS-by-subtraction (Genome Medicine, PMID 42174728, DOI 10.1186/s13073-026-01674-2), MOESM1 Tables S1/S3/S4/S5, GRCh37 coordinates",
+ "method": "Exact rsID match (Table S1) plus same-locus proximity (<=100 kb) to component GWS lead variants in Tables S3/S4 (T2D-independent) and S5 (T2D-dependent); MTNR1B rs10466351 is an exact replication-stage GWS lead of the T2D-independent component (beta=-0.775, SE=0.042, P=8.8e-78). Classification is descriptive, not causal inference.",
+ "T2D_independent": {
+  "MTNR1B": "rs10466351 exact rsID in Table S1 (replication GWS); locus leads rs11825153/93024857 (S1) and 93064637 (S3/S4)"
+ },
+ "T2D_dependent": {
+  "GLIS3": "rs10974438 same locus (155 bp)",
+  "KCNJ11": "rs5215 same locus (15 kb)",
+  "DGKB": "rs62448618 (28 kb)",
+  "CDKAL1": "rs6931514 (24 kb)",
+  "NUDT5": "rs11257655 (47 kb)"
+ },
+ "neither_component_lead": {
+  "SLC30A8": "1.0 Mb from nearest S5 lead",
+  "PAX4": "2.8 Mb",
+  "PCSK1": "6.1 Mb",
+  "FOXA2": "10.2 Mb",
+  "MYO5C": "237 kb from nearest S5 lead but >250 kb"
+ },
+ "interpretation": "11 leads: 1 pregnancy-specific component (MTNR1B), 5 T2D-dependent loci, 5 not component GWS leads. Directly quantifies the main manuscript claim of scarce pregnancy-specific signal and matches the FinnGen PheWAS finding that leads track maternal metabolic susceptibility."
+}

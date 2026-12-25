@@ -1,0 +1,176 @@
+{
+ "genes": [
+  "CDKAL1",
+  "GLIS3",
+  "KCNJ11",
+  "MTNR1B",
+  "MYO5C",
+  "NUDT5",
+  "PCSK1",
+  "SLC30A8"
+ ],
+ "organizations": [
+  "FUSION_adipose",
+  "GTEx10_pancreas",
+  "GTEx10_adipose_sub",
+  "EUR_placenta",
+  "EAS_fetal_placenta"
+ ],
+ "matrix": {
+  "CDKAL1": {
+   "pattern": "maternal-only",
+   "FUSION_adipose": 0.059993239658171,
+   "GTEx10_pancreas": 0.0483863383882482,
+   "GTEx10_adipose_sub": 0.122956248830086,
+   "EUR_placenta": 0.05764267146654,
+   "EAS_fetal_placenta": 0.4215
+  },
+  "GLIS3": {
+   "pattern": "maternal-only",
+   "FUSION_adipose": 0.590021556972451,
+   "GTEx10_pancreas": 0.0813303264942762,
+   "GTEx10_adipose_sub": 0.057278659329591,
+   "EUR_placenta": 0.0652557036993623,
+   "EAS_fetal_placenta": 0.0658
+  },
+  "KCNJ11": {
+   "pattern": "neither",
+   "FUSION_adipose": 0.00220455589352636,
+   "GTEx10_pancreas": 0.00267800793387361,
+   "GTEx10_adipose_sub": 0.00164443675025829,
+   "EUR_placenta": null,
+   "EAS_fetal_placenta": null
+  },
+  "MTNR1B": {
+   "pattern": "maternal-only",
+   "FUSION_adipose": null,
+   "GTEx10_pancreas": null,
+   "GTEx10_adipose_sub": null,
+   "EUR_placenta": 0.0811915620778492,
+   "EAS_fetal_placenta": 0.1053
+  },
+  "MYO5C": {
+   "pattern": "neither",
+   "FUSION_adipose": 0.0572878176782907,
+   "GTEx10_pancreas": 0.338524436007743,
+   "GTEx10_adipose_sub": 0.0501206655971547,
+   "EUR_placenta": 0.342791685626837,
+   "EAS_fetal_placenta": 0.7531
+  },
+  "NUDT5": {
+   "pattern": "neither",
+   "FUSION_adipose": 0.0284311722584795,
+   "GTEx10_pancreas": 0.0252783655008441,
+   "GTEx10_adipose_sub": 0.054873655510781,
+   "EUR_placenta": 0.0527144126957014,
+   "EAS_fetal_placenta": 0.0409
+  },
+  "PCSK1": {
+   "pattern": "maternal-only",
+   "FUSION_adipose": null,
+   "GTEx10_pancreas": null,
+   "GTEx10_adipose_sub": null,
+   "EUR_placenta": 0.115049090038061,
+   "EAS_fetal_placenta": 0.0714
+  },
+  "SLC30A8": {
+   "pattern": "neither",
+   "FUSION_adipose": null,
+   "GTEx10_pancreas": null,
+   "GTEx10_adipose_sub": null,
+   "EUR_placenta": 0.0717526220147287,
+   "EAS_fetal_placenta": 0.082
+  }
+ },
+ "group_compare": {
+  "FUSION_adipose": {
+   "n_maternal": 2,
+   "n_neither": 3,
+   "median_maternal": 0.325,
+   "median_neither": 0.028,
+   "p": 0.2
+  },
+  "GTEx10_pancreas": {
+   "n_maternal": 2,
+   "n_neither": 3,
+   "median_maternal": 0.065,
+   "median_neither": 0.025,
+   "p": 0.8
+  },
+  "GTEx10_adipose_sub": {
+   "n_maternal": 2,
+   "n_neither": 3,
+   "median_maternal": 0.09,
+   "median_neither": 0.05,
+   "p": 0.2
+  },
+  "EUR_placenta": {
+   "n_maternal": 4,
+   "n_neither": 3,
+   "median_maternal": 0.073,
+   "median_neither": 0.072,
+   "p": 1.0
+  },
+  "EAS_fetal_placenta": {
+   "n_maternal": 4,
+   "n_neither": 3,
+   "median_maternal": 0.088,
+   "median_neither": 0.082,
+   "p": 1.0
+  }
+ },
+ "fisher_H4ge0.3": {
+  "FUSION_adipose": {
+   "table": [
+    1,
+    1,
+    0,
+    3
+   ],
+   "OR": "inf",
+   "p": 0.4
+  },
+  "GTEx10_pancreas": {
+   "table": [
+    0,
+    2,
+    1,
+    2
+   ],
+   "OR": 0.0,
+   "p": 1.0
+  },
+  "GTEx10_adipose_sub": {
+   "table": [
+    0,
+    2,
+    0,
+    3
+   ],
+   "OR": NaN,
+   "p": 1.0
+  },
+  "EUR_placenta": {
+   "table": [
+    0,
+    4,
+    1,
+    2
+   ],
+   "OR": 0.0,
+   "p": 0.429
+  },
+  "EAS_fetal_placenta": {
+   "table": [
+    1,
+    3,
+    1,
+    2
+   ],
+   "OR": 0.667,
+   "p": 1.0
+  }
+ },
+ "key_observation": "MYO5C 的 GDM 母胎归因＝neither（母体 p=0.022 为名义显著、FDR 后不显著；胎儿 p=0.2），却是东亚胎儿胎盘共定位最强的基因（全区域 H4=0.753，±50kb H4=0.835）；而在 3 个非胎盘组织 H4 均<0.34。提示「胎盘共定位信号」与「母体主导归因」是两个正交维度，不可互相替代。",
+ "boundary": "组织qtl_n不等(102~581)、可共定位基因仅5-7个,组间比较效能极低;全部为探索性描述,不作因果或富集定论。"
+}

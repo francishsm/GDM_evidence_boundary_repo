@@ -1,0 +1,893 @@
+{
+ "question": "Do the 45 authoritative GDM leads show direction concordance in East Asian pregnancy glycemic traits (2h OGTT EAS, FPG EAS), and does the HKDC1 rs10762264 fasting/post-load separation replicate in East Asians?",
+ "method": "tbi linear-index targeted BGZF block fetch +/-8kb (R13-validated pipeline); harmonised file columns chrom,pos,EA,OA,beta,SE,EAF,P,rs; allele-aligned to authoritative discovery EA; palindromic pairs resolved by EAF nearest match; exact two-sided binomial",
+ "traits": {
+  "OGTT2h_EAS": {
+   "acc": "GCST90841462",
+   "desc": "2-hour glucose during pregnancy, East Asian (n=28,368)",
+   "bytes_downloaded": 2739583,
+   "total_bytes": 126484149,
+   "n_lead_hits": 34,
+   "n_tested": 29,
+   "concordant": 29,
+   "binom_p": 3.725290298461914e-09,
+   "n_gws": 5,
+   "n_nominal": 20
+  },
+  "FPG_EAS": {
+   "acc": "GCST90841458",
+   "desc": "Fasting glucose during pregnancy, East Asian (n=30,188)",
+   "error": "HTTP Error 502: Bad Gateway"
+  }
+ },
+ "leads": [
+  {
+   "rsid": "rs1975283",
+   "chr": "1",
+   "pos": 117599936,
+   "discovery_beta": 0.1191,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.1107,
+     "se": 0.0199,
+     "eaf": 0.917,
+     "p": 2.578e-08,
+     "same_direction": true,
+     "nominal": true,
+     "gws": true
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs7903146",
+   "chr": "10",
+   "pos": 112998590,
+   "discovery_beta": 0.0904,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0472,
+     "se": 0.0327,
+     "eaf": 0.0325,
+     "p": 0.1492,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs10795945",
+   "chr": "10",
+   "pos": 12260608,
+   "discovery_beta": 0.1003,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs11257655",
+   "chr": "10",
+   "pos": 12265895,
+   "discovery_beta": 0.0916,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0356,
+     "se": 0.0109,
+     "eaf": 0.5506,
+     "p": 0.00105,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs10762264",
+   "chr": "10",
+   "pos": 69217077,
+   "discovery_beta": 0.1281,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.1293,
+     "se": 0.0133,
+     "eaf": 0.2473,
+     "p": 3.227e-22,
+     "same_direction": true,
+     "nominal": true,
+     "gws": true
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs11187141",
+   "chr": "10",
+   "pos": 92707388,
+   "discovery_beta": 0.1299,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0654,
+     "se": 0.0124,
+     "eaf": 0.7726999999999999,
+     "p": 1.352e-07,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs4148646",
+   "chr": "11",
+   "pos": 17393643,
+   "discovery_beta": 0.0378,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0601,
+     "se": 0.0112,
+     "eaf": 0.6633,
+     "p": 8.945e-08,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs2299620",
+   "chr": "11",
+   "pos": 2837065,
+   "discovery_beta": -0.153,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs7933420",
+   "chr": "11",
+   "pos": 45875246,
+   "discovery_beta": -0.0357,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0231,
+     "se": 0.0117,
+     "eaf": 0.2688,
+     "p": 0.04759,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs613937",
+   "chr": "11",
+   "pos": 72763794,
+   "discovery_beta": 0.0813,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0291,
+     "se": 0.0213,
+     "eaf": 0.07999999999999996,
+     "p": 0.1709,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs10466351",
+   "chr": "11",
+   "pos": 92964815,
+   "discovery_beta": 0.4485,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.1351,
+     "se": 0.0114,
+     "eaf": 0.4417,
+     "p": 1.717e-32,
+     "same_direction": true,
+     "nominal": true,
+     "gws": true
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs10830963",
+   "chr": "11",
+   "pos": 92975544,
+   "discovery_beta": -0.4579,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.1385,
+     "se": 0.0118,
+     "eaf": 0.4448,
+     "p": 8.775e-32,
+     "same_direction": true,
+     "nominal": true,
+     "gws": true
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs7970695",
+   "chr": "12",
+   "pos": 120985573,
+   "discovery_beta": -0.0403,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0216,
+     "se": 0.0116,
+     "eaf": 0.4841,
+     "p": 0.06234,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs3751297",
+   "chr": "12",
+   "pos": 132511579,
+   "discovery_beta": 0.0762,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs77864822",
+   "chr": "12",
+   "pos": 97454997,
+   "discovery_beta": 0.1327,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs149336329",
+   "chr": "15",
+   "pos": 52295543,
+   "discovery_beta": -0.2461,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs55872725",
+   "chr": "16",
+   "pos": 53775211,
+   "discovery_beta": 0.0981,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0247,
+     "se": 0.0145,
+     "eaf": 0.1375,
+     "p": 0.0879,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs560887",
+   "chr": "2",
+   "pos": 168906638,
+   "discovery_beta": -0.0712,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs4665972",
+   "chr": "2",
+   "pos": 27375230,
+   "discovery_beta": -0.1255,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs11087387",
+   "chr": "20",
+   "pos": 22568541,
+   "discovery_beta": 0.1467,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.054,
+     "se": 0.0144,
+     "eaf": 0.1622,
+     "p": 0.0001821,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs6113722",
+   "chr": "20",
+   "pos": 22576461,
+   "discovery_beta": -0.1555,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0552,
+     "se": 0.014,
+     "eaf": 0.1547,
+     "p": 7.511e-05,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs6021276",
+   "chr": "20",
+   "pos": 51538847,
+   "discovery_beta": -0.0236,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs6122141",
+   "chr": "20",
+   "pos": 62642365,
+   "discovery_beta": -0.0299,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.033,
+     "se": 0.0155,
+     "eaf": 0.7858,
+     "p": 0.03316,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs72964564",
+   "chr": "3",
+   "pos": 123335923,
+   "discovery_beta": 0.3652,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs10036439",
+   "chr": "5",
+   "pos": 96374664,
+   "discovery_beta": -0.0975,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0411,
+     "se": 0.0104,
+     "eaf": 0.3508,
+     "p": 8.33e-05,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs2882298",
+   "chr": "5",
+   "pos": 96391471,
+   "discovery_beta": 0.1052,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0433,
+     "se": 0.0106,
+     "eaf": 0.33199999999999996,
+     "p": 4.448e-05,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs7767938",
+   "chr": "6",
+   "pos": 153046478,
+   "discovery_beta": -0.0765,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0201,
+     "se": 0.0107,
+     "eaf": 0.379,
+     "p": 0.05977,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs9348441",
+   "chr": "6",
+   "pos": 20680447,
+   "discovery_beta": 0.2529,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.1111,
+     "se": 0.0108,
+     "eaf": 0.3493,
+     "p": 5.297e-25,
+     "same_direction": true,
+     "nominal": true,
+     "gws": true
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs9379084",
+   "chr": "6",
+   "pos": 7231610,
+   "discovery_beta": -0.1142,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0083,
+     "se": 0.0214,
+     "eaf": 0.1281,
+     "p": 0.6982,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs10487796",
+   "chr": "7",
+   "pos": 15023805,
+   "discovery_beta": -0.0683,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0092,
+     "se": 0.0112,
+     "eaf": 0.3148,
+     "p": 0.4082,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs1182412",
+   "chr": "7",
+   "pos": 157267283,
+   "discovery_beta": -0.1517,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0535,
+     "se": 0.0537,
+     "eaf": 0.9854,
+     "p": 0.3189,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs849134",
+   "chr": "7",
+   "pos": 28156603,
+   "discovery_beta": 0.089,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0289,
+     "se": 0.0124,
+     "eaf": 0.22409999999999997,
+     "p": 0.01966,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs6975024",
+   "chr": "7",
+   "pos": 44192287,
+   "discovery_beta": -0.1831,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0647,
+     "se": 0.0148,
+     "eaf": 0.1935,
+     "p": 1.178e-05,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs11558471",
+   "chr": "8",
+   "pos": 117173494,
+   "discovery_beta": 0.1902,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0585,
+     "se": 0.0121,
+     "eaf": 0.4548,
+     "p": 1.358e-06,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs35859536",
+   "chr": "8",
+   "pos": 117179236,
+   "discovery_beta": -0.1844,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0585,
+     "se": 0.0121,
+     "eaf": 0.4433,
+     "p": 1.346e-06,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs28642213",
+   "chr": "9",
+   "pos": 136353630,
+   "discovery_beta": -0.0615,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0127,
+     "se": 0.0292,
+     "eaf": 0.9688,
+     "p": 0.6644,
+     "same_direction": true,
+     "nominal": false,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs7018475",
+   "chr": "9",
+   "pos": 22137686,
+   "discovery_beta": -0.0144,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs1574285",
+   "chr": "9",
+   "pos": 4283137,
+   "discovery_beta": -0.1627,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": -0.0559,
+     "se": 0.0106,
+     "eaf": 0.5502,
+     "p": 1.252e-07,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs10758593",
+   "chr": "9",
+   "pos": 4292083,
+   "discovery_beta": 0.1854,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "OK",
+     "beta_aligned": 0.0548,
+     "se": 0.0109,
+     "eaf": 0.426,
+     "p": 5.278e-07,
+     "same_direction": true,
+     "nominal": true,
+     "gws": false
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs113851927",
+   "chr": "3",
+   "pos": 185819849,
+   "discovery_beta": 0.0674,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs142406759",
+   "chr": "6",
+   "pos": 18474036,
+   "discovery_beta": 0.0939,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs41279738",
+   "chr": "1",
+   "pos": 109539929,
+   "discovery_beta": -0.1087,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs537224022",
+   "chr": "6",
+   "pos": 151805650,
+   "discovery_beta": -0.3837,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs5831573",
+   "chr": "2",
+   "pos": 60303773,
+   "discovery_beta": 0.0843,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs76895963",
+   "chr": "12",
+   "pos": 4275678,
+   "discovery_beta": 0.3095,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  },
+  {
+   "rsid": "rs77090130",
+   "chr": "22",
+   "pos": 22542471,
+   "discovery_beta": 0.0587,
+   "traits": {
+    "OGTT2h_EAS": {
+     "status": "lead_not_found"
+    },
+    "FPG_EAS": {
+     "status": "lead_not_found"
+    }
+   }
+  }
+ ],
+ "hkdc1": {
+  "rsid": "rs10762264",
+  "chr": "10",
+  "pos": 69217077,
+  "discovery_beta": 0.1281,
+  "traits": {
+   "OGTT2h_EAS": {
+    "status": "OK",
+    "beta_aligned": 0.1293,
+    "se": 0.0133,
+    "eaf": 0.2473,
+    "p": 3.227e-22,
+    "same_direction": true,
+    "nominal": true,
+    "gws": true
+   },
+   "FPG_EAS": {
+    "status": "lead_not_found"
+   }
+  }
+ }
+}

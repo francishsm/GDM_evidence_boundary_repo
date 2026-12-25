@@ -1,0 +1,177 @@
+{
+ "source": "Choi et al., HGG Advances 2024 (PMID 38310352), Tables S5/S6/S7, East Asian placenta eQTL (n=102), significant cis-eQTL q<0.05; supplementary files from Elsevier CDN direct links (1-s2.0-S2666247724000150-mmc5/6/7.xlsx); positions GRCh38; lead alignment: discovery effect allele vs variant ref/alt in variant_id. All comparisons are descriptive lead-level external-validity lookups, NOT causal inference and NOT independent GDM replication.",
+ "method_note": "lookups are exact: (a) lead gene among significant placenta eGenes (b) best cis-eQTL per lead gene with distance to lead variant and allele-aligned effect direction (c) any significant eQTL within 250 kb of lead (d) S7 novel variants per gene",
+ "enrichment": {
+  "k_lead_genes_placenta_eGene": 1,
+  "n_leads": 11,
+  "n_placenta_eGenes": 2703,
+  "background_p": 0.1386153846153846,
+  "binom_p_vs_background": 0.8062827838208747
+ },
+ "n_lead_genes_with_sig_cis_eqtl": 1,
+ "leads": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "chrom": "9",
+   "pos": 4292083,
+   "ensg": "ENSG00000107249",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 0,
+   "locus_250kb_top": []
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "chrom": "7",
+   "pos": 127613496,
+   "ensg": "ENSG00000106331",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 0,
+   "locus_250kb_top": []
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "chrom": "8",
+   "pos": 117179236,
+   "ensg": "ENSG00000164756",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 1,
+   "locus_250kb_top": [
+    {
+     "variant_id": "chr8_117339126_G_C",
+     "gene_id": "ENSG00000164758",
+     "dist": 159890,
+     "pval_nominal": 9.03256e-06,
+     "qval": 0.0301184
+    }
+   ]
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "chrom": "11",
+   "pos": 17393643,
+   "ensg": "ENSG00000187486",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 0,
+   "locus_250kb_top": []
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "chrom": "11",
+   "pos": 92964815,
+   "ensg": "ENSG00000134640",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 0,
+   "locus_250kb_top": []
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "chrom": "7",
+   "pos": 15023805,
+   "ensg": "ENSG00000136267",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 0,
+   "locus_250kb_top": []
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "chrom": "6",
+   "pos": 20680447,
+   "ensg": "ENSG00000145996",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 0,
+   "locus_250kb_top": []
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "chrom": "5",
+   "pos": 96391471,
+   "ensg": "ENSG00000175426",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 0,
+   "locus_250kb_top": []
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "chrom": "20",
+   "pos": 22576461,
+   "ensg": "ENSG00000125798",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 0,
+   "locus_250kb_top": []
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "chrom": "10",
+   "pos": 12260608,
+   "ensg": "ENSG00000165609",
+   "is_placenta_eGene": false,
+   "is_independent_eGene": false,
+   "locus_250kb_sig_eqtl_n": 2,
+   "locus_250kb_top": [
+    {
+     "variant_id": "chr10_12168176_C_T",
+     "gene_id": "ENSG00000065665",
+     "dist": 92432,
+     "pval_nominal": 4.48913e-06,
+     "qval": 0.0298063
+    },
+    {
+     "variant_id": "chr10_12296769_A_T",
+     "gene_id": "ENSG00000183049",
+     "dist": 36161,
+     "pval_nominal": 5.87251e-06,
+     "qval": 0.0359931
+    }
+   ]
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "chrom": "15",
+   "pos": 52295543,
+   "ensg": "ENSG00000128833",
+   "is_placenta_eGene": true,
+   "is_independent_eGene": false,
+   "best_eqtl": {
+    "variant_id": "chr15_52133543_A_G",
+    "tss_distance": -162255,
+    "pval_nominal": 2.20008e-07,
+    "qval": 0.00182308,
+    "slope": 0.862871,
+    "slope_se": 0.152395,
+    "n_sig_variants": 1,
+    "dist_to_lead_bp": 162000,
+    "lead_allele_aligned": null
+   },
+   "locus_250kb_sig_eqtl_n": 1,
+   "locus_250kb_top": [
+    {
+     "variant_id": "chr15_52133543_A_G",
+     "gene_id": "ENSG00000128833",
+     "dist": 162000,
+     "pval_nominal": 2.20008e-07,
+     "qval": 0.00182308
+    }
+   ]
+  }
+ ]
+}

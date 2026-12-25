@@ -1,0 +1,375 @@
+{
+ "source": "Fernandez-Jimenez N, Fore R, Cilleros-Portet A et al., Commun Biol 2022 (PMID 36446949), PACE meta-analysis of pre-pregnancy BMI and placental DNA methylation, Supplementary Data 3 (cell-type-adjusted model, N=2631); MOESM6 via Springer static-content ranged download; positions hg19/GRCh37, leads lifted via UCSC hg38ToHg19 (pyliftover)",
+ "method": "descriptive proximity: for every CpG with GRCh37 position, distance to nearest of the 11 Gu2025 GDM lead variants; lead-locus (\u00b1250 kb) CpGs and their ppBMI EWAS p-values vs genome-wide; plus gene-annotation cross (CpG mapped gene == lead gene); ppBMI is NOT GDM - boundary framing required",
+ "n_cpgs_with_pos": 419460,
+ "n_cpgs_annotated_to_lead_genes": 240,
+ "cpgs_on_lead_genes": [
+  {
+   "cpg": "cg00308440",
+   "chr": "chr7",
+   "pos": 14874108,
+   "p": 0.401849,
+   "beta": -0.000508,
+   "gene": "DGKB;DGKB",
+   "nearest": "DGKB"
+  },
+  {
+   "cpg": "cg00331096",
+   "chr": "chr20",
+   "pos": 22564947,
+   "p": 0.399642,
+   "beta": 1.6e-05,
+   "gene": "FOXA2;FOXA2;FOXA2",
+   "nearest": "FOXA2"
+  },
+  {
+   "cpg": "cg00446184",
+   "chr": "chr15",
+   "pos": 52569079,
+   "p": 0.900044,
+   "beta": 9e-06,
+   "gene": "MYO5C",
+   "nearest": "MYO5C"
+  },
+  {
+   "cpg": "cg00528572",
+   "chr": "chr11",
+   "pos": 92703433,
+   "p": 0.316911,
+   "beta": 0.000305,
+   "gene": "MTNR1B",
+   "nearest": "MTNR1B"
+  },
+  {
+   "cpg": "cg00586909",
+   "chr": "chr6",
+   "pos": 20534671,
+   "p": 0.53369,
+   "beta": 1.4e-05,
+   "gene": "CDKAL1",
+   "nearest": "CDKAL1"
+  },
+  {
+   "cpg": "cg00637687",
+   "chr": "chr5",
+   "pos": 95768915,
+   "p": 0.578781,
+   "beta": -0.000164,
+   "gene": "PCSK1;PCSK1",
+   "nearest": "PCSK1"
+  },
+  {
+   "cpg": "cg00682125",
+   "chr": "chr6",
+   "pos": 20999098,
+   "p": 0.837105,
+   "beta": 7e-06,
+   "gene": "CDKAL1",
+   "nearest": "CDKAL1"
+  },
+  {
+   "cpg": "cg00959249",
+   "chr": "chr5",
+   "pos": 95768997,
+   "p": 0.493854,
+   "beta": -7.5e-05,
+   "gene": "PCSK1",
+   "nearest": "PCSK1"
+  },
+  {
+   "cpg": "cg01019188",
+   "chr": "chr7",
+   "pos": 14809526,
+   "p": 0.953315,
+   "beta": 2e-05,
+   "gene": "DGKB;DGKB",
+   "nearest": "DGKB"
+  },
+  {
+   "cpg": "cg01151424",
+   "chr": "chr11",
+   "pos": 17411006,
+   "p": 0.263554,
+   "beta": -6.7e-05,
+   "gene": "KCNJ11;KCNJ11",
+   "nearest": "KCNJ11"
+  },
+  {
+   "cpg": "cg01153817",
+   "chr": "chr11",
+   "pos": 17409509,
+   "p": 0.673867,
+   "beta": 0.000124,
+   "gene": "KCNJ11;KCNJ11",
+   "nearest": "KCNJ11"
+  },
+  {
+   "cpg": "cg01619345",
+   "chr": "chr9",
+   "pos": 4297433,
+   "p": 0.51135,
+   "beta": 0.000167,
+   "gene": "GLIS3",
+   "nearest": "GLIS3"
+  },
+  {
+   "cpg": "cg01722932",
+   "chr": "chr11",
+   "pos": 92702653,
+   "p": 0.015024,
+   "beta": 0.000403,
+   "gene": "MTNR1B",
+   "nearest": "MTNR1B"
+  },
+  {
+   "cpg": "cg01777575",
+   "chr": "chr20",
+   "pos": 22566140,
+   "p": 0.786081,
+   "beta": -1.8e-05,
+   "gene": "FOXA2;FOXA2",
+   "nearest": "FOXA2"
+  },
+  {
+   "cpg": "cg01868896",
+   "chr": "chr15",
+   "pos": 52581521,
+   "p": 0.030099,
+   "beta": -0.000205,
+   "gene": "MYO5C",
+   "nearest": "MYO5C"
+  },
+  {
+   "cpg": "cg01999908",
+   "chr": "chr7",
+   "pos": 127256920,
+   "p": 0.091377,
+   "beta": 0.000406,
+   "gene": "PAX4",
+   "nearest": "PAX4"
+  },
+  {
+   "cpg": "cg02115960",
+   "chr": "chr5",
+   "pos": 95769079,
+   "p": 0.271374,
+   "beta": 0.000462,
+   "gene": "PCSK1",
+   "nearest": "PCSK1"
+  },
+  {
+   "cpg": "cg02123262",
+   "chr": "chr6",
+   "pos": 20879651,
+   "p": 0.739981,
+   "beta": 8e-06,
+   "gene": "CDKAL1",
+   "nearest": "CDKAL1"
+  },
+  {
+   "cpg": "cg02630694",
+   "chr": "chr10",
+   "pos": 12236833,
+   "p": 0.070777,
+   "beta": -5.1e-05,
+   "gene": "CDC123;NUDT5",
+   "nearest": "NUDT5"
+  },
+  {
+   "cpg": "cg02642117",
+   "chr": "chr6",
+   "pos": 21033836,
+   "p": 0.585378,
+   "beta": -7.5e-05,
+   "gene": "CDKAL1",
+   "nearest": "CDKAL1"
+  },
+  {
+   "cpg": "cg03229767",
+   "chr": "chr7",
+   "pos": 14415317,
+   "p": 0.604699,
+   "beta": 0.000306,
+   "gene": "DGKB;DGKB",
+   "nearest": "DGKB"
+  },
+  {
+   "cpg": "cg03326689",
+   "chr": "chr15",
+   "pos": 52588171,
+   "p": 0.241871,
+   "beta": 2.5e-05,
+   "gene": "MYO5C",
+   "nearest": "MYO5C"
+  },
+  {
+   "cpg": "cg03390300",
+   "chr": "chr6",
+   "pos": 20629968,
+   "p": 0.539978,
+   "beta": 2.7e-05,
+   "gene": "CDKAL1",
+   "nearest": "CDKAL1"
+  },
+  {
+   "cpg": "cg03477240",
+   "chr": "chr6",
+   "pos": 20583779,
+   "p": 0.419226,
+   "beta": -0.000205,
+   "gene": "CDKAL1",
+   "nearest": "CDKAL1"
+  },
+  {
+   "cpg": "cg03523917",
+   "chr": "chr6",
+   "pos": 20662519,
+   "p": 0.263902,
+   "beta": -0.000153,
+   "gene": "CDKAL1",
+   "nearest": "CDKAL1"
+  },
+  {
+   "cpg": "cg03774514",
+   "chr": "chr20",
+   "pos": 22563702,
+   "p": 0.098985,
+   "beta": -0.000719,
+   "gene": "FOXA2;FOXA2",
+   "nearest": "FOXA2"
+  },
+  {
+   "cpg": "cg03864215",
+   "chr": "chr11",
+   "pos": 17408437,
+   "p": 0.876941,
+   "beta": -2.2e-05,
+   "gene": "KCNJ11;KCNJ11;KCNJ11",
+   "nearest": "KCNJ11"
+  },
+  {
+   "cpg": "cg03965620",
+   "chr": "chr10",
+   "pos": 12238232,
+   "p": 0.786259,
+   "beta": -7e-06,
+   "gene": "CDC123;CDC123;NUDT5",
+   "nearest": "CDC123"
+  },
+  {
+   "cpg": "cg03970229",
+   "chr": "chr11",
+   "pos": 92702507,
+   "p": 0.506041,
+   "beta": 0.000216,
+   "gene": "MTNR1B",
+   "nearest": "MTNR1B"
+  },
+  {
+   "cpg": "cg04010205",
+   "chr": "chr9",
+   "pos": 4118274,
+   "p": 0.644518,
+   "beta": -0.000104,
+   "gene": "GLIS3;GLIS3",
+   "nearest": "GLIS3"
+  }
+ ],
+ "n_cpgs_within_250kb_of_lead": 709,
+ "n_bonferroni_sig_within_250kb": 0,
+ "nearest_top": [],
+ "genome_top10": [
+  {
+   "cpg": "cg08219219",
+   "chr": "chr19",
+   "pos": 15337971,
+   "p": 5.05e-11,
+   "gene": "EPHX3;EPHX3"
+  },
+  {
+   "cpg": "cg14704941",
+   "chr": "chr11",
+   "pos": 19224659,
+   "p": 5.33e-10,
+   "gene": "CSRP3;CSRP3"
+  },
+  {
+   "cpg": "cg04724807",
+   "chr": "chr14",
+   "pos": 62396305,
+   "p": 9.12e-10,
+   "gene": ""
+  },
+  {
+   "cpg": "cg00423969",
+   "chr": "chr2",
+   "pos": 97359879,
+   "p": 1.07e-09,
+   "gene": "FER1L5;FER1L5"
+  },
+  {
+   "cpg": "cg26433445",
+   "chr": "chr16",
+   "pos": 81764289,
+   "p": 3.92e-09,
+   "gene": ""
+  },
+  {
+   "cpg": "cg15933729",
+   "chr": "chr11",
+   "pos": 27504612,
+   "p": 4.84e-09,
+   "gene": ""
+  },
+  {
+   "cpg": "cg15258080",
+   "chr": "chr10",
+   "pos": 71091204,
+   "p": 7.91e-09,
+   "gene": "HK1;HK1;HK1;HK1;HK1"
+  },
+  {
+   "cpg": "cg03603866",
+   "chr": "chr13",
+   "pos": 107027625,
+   "p": 1.16e-08,
+   "gene": ""
+  },
+  {
+   "cpg": "cg14143441",
+   "chr": "chr8",
+   "pos": 134387493,
+   "p": 1.55e-08,
+   "gene": ""
+  },
+  {
+   "cpg": "cg08539067",
+   "chr": "chr3",
+   "pos": 49395985,
+   "p": 2.84e-08,
+   "gene": "GPX1;GPX1"
+  }
+ ],
+ "lead_genes": [
+  "GLIS3",
+  "PAX4",
+  "SLC30A8",
+  "KCNJ11",
+  "MTNR1B",
+  "DGKB",
+  "CDKAL1",
+  "PCSK1",
+  "FOXA2",
+  "NUDT5",
+  "MYO5C"
+ ],
+ "mw_lead_vs_background": {
+  "n_lead_cpgs": 240,
+  "n_background": 419220,
+  "median_logp_lead": 0.3834614733458313,
+  "median_logp_background": 0.3425769696254922,
+  "mannwhitney_p": 0.16022599564725515
+ },
+ "bonf_expected_at_lead_loci": 0.04563724789014447,
+ "bonf_observed": 0
+}

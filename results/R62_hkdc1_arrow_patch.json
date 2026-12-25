@@ -1,0 +1,20 @@
+{
+  "round": "R62",
+  "date": "2026-12-25",
+  "scope": "user-reported defect in Figure 3 panel A (HKDC1 six-stage chain): the horizontal connector between Stage 5 (Cross-population fine-mapping, SuSiEx) and Stage 4 (Credible-set colocalization, SuSiE) was a double-headed arrow crossing BOTH box interiors and striking through the SuSiEx/SuSiE title line; Stage 6 - Stage 5 gap had no connector at all",
+  "source_note": "panel A derives from user-provided PNG (R46 registry: no drawing script exists), so the fix was raster surgery, not regeneration",
+  "method": {
+    "erase": "neutral-gray pixel mask (r=g=b within 10, 55<=v<=205) in band y=806-850, x=933-2316 (offending arrow measured: line rows y=825-829, arrowheads y~815-839, span x=943-2304; line rows verified to contain zero text-colored pixels, so no glyph was under the line)",
+    "fill_restore": "erased pixels inside Stage 5 restored to box fill (253,242,224), inside Stage 4 to (230,244,234), gap to white",
+    "redraw": "two clean left-pointing arrows (85,85,85) confined to the inter-box gaps: Stage 4 -> Stage 5 (x 1594-1659) and Stage 5 -> Stage 6 (x 862-927), line y=827 (5 px), arrowhead 32x30 px, matching top-row arrow style; chain flow 1->2->3->4->5->6 now complete"
+  },
+  "no_change": "top row arrows, Stage 3->4 down arrow, both negative-control note boxes, all footnotes, panels B/C, figure dimensions (2835x3211) and display extent untouched; no caption or body-text change needed",
+  "verification_after_editing": {
+    "in_doc_pixels": "word/media/image3.png byte-identical to fig3_fixed.png (pixel-level comparison passed)",
+    "pairing": "4 drawings == 4 captions Figure1-4, 1:1 intact",
+    "md5_after": {"投稿稿件_Frontiers英文稿_压缩投稿版.docx": "0a2cf8da341ce6bd2453a83c1b5e19f1"},
+    "figure_package": "/workspace/投稿图片合规版_R61/Figure3.png replaced with patched version (md5 53e234ed822a6eeb7008ff3a2555063b); manifest.json figure 3 patch_note added"
+  },
+  "backup": "/workspace/存档_R62箭头修复前_20261225_0257/ (main manuscript byte copy, md5_before ad73b09d29a1139226fa1181d5e76f69 = R61 final)",
+  "editor_channel": "editor_sdk (doc_replace_image on slot idx 40112); image edited with PIL"
+}

@@ -1,0 +1,8 @@
+{
+ "check": "R26 locus check: CDKAL1 promoter's only distal assigned islet enhancer (Miguel-Escalada DS2, GRCh38 chr6:24,207,580-24,208,332) vs PCSK1 independent signal",
+ "enhancer_region": "chr6:24207580-24208332 (GRCh38), falls entirely within DCDC2 gene body (24,171,747-24,383,300, minus strand, protein_coding)",
+ "pcsk1_signal": "rs2882298 chr5:95,727,175 / rs3822683 chr5:96,080,883 (GRCh37) - different chromosome, no positional overlap possible; intrachromosomal pcHi-C baits cannot span chr5-chr6",
+ "dcdc2_prior_gwas": "GWAS Catalog gene page (52 associations): general cognitive ability, information processing speed, estimated glomerular filtration rate, intelligence - ZERO diabetes/glucose/glycemic/metabolic associations",
+ "nearest_gwas_variant_to_enhancer": "rs10806984 chr6:24,181,603 (cognitive ability, z-score) ~26kb away",
+ "conclusion": "Negative check, recorded as boundary reinforcement: the only distal enhancer 3D-assigned to the CDKAL1 promoter in islet pcHi-C sits at a non-glycemic locus (DCDC2), consistent with the fetal-context / non-islet-intrinsic interpretation of the CDKAL1 credible set; the PCSK1 independent-signal conclusion is unaffected."
+}

@@ -1,0 +1,476 @@
+{
+ "source_A": "Kawahara T et al., J Hum Genet 70:265-273 (2025), PMID 40119124, Tohoku Medical Megabank TMM BirThree Cohort, 20,399 Japanese women GDM GWAS, Supplementary Table 6 (3 GWS + 26 suggestive loci, GRCh37); full sumstats declared for J-Morp upload but not yet public (jMorp SPA probed, no /api sumstats endpoint)",
+ "source_B": "Gu2025 discovery-cohort full sumstats GCST90566419_full.tsv.gz (n=79,869, 248MB, cached from R11/R12 downloads)",
+ "method": "two-directional locus cross: (A) all TMM GWS/suggestive rsIDs exact-matched in Gu2025 full sumstats; (B) 11 Gu2025 leads checked against TMM S6 table by exact rsID; independence: different cohort (China NIPT vs Japan TMM), different team, no sample overlap - genuine independent East-Asian cross",
+ "novelty_check": "no prior study cross-references Gu2025 leads with TMM Japanese GDM GWAS (literature search 2026-12-23); TMM paper is 2025-03, too recent to be incorporated anywhere",
+ "tmm_loci": [
+  {
+   "rs": "rs7643571",
+   "chr37": "3",
+   "pos37": 70262818,
+   "alleles": "A>T",
+   "or_": 1.55,
+   "p": 1.32e-08,
+   "gene": "MDFIC2",
+   "freq": "0.11"
+  },
+  {
+   "rs": "",
+   "chr37": "3",
+   "pos37": 70261949,
+   "alleles": "C>CT",
+   "or_": 1.54,
+   "p": 1.66e-08,
+   "gene": "MDFIC2",
+   "freq": "0.11"
+  },
+  {
+   "rs": "rs189204633",
+   "chr37": "7",
+   "pos37": 12374773,
+   "alleles": "T>A",
+   "or_": 3.85,
+   "p": 2.08e-08,
+   "gene": "VWDE",
+   "freq": "0.01"
+  },
+  {
+   "rs": "rs6790613",
+   "chr37": "3",
+   "pos37": 70285244,
+   "alleles": "A>C",
+   "or_": 1.52,
+   "p": 6.04e-08,
+   "gene": "MDFIC2",
+   "freq": "0.11"
+  },
+  {
+   "rs": "rs79632797",
+   "chr37": "6",
+   "pos37": 90700531,
+   "alleles": "A>G",
+   "or_": 1.55,
+   "p": 7.29e-07,
+   "gene": "BACH2",
+   "freq": "0.10"
+  },
+  {
+   "rs": "rs35432242",
+   "chr37": "3",
+   "pos37": 70247707,
+   "alleles": "T>A",
+   "or_": 1.54,
+   "p": 1.21e-07,
+   "gene": "MDFIC2",
+   "freq": "0.10"
+  },
+  {
+   "rs": "rs36049168",
+   "chr37": "3",
+   "pos37": 70246023,
+   "alleles": "T>C",
+   "or_": 1.53,
+   "p": 1.22e-07,
+   "gene": "MDFIC2",
+   "freq": "0.10"
+  },
+  {
+   "rs": "rs6549297",
+   "chr37": "3",
+   "pos37": 70242154,
+   "alleles": "G>T",
+   "or_": 1.54,
+   "p": 1.52e-07,
+   "gene": "None",
+   "freq": "0.10"
+  },
+  {
+   "rs": "rs4564939",
+   "chr37": "3",
+   "pos37": 70229761,
+   "alleles": "A>G",
+   "or_": 1.56,
+   "p": 3.76e-07,
+   "gene": "None",
+   "freq": "0.09"
+  },
+  {
+   "rs": "",
+   "chr37": "6",
+   "pos37": 90701198,
+   "alleles": "G>GCACACA",
+   "or_": 1.54,
+   "p": 3.78e-07,
+   "gene": "None",
+   "freq": "0.09"
+  },
+  {
+   "rs": "rs4525829",
+   "chr37": "3",
+   "pos37": 70249865,
+   "alleles": "C>G",
+   "or_": 1.52,
+   "p": 3.81e-07,
+   "gene": "None",
+   "freq": "0.10"
+  },
+  {
+   "rs": "rs76088755",
+   "chr37": "6",
+   "pos37": 90699907,
+   "alleles": "C>T",
+   "or_": 1.54,
+   "p": 6.31e-07,
+   "gene": "BACH2",
+   "freq": "0.09"
+  },
+  {
+   "rs": "rs12662215",
+   "chr37": "6",
+   "pos37": 90701101,
+   "alleles": "C>A",
+   "or_": 1.52,
+   "p": 6.46e-07,
+   "gene": "BACH2",
+   "freq": "0.09"
+  },
+  {
+   "rs": "rs3732496",
+   "chr37": "3",
+   "pos37": 124839554,
+   "alleles": "T>C",
+   "or_": 2.17,
+   "p": 6.45e-07,
+   "gene": "SLC12A8",
+   "freq": "0.02"
+  },
+  {
+   "rs": "rs80164086",
+   "chr37": "6",
+   "pos37": 90702088,
+   "alleles": "T>G",
+   "or_": 1.52,
+   "p": 6.86e-07,
+   "gene": "BACH2",
+   "freq": "0.09"
+  },
+  {
+   "rs": "rs76518489",
+   "chr37": "6",
+   "pos37": 90702524,
+   "alleles": "A>T",
+   "or_": 1.52,
+   "p": 7.07e-07,
+   "gene": "BACH2",
+   "freq": "0.09"
+  },
+  {
+   "rs": "",
+   "chr37": "4",
+   "pos37": 59682352,
+   "alleles": "GAA>GA",
+   "or_": 0.73,
+   "p": 7.29e-07,
+   "gene": "None",
+   "freq": "0.20"
+  },
+  {
+   "rs": "",
+   "chr37": "4",
+   "pos37": 59678759,
+   "alleles": "A>AT",
+   "or_": 1.38,
+   "p": 7.47e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "rs13140955",
+   "chr37": "4",
+   "pos37": 59673434,
+   "alleles": "G>A",
+   "or_": 1.39,
+   "p": 7.5e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "rs12500238",
+   "chr37": "4",
+   "pos37": 59685846,
+   "alleles": "A>G",
+   "or_": 1.38,
+   "p": 7.65e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "rs1327288001",
+   "chr37": "7",
+   "pos37": 111706785,
+   "alleles": "T>C",
+   "or_": 2.52,
+   "p": 7.73e-07,
+   "gene": "DOCK4",
+   "freq": "0.01"
+  },
+  {
+   "rs": "rs72633365",
+   "chr37": "4",
+   "pos37": 59687295,
+   "alleles": "C>T",
+   "or_": 1.39,
+   "p": 8.32e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "",
+   "chr37": "4",
+   "pos37": 59682352,
+   "alleles": "GA>G",
+   "or_": 0.72,
+   "p": 8.32e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "rs13123079",
+   "chr37": "4",
+   "pos37": 59673433,
+   "alleles": "T>C",
+   "or_": 1.38,
+   "p": 8.5e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "",
+   "chr37": "4",
+   "pos37": 59672393,
+   "alleles": "CT>G",
+   "or_": 1.38,
+   "p": 8.5e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "rs72633359",
+   "chr37": "4",
+   "pos37": 59673190,
+   "alleles": "T>C",
+   "or_": 1.38,
+   "p": 8.5e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "rs34476882",
+   "chr37": "4",
+   "pos37": 59675523,
+   "alleles": "T>C",
+   "or_": 1.38,
+   "p": 8.59e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "rs34900314",
+   "chr37": "4",
+   "pos37": 59684672,
+   "alleles": "A>G",
+   "or_": 1.38,
+   "p": 8.76e-07,
+   "gene": "None",
+   "freq": "0.18"
+  },
+  {
+   "rs": "rs12503676",
+   "chr37": "4",
+   "pos37": 59685696,
+   "alleles": "G>T",
+   "or_": 1.37,
+   "p": 9.42e-07,
+   "gene": "None",
+   "freq": "0.18"
+  }
+ ],
+ "tmm_gws_in_gu2025": {
+  "rs3732496": {
+   "beta": 0.0214,
+   "se": 0.2784,
+   "p_gu": 0.9387,
+   "ea": "T",
+   "oa": "C",
+   "af": "0.9916"
+  },
+  "rs4564939": {
+   "beta": 0.0577,
+   "se": 0.027,
+   "p_gu": 0.03286,
+   "ea": "A",
+   "oa": "G",
+   "af": "0.867"
+  },
+  "rs6549297": {
+   "beta": -0.0539,
+   "se": 0.0267,
+   "p_gu": 0.04376,
+   "ea": "T",
+   "oa": "G",
+   "af": "0.133"
+  },
+  "rs36049168": {
+   "beta": 0.0455,
+   "se": 0.0269,
+   "p_gu": 0.09067,
+   "ea": "T",
+   "oa": "C",
+   "af": "0.8655"
+  },
+  "rs35432242": {
+   "beta": -0.0481,
+   "se": 0.0269,
+   "p_gu": 0.07421,
+   "ea": "A",
+   "oa": "T",
+   "af": "0.1341"
+  },
+  "rs4525829": {
+   "beta": 0.0641,
+   "se": 0.0283,
+   "p_gu": 0.02341,
+   "ea": "C",
+   "oa": "G",
+   "af": "0.8797"
+  },
+  "rs7643571": {
+   "beta": 0.0519,
+   "se": 0.0287,
+   "p_gu": 0.07066,
+   "ea": "A",
+   "oa": "T",
+   "af": "0.8733"
+  },
+  "rs6790613": {
+   "beta": 0.0548,
+   "se": 0.0296,
+   "p_gu": 0.06371,
+   "ea": "A",
+   "oa": "C",
+   "af": "0.8726"
+  },
+  "rs72633359": {
+   "beta": 0.0032,
+   "se": 0.0206,
+   "p_gu": 0.8778,
+   "ea": "T",
+   "oa": "C",
+   "af": "0.8158"
+  },
+  "rs13123079": {
+   "beta": 0.0043,
+   "se": 0.0206,
+   "p_gu": 0.835,
+   "ea": "T",
+   "oa": "C",
+   "af": "0.8159"
+  },
+  "rs13140955": {
+   "beta": -0.0057,
+   "se": 0.0206,
+   "p_gu": 0.784,
+   "ea": "A",
+   "oa": "G",
+   "af": "0.183"
+  },
+  "rs34476882": {
+   "beta": 0.0048,
+   "se": 0.0205,
+   "p_gu": 0.8139,
+   "ea": "T",
+   "oa": "C",
+   "af": "0.8158"
+  },
+  "rs12503676": {
+   "beta": -0.0031,
+   "se": 0.0205,
+   "p_gu": 0.8787,
+   "ea": "T",
+   "oa": "G",
+   "af": "0.1844"
+  },
+  "rs12500238": {
+   "beta": 0.0056,
+   "se": 0.0205,
+   "p_gu": 0.784,
+   "ea": "A",
+   "oa": "G",
+   "af": "0.8157"
+  },
+  "rs72633365": {
+   "beta": -0.0065,
+   "se": 0.0205,
+   "p_gu": 0.7525,
+   "ea": "T",
+   "oa": "C",
+   "af": "0.1839"
+  },
+  "rs76088755": {
+   "beta": -0.0341,
+   "se": 0.0399,
+   "p_gu": 0.3934,
+   "ea": "T",
+   "oa": "C",
+   "af": "0.0857"
+  },
+  "rs79632797": {
+   "beta": 0.0184,
+   "se": 0.035,
+   "p_gu": 0.5979,
+   "ea": "A",
+   "oa": "G",
+   "af": "0.8791"
+  },
+  "rs12662215": {
+   "beta": -0.0158,
+   "se": 0.0353,
+   "p_gu": 0.6553,
+   "ea": "A",
+   "oa": "C",
+   "af": "0.0878"
+  },
+  "rs80164086": {
+   "beta": 0.0384,
+   "se": 0.0356,
+   "p_gu": 0.2807,
+   "ea": "T",
+   "oa": "G",
+   "af": "0.9121"
+  },
+  "rs76518489": {
+   "beta": 0.0269,
+   "se": 0.0346,
+   "p_gu": 0.4363,
+   "ea": "A",
+   "oa": "T",
+   "af": "0.9121"
+  },
+  "rs189204633": {
+   "beta": 0.1029,
+   "se": 0.0822,
+   "p_gu": 0.2104,
+   "ea": "A",
+   "oa": "T",
+   "af": "0.0256"
+  }
+ },
+ "tmm_snps_not_in_gu2025": [
+  "rs1327288001",
+  "rs34900314"
+ ],
+ "gu2025_leads_in_tmm_table": [],
+ "gu2025_lead_rough_window_hits": [],
+ "n_gu_rows_scanned": 12713696,
+ "interpretation_note": "see R20 report; direction of effect for MDFIC2/BACH2 in Chinese GDM requires allele alignment before any consistency claim"
+}

@@ -1,0 +1,36 @@
+{
+ "lead_rsid": "rs149336329",
+ "window": "±50kb",
+ "n_snps": 165,
+ "H4_full_window_50kb": 0.8278,
+ "H4_full_region_100kb": 0.7531,
+ "H4_p12e5": 0.8278,
+ "H4_p12e6": 0.3247,
+ "lead_sharedP": 0.3372,
+ "lead_shared_rank": 1,
+ "top_shared_snps": [
+  {
+   "snp": "rs149336329",
+   "sharedP": 0.3372
+  },
+  {
+   "snp": "rs77023030",
+   "sharedP": 0.1558
+  },
+  {
+   "snp": "rs4776030",
+   "sharedP": 0.1341
+  },
+  {
+   "snp": "rs8042385",
+   "sharedP": 0.1294
+  },
+  {
+   "snp": "rs80072979",
+   "sharedP": 0.0759
+  }
+ ],
+ "leave_lead_out_H4": 0.8284,
+ "leave_top_out_H4": 0.8313,
+ "interpretation": "±50kb窗口使H4升至0.828(>0.8)，但p12=1e-6时降至0.325，先验敏感。lead SNP rs149336329为共享因果后验最高者(PP=0.337)，但后验分散于多个相关SNP，不能断言lead即因果；留一后H4稳定说明单一信号含多因果候选；胎盘eQTL n=102效能有限(最小P=2e-5)。结论：支持MYO5C区域存在GDM-胎盘共享信号，但为提示性精细定位，非确证因果。"
+}

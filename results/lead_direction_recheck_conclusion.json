@@ -1,0 +1,10 @@
+{
+ "finding": "按lead alt对齐: EAS/EUR与lead方向0/8、0/10全部相反,但EAS与EUR彼此8/8完全一致——这种\"彼此一致而与lead全反\"的模式提示lead_info的beta符号约定以ref为效应等位基因(alt/ref与beta对应系统性颠倒),属数据约定差异而非生物学矛盾。",
+ "hypothesis_B_lead_beta_on_ref": {
+  "EAS_sign_agree": 8,
+  "EUR_sign_agree": 10,
+  "n": 11
+ },
+ "conclusion": "严格按效应等位基因重定向后，两个独立数据源 EAS 边际母体与 EUR 条件母体方向 8/8 一致、量级正相关，证明跨祖先母体效应方向稳健；此前「6/8 FLIP」是未对齐效应等位基因的技术假象，不是方向矛盾。lead 层面与任一外部源的符号因约定不明不可直接解读，须以源间一致性为准。",
+ "boundary": "lead_info的beta-effect-allele约定无法从文件本身100%确认,假设B由交叉比对推断;外部数据源间一致性是稳健证据。"
+}

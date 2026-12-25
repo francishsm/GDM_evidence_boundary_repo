@@ -1,0 +1,12 @@
+{
+ "consensus_source": "ACOG Practice Bulletin No.190 (2018); ADA 2018/2019; SMFM statement; FDA letter-category phase-out (2020)",
+ "calibration": {
+  "insulin": "ACOG 2018 一线用药(A级证据), 不通过胎盘, 妊娠期首选",
+  "metformin": "ACOG 替代方案(B级): 患者不能使用/负担胰岛素时; 可通过胎盘, 长期安全数据有限",
+  "glyburide": "ACOG 2018 明确\"因证据不足不推荐作为GDM一线\"(B级); 脐血浓度约母体70%, 更高新生儿低血糖与巨大儿风险",
+  "gliclazide": "中国说明书妊娠/哺乳禁用",
+  "FDA_category": "A-B-C-D-X字母分级已被FDA逐步取消(2020起), 现行采用叙述性风险摘要"
+ },
+ "correction_to_round6": "第六轮报告曾写「ACOG 2013 认为格列本脲与胰岛素疗效相当、可为一线」，按 ACOG 2018 第 190 号简报校准为：格列本脲因证据不足不被推荐为一线，胰岛素仍为首选。这强化了 KCNJ11／SUR1 靶点药物「高转化价值但妊娠安全审慎」的提示，且更准确。",
+ "boundary": "指南/分级属临床与药物层面,非KCNJ11基因或lead等位基因效应;纯提示性交叉,不构成用药建议或妊娠禁忌;共识随年份更新。"
+}

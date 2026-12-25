@@ -1,0 +1,249 @@
+{
+ "rs9368222": {
+  "gene": "CDKAL1",
+  "n_vids": 2,
+  "statuses": [
+   "chr6_20686765_C_A_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20686765_C_A_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686765_C_A_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20686765_C_A_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20686765_C_A_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr6_20686765_C_A_b38: FAILED-ALL",
+   "chr6_20686765_C_T_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20686765_C_T_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686765_C_T_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686765_C_T_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20686765_C_T_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686765_C_T_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs7766070": {
+  "gene": "CDKAL1",
+  "n_vids": 3,
+  "statuses": [
+   "chr6_20686342_C_A_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_A_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686342_C_A_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686342_C_A_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_A_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686342_C_A_b38: FAILED-ALL",
+   "chr6_20686342_C_G_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686342_C_G_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_G_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_G_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_G_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686342_C_G_b38: FAILED-ALL",
+   "chr6_20686342_C_T_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686342_C_T_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_T_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_T_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_T_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr6_20686342_C_T_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs9348441": {
+  "gene": "CDKAL1",
+  "n_vids": 1,
+  "statuses": [
+   "chr6_20680447_T_A_b38: att0 TimeoutError('The read operation timed out')",
+   "chr6_20680447_T_A_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20680447_T_A_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20680447_T_A_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20680447_T_A_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20680447_T_A_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs4710941": {
+  "gene": "CDKAL1",
+  "n_vids": 2,
+  "statuses": [
+   "chr6_20693997_C_G_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20693997_C_G_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20693997_C_G_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20693997_C_G_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20693997_C_G_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr6_20693997_C_G_b38: FAILED-ALL",
+   "chr6_20693997_C_T_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20693997_C_T_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20693997_C_T_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20693997_C_T_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20693997_C_T_b38: att4 TimeoutError('The read operation timed out')",
+   "chr6_20693997_C_T_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs67131976": {
+  "gene": "CDKAL1",
+  "n_vids": 3,
+  "statuses": [
+   "chr6_20686647_C_A_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_A_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_A_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_A_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_A_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686647_C_A_b38: FAILED-ALL",
+   "chr6_20686647_C_G_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_G_b38: att1 TimeoutError('The read operation timed out')",
+   "chr6_20686647_C_G_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686647_C_G_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686647_C_G_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_G_b38: FAILED-ALL",
+   "chr6_20686647_C_T_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_T_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_T_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_T_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20686647_C_T_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20686647_C_T_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs9350271": {
+  "gene": "CDKAL1",
+  "n_vids": 3,
+  "statuses": [
+   "chr6_20682933_G_A_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20682933_G_A_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20682933_G_A_b38: att2 TimeoutError('The read operation timed out')",
+   "chr6_20682933_G_A_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_A_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20682933_G_A_b38: FAILED-ALL",
+   "chr6_20682933_G_C_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20682933_G_C_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20682933_G_C_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_C_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_C_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_C_b38: FAILED-ALL",
+   "chr6_20682933_G_T_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_T_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_T_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_T_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_T_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr6_20682933_G_T_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs35261542": {
+  "gene": "CDKAL1",
+  "n_vids": 1,
+  "statuses": [
+   "chr6_20675561_C_A_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr6_20675561_C_A_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20675561_C_A_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20675561_C_A_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr6_20675561_C_A_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20675561_C_A_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs10440833": {
+  "gene": "CDKAL1",
+  "n_vids": 2,
+  "statuses": [
+   "chr6_20687890_T_A_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20687890_T_A_b38: att1 TimeoutError('The read operation timed out')",
+   "chr6_20687890_T_A_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20687890_T_A_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20687890_T_A_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr6_20687890_T_A_b38: FAILED-ALL",
+   "chr6_20687890_T_G_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20687890_T_G_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20687890_T_G_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr6_20687890_T_G_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr6_20687890_T_G_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr6_20687890_T_G_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs10758593": {
+  "gene": "GLIS3",
+  "n_vids": 1,
+  "statuses": [
+   "chr9_4292083_G_A_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr9_4292083_G_A_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr9_4292083_G_A_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr9_4292083_G_A_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4292083_G_A_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4292083_G_A_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs10116772": {
+  "gene": "GLIS3",
+  "n_vids": 2,
+  "statuses": [
+   "chr9_4290541_C_A_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr9_4290541_C_A_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr9_4290541_C_A_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290541_C_A_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290541_C_A_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr9_4290541_C_A_b38: FAILED-ALL",
+   "chr9_4290541_C_T_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290541_C_T_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr9_4290541_C_T_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290541_C_T_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr9_4290541_C_T_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr9_4290541_C_T_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs4237150": {
+  "gene": "GLIS3",
+  "n_vids": 3,
+  "statuses": [
+   "chr9_4290085_G_A_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_A_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_A_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_A_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_A_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr9_4290085_G_A_b38: FAILED-ALL",
+   "chr9_4290085_G_C_b38: att0 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_C_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_C_b38: att2 <HTTPError 404: 'Not Found'>",
+   "chr9_4290085_G_C_b38: att3 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_C_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr9_4290085_G_C_b38: FAILED-ALL",
+   "chr9_4290085_G_T_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr9_4290085_G_T_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr9_4290085_G_T_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_T_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr9_4290085_G_T_b38: att4 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290085_G_T_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "rs6476839": {
+  "gene": "GLIS3",
+  "n_vids": 2,
+  "statuses": [
+   "chr9_4290823_A_C_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr9_4290823_A_C_b38: att1 <HTTPError 404: 'Not Found'>",
+   "chr9_4290823_A_C_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290823_A_C_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr9_4290823_A_C_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr9_4290823_A_C_b38: FAILED-ALL",
+   "chr9_4290823_A_T_b38: att0 <HTTPError 404: 'Not Found'>",
+   "chr9_4290823_A_T_b38: att1 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290823_A_T_b38: att2 <HTTPError 502: 'Bad Gateway'>",
+   "chr9_4290823_A_T_b38: att3 <HTTPError 404: 'Not Found'>",
+   "chr9_4290823_A_T_b38: att4 <HTTPError 404: 'Not Found'>",
+   "chr9_4290823_A_T_b38: FAILED-ALL"
+  ],
+  "n_eqtl_hits": 0,
+  "hits": []
+ },
+ "VALIDITY": "INVALID: GTEx portal v2 API was in widespread intermittent failure (502/404 alternating) during the re-run; 200-with-empty-body responses are not trustworthy negatives. Superseded by R26_gtex_signif_local.json (local scan of official GTEx_Analysis_v8_eQTL.tar signif files)."
+}

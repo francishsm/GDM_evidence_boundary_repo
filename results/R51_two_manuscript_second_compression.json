@@ -1,0 +1,43 @@
+{
+  "round": "R51",
+  "date": "2026-12-24",
+  "task": "Second-pass compression of the two submission manuscripts (main + methods) per user request: shorten Methods, Results, Discussion, Conclusion, figure captions and table notes; remove within-document redundancy and duplicated recaps.",
+  "pre_compression_backup": "/workspace/存档_二次压缩前_20261224/ (byte-identical copies of both manuscripts taken before any edit)",
+  "main_manuscript": {
+    "file": "/workspace/投稿稿件_Frontiers英文稿_压缩投稿版.docx",
+    "words_before": 12135,
+    "words_after": 9361,
+    "word_count_line_updated": "Word count: 9,789; Figures: 10; Tables: 6 (9,789 = paragraph words + table-cell words, same convention as pre-compression count 12,563)",
+    "paragraphs_deleted": [
+      "[12] abstract Conclusion orphan fragment (merged into the Conclusion paragraph)",
+      "[32] 'Organization of the Results' (verbatim duplicate of the Roadmap paragraph)",
+      "[33],[57],[79],[104],[115] block headers 3.A-3.E (block structure already described by the Roadmap; no other text referenced the letters)",
+      "[60] explicit negative-finding recap (numbers merged into 3.6)",
+      "[76] 'Paired comparison' numeric recap of 3.8/3.9",
+      "[96] power-bounds numeric recap of 3.13",
+      "[107] clinical-candidates recap of 3.14",
+      "[120] 'Reporting boundary' (duplicate of Roadmap supplementary statement)",
+      "[103] stray '.' paragraph"
+    ],
+    "paragraphs_shortened": 60,
+    "targeted_chars": "69,490 -> 48,839 (-30%)",
+    "coverage": "Methods 2.1-2.4, all 16 Results subsections, Discussion (all paragraphs incl. 4.1), 10 figure captions, Table 4 caption, table notes 4/5/6, supplementary-pointer paragraph",
+    "formatting_preserved": "7 superscript citation clusters re-applied after rewrite: (1) and (7,8,9,10) in 2.1, (1,6) in 3.3, (7,8,9,10) in 3.4, (8) in 3.6 and 3.11, (11) in 3.14; bold re-applied to the key finding phrase in 3.4; bold lead-in labels (Conclusion:/Roadmap./Overview./KCNJ11 as a ranking trap./Foreseeable reviewer questions./Scarce pregnancy-specific signal./Cross-ancestry heterogeneity./Mechanism layer./Positioning.../Limitations./Figure N./Table 4.) preserved by prefix-keeping replacement",
+    "verification": "16 numbered Results subsections 3.1-3.16 and 2.1-2.4 headings intact; 10 figures + 6 tables unchanged; 15 superscript runs present; no duplicated labels or leftover recap paragraphs; abstract Conclusion merged and orphan fragment removed"
+  },
+  "methods_paper": {
+    "file": "/workspace/方法学论文_英文投稿版.docx",
+    "words_before": 8770,
+    "words_after": 7807,
+    "paragraphs_shortened": 66,
+    "two_pass": true,
+    "coverage": "Sections 4.1-4.8 (Methods), 5.1-5.3 (Proof of concept), 6.1-6.4 (Discussion), 7 Conclusion, Figure 1 legend, Overview hypotheses/replacement paragraphs; fixed a pre-existing duplicated-fragment typo in Section 3 ('...raw data.'s requirements at publication.')",
+    "section_word_counts_after": {"4.1": 150, "4.2": 336, "4.3": 274, "4.4": 81, "4.5": 755, "4.6": 87, "4.7": 344, "4.8": 460, "5.1": 121, "5.2": 75, "5.3": 306, "6.1": 120, "6.2": 220, "6.3": 140, "6.4": 209, "7": 103, "Figure legend": 321},
+    "verification": "all section headings 1-7 + declarations intact (4.1 heading rebuilt after a mis-targeted replace during pass 2 and verified as Heading 2 with correct text); 4 tables unchanged; no duplicated labels"
+  },
+  "incidents_and_fixes": [
+    "Methods pass 2 initially executed without descending coordinate ordering; only the first op ran and it mis-targeted the 4.1 heading (heading text replaced by body text). Fixed by deleting the damaged paragraph, re-inserting the correct Heading-2 text (paragraph_id 00000008), re-querying structure, and re-running the remaining 25 ops in descending order with fresh coordinates.",
+    "Main Roadmap paragraph was fully bold with no separate label run; the 'Roadmap. ' label was re-inserted at the paragraph start after compression to keep the lead-in convention."
+  ],
+  "not_changed": "Introduction of the main manuscript and Background/Data-resources of the methods paper were left untouched (user scoped compression to Methods/Results/Discussion/Conclusion/captions); all numerical values, negative controls, honesty/boundary statements and citations preserved verbatim in the shortened text; supplementary pointers (S2.5-S2.23, S3.8-S3.34, S3.24, S3.31, Data Registry S1) retained."
+}

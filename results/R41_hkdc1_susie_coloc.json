@@ -1,0 +1,188 @@
+{
+ "question": "Upgrade of R37 HKDC1 colocalization from region-level approximate-ABF to SuSiE fine-mapping colocalization (coloc.susie) with ancestry-matched 1000G LD: is there a credible-set-level shared causal variant, and which variant is fine-mapped?",
+ "method": {
+  "fine_mapping": "susieR::susie_rss on standardized z-scores (z=beta/se) with ancestry-matched 1000G phase3 LD correlation matrix (EAS n=504 for Gu2025 GDM & companion OGTT-2h; EUR n=503 for FinnGen R13 GDM); L=10 main, L=5 sensitivity; convergence verified",
+  "coloc": "coloc::coloc.susie on the susie fits; p1=p2=1e-4, p12 grid {1e-5, 1e-6} matching the R37 ABF priors; per-credible-set-pair PP.H4 and shared-PIP extracted",
+  "ld_reference": "1000 Genomes phase3 chr10 GRCh37 70,300,000-71,600,000 fetched by tbi linear-index targeted BGZF block retrieval; biallelic SNVs, MAF>=0.01, dosage correlation LD; GT genotypes, no missing genotype allowed",
+  "coordinate_handling": "GWAS summary statistics are GRCh38; positions lifted to GRCh37 via UCSC hg38ToHg19 chain (constant +1,759,757 offset across the window); matching by (pos_GRCh37, unordered allele pair); 1000G dbSNP138 rsIDs differ from summary-statistics rsIDs so rsID matching played no role",
+  "alignment_rules": "non-palindromic: exact ref/alt orientation to 1000G ALT (z sign flip if needed); palindromic: 1000G ancestry-specific EAF nearest match, |dEAF|>0.08 dropped (0 palindromes remained after position matching); z aligned to 1000G ALT dosage so LD and z share allele orientation",
+  "sample_sizes": {
+   "gu_gdm": 79869,
+   "fg_gdm": 281909,
+   "ogtt2h_per_SNP_median": 84743.0
+  },
+  "lead_frequency_sanity": {
+   "rs10762264": {
+    "pos37": 70976833,
+    "ref": "G",
+    "alt": "A",
+    "kg_EAS_AF": 0.2351,
+    "kg_EUR_AF": 0.6581,
+    "gu_eaf": 0.2545,
+    "fg_eaf": 0.745506
+   },
+   "rs35199395": {
+    "pos37": 70983936,
+    "ref": "G",
+    "alt": "C",
+    "kg_EAS_AF": 0.2401,
+    "kg_EUR_AF": 0.663,
+    "gu_eaf": 0.2597,
+    "fg_eaf": 0.755159
+   }
+  },
+  "ld_r2_lead_to_top": {
+   "EAS_r2_rs35199395_rs10762264": 0.8862,
+   "EUR_r2_rs35199395_rs10762264": 0.9621
+  }
+ },
+ "region": {
+  "chr": "10",
+  "grch37_lo": 70300000,
+  "grch37_hi": 71600000,
+  "grch38_window": "68,600,000-69,800,000",
+  "lead_rs_grch38_pos": 69217077
+ },
+ "fine_mapping": {
+  "gu_gdm": {
+   "n_credible_sets": 1,
+   "max_PIP": 0.2927,
+   "top_PIP_snp": "rs2394529",
+   "lead_rs10762264_PIP": 0.00468,
+   "lead_in_credible_set": false
+  },
+  "ogtt2h": {
+   "n_credible_sets": 3,
+   "max_PIP": 0.9855,
+   "top_PIP_snp": "rs35199395",
+   "lead_rs10762264_PIP": 0.00067,
+   "lead_in_credible_set": false
+  },
+  "fg_gdm": {
+   "n_credible_sets": 0,
+   "max_PIP": 0.1093,
+   "top_PIP_snp": "rs9663238",
+   "lead_rs10762264_PIP": 0.06152,
+   "lead_in_credible_set": false
+  }
+ },
+ "pairs": {
+  "gu_gdm__x__ogtt2h": {
+   "n_snp": 3718,
+   "ancestry": "EAS (both traits, Chinese pregnancies)",
+   "independence_class": "within-cohort (same study, same pregnancies; consistency not replication)",
+   "cs_pairs_L10_p12_1e-5": [
+    {
+     "cs_pair": 1,
+     "PP_H4": 0.983625,
+     "top_shared_snp": "rs35199395",
+     "max_shared_PIP": 0.055639,
+     "cs1_size": 9,
+     "cs1_coverage": 0.95,
+     "cs2_size": 1,
+     "cs2_coverage": 0.996
+    },
+    {
+     "cs_pair": 2,
+     "PP_H4": 4.1e-05,
+     "top_shared_snp": "rs4746822",
+     "max_shared_PIP": 0.0,
+     "cs1_size": 9,
+     "cs1_coverage": 0.95,
+     "cs2_size": 1,
+     "cs2_coverage": 0.992
+    },
+    {
+     "cs_pair": 3,
+     "PP_H4": 8e-06,
+     "top_shared_snp": "rs34895304",
+     "max_shared_PIP": 0.0,
+     "cs1_size": 9,
+     "cs1_coverage": 0.95,
+     "cs2_size": 2,
+     "cs2_coverage": 0.985
+    },
+    {
+     "cs_pair": 4,
+     "PP_H4": 2e-05,
+     "top_shared_snp": "rs11819086",
+     "max_shared_PIP": 0.0,
+     "cs1_size": 9,
+     "cs1_coverage": 0.95,
+     "cs2_size": 14,
+     "cs2_coverage": 0.95
+    },
+    {
+     "cs_pair": 5,
+     "PP_H4": 0.000636,
+     "top_shared_snp": "rs2394529",
+     "max_shared_PIP": 0.0,
+     "cs1_size": 9,
+     "cs1_coverage": 0.95,
+     "cs2_size": 3,
+     "cs2_coverage": 0.961
+    },
+    {
+     "cs_pair": 6,
+     "PP_H4": 0.000192,
+     "top_shared_snp": "rs2394529",
+     "max_shared_PIP": 0.0,
+     "cs1_size": 9,
+     "cs1_coverage": 0.95,
+     "cs2_size": 1,
+     "cs2_coverage": 0.978
+    },
+    {
+     "cs_pair": 7,
+     "PP_H4": 0.340592,
+     "top_shared_snp": "rs7083041",
+     "max_shared_PIP": 0.000472,
+     "cs1_size": 9,
+     "cs1_coverage": 0.95,
+     "cs2_size": 1,
+     "cs2_coverage": 0.954
+    },
+    {
+     "cs_pair": 8,
+     "PP_H4": 4.3e-05,
+     "top_shared_snp": "rs2812551",
+     "max_shared_PIP": 0.0,
+     "cs1_size": 9,
+     "cs1_coverage": 0.95,
+     "cs2_size": 1,
+     "cs2_coverage": 0.999
+    }
+   ],
+   "best_pair": "CS-pair 1: gu GDM 9-SNP 95% CS (incl. rs35199395) x ogtt2h 1-SNP CS (rs35199395, PIP 0.985); PP.H4=0.9836",
+   "L_sensitivity": {
+    "L10_p12_1e-5": 0.9836,
+    "L5_p12_1e-5": 0.9839,
+    "L10_p12_1e-6": 0.8573
+   },
+   "ABF_comparison": "R37 approximate-ABF PP_H4=0.982931 (p12=1e-5), top_snp rs35199395 - concordant"
+  },
+  "fg_gdm__x__ogtt2h": {
+   "n_snp": 2934,
+   "ancestry": "EUR (FinnGen) x EAS (OGTT-2h)",
+   "independence_class": "cross-cohort and cross-ancestry",
+   "result": "NO 95% credible set in FinnGen GDM (max PIP 0.109, top rs9663238; lead PIP 0.062): the FinnGen GDM HKDC1 signal (lead P=2.4e-5, z=4.2) is too weak for credible-set-level fine-mapping, so coloc.susie CS-level cross-ancestry colocalization is NOT attainable at current FinnGen power",
+   "boundary": "the cross-ancestry same-causal-variant claim rests on the R37 region-level ABF result (PP_H4=0.966), not on CS-level coloc.susie; this is a power boundary, not a contradiction"
+  },
+  "gu_gdm__x__fg_gdm": {
+   "n_snp": 2934,
+   "result": "positive control pair; FinnGen side has no 95% CS -> CS-level colocalization not attainable; ABF region-level PP_H4=0.9869 (R37) remains the available evidence"
+  }
+ },
+ "conclusions": [
+  "Within the Chinese discovery cohort (GDM x companion OGTT-2h, same pregnancies), SuSiE fine-mapping resolves the OGTT-2h signal to a single variant rs35199395 (PIP 0.985) and the GDM signal to a 9-SNP 95% credible set that contains rs35199395; coloc.susie gives PP.H4=0.9836 for this CS pair with shared PIP 0.056 - replicating the R37 ABF conclusion at credible-set level.",
+  "The GWAS lead rs10762264 is NOT the fine-mapped candidate: PIP 0.004 (GDM) / 0.0007 (OGTT-2h), not in any 95% CS. Fine-mapping shifts the regional candidate to rs35199395 (r2 with rs10762264: EAS 0.886, EUR 0.962), concordant with the R37 ABF per-variant H4 posterior (top_snp rs35199395, max_SNP_PP_H4 0.969).",
+  "FinnGen R13 GDM yields no 95% credible set (max PIP 0.109) - CS-level cross-ancestry colocalization is underpowered; the cross-ancestry evidence remains region-level ABF PP_H4=0.966 (R37)."
+ ],
+ "boundary_notes": [
+  "gu_gdm x ogtt2h is a within-cohort consistency result (same pregnancies): shared causal variant here is expected under mediation and is NOT independent evidence.",
+  "LD reference is 1000G phase3 with n=504 EAS / n=503 EUR haploids in this region; FinnGen is Finnish-specific and its allele frequency (lead EAF 0.746) exceeds the 1000G EUR estimate (0.658) as expected for an isolated population; the G/A orientation of rs10762264 is unambiguous (non-palindromic) so this does not affect alignment.",
+  "LD matrices are high-condition (cond ~1e14) due to dense genotyped SNVs; susie_rss handled them without convergence warnings; no eigenvalue shrinkage was applied.",
+  "palindromic arbitration was not exercised in practice (0 palindrome variants matched by position in these files); EAF-nearest rule with 0.08 tolerance was pre-registered anyway."
+ ],
+ "r37_relation": "R37_hkdc1_coloc.json (approximate-ABF, 3 pairs, PP_H4 0.983/0.966/0.987) remains the primary colocalization analysis; this R41 analysis upgrades the within-cohort pair to credible-set level and documents the power boundary for the FinnGen pair."
+}

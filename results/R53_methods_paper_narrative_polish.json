@@ -1,0 +1,24 @@
+{
+  "round": "R53",
+  "date": "2026-12-24",
+  "task": "Narrative-order audit and adjustment of the methods paper (方法学论文_英文投稿版.docx), completing the two-manuscript narrative restructuring started in R52 (main manuscript).",
+  "audit_findings_and_changes": {
+    "section2_order_fix": "The 'Figure legend' block (heading + Figure 1 caption) interrupted Section 2's argumentative flow: nine-stage overview -> figure legend -> falsifiable-question/hypotheses paragraph -> wet-lab-replacement paragraph. The two prose paragraphs were moved atomically (doc_move_content, one revision) before the Figure 1 image, so Section 2 now reads: overview -> falsifiable scientific question and three hypotheses -> wet-lab-function replacement -> Figure 1 image + legend at section end, directly before Section 3.",
+    "section3_title_alignment": "Section 3 was titled 'Data resources and feasibility verification' but its content is data resources + two design boundaries (no imputation, SNP-level credible sets with proxy anchoring) + compliance; the actual feasibility verification lives in 4.1 (comparability, positive controls, Go/No-Go) and Section 5 (PoC). Retitled to '3 Data resources and design boundaries'. Cross-reference 'independence declaration in Section 3' (reference [10] annotation) remains valid.",
+    "protocol_label_fix": "The six-step expression-recheck protocol in 4.5 read S1 -> [unlabelled paragraph] -> S3 -> S4 -> S5 -> S6 (label lost in the R51 compression). The unlabelled paragraph (case/control grouping, two-colour handling, filtering, model fixing) was restored as 'S2 (grouping, filtering and model fixing)', making the S1-S6 sequence complete.",
+    "deliberately_kept": [
+      "Section order Background -> Overview -> Data resources -> Methods -> PoC -> Discussion -> Conclusion kept: materials-before-methods matches IMRaD and the design boundaries in Section 3 are relied on by Methods.",
+      "Methods 4.1 (comparability, positive controls, Go/No-Go) kept before 4.2/4.3: it mirrors the Figure 1 stage order (S1-S2 pilot and gate decision precede the S3-S4 complex-variant main line).",
+      "Discussion 6.1 counter-evidence -> 6.2 complex-variant-layer origin -> 6.3 limitations -> 6.4 reviewer Q&A kept: objections answered after limitations is a valid arrangement and both subsections cross-cite correctly.",
+      "Paragraph 13 (GDM-specific PRS state and the unanswered question) kept in the Background preamble: its tail carries the primary-object-of-test statement; moving it next to paragraph 21 in 1.2 would create adjacent duplicate increment statements."
+    ]
+  },
+  "verification": {
+    "section2_flow": "prose -> image -> legend, no interruption",
+    "protocol_sequence": "S1-S6 complete and ordered",
+    "stale_refs": "zero occurrences of 'Data resources and feasibility'",
+    "word_count": "~7,813 paragraph words (net +6 from S2 label and title swap)"
+  },
+  "backup": "/workspace/存档_方法稿重排前_20261224/",
+  "tooling": "editor_sdk channel only (doc_move_content, doc_find + doc_replace_text with occurrence guards); no python-docx writes."
+}

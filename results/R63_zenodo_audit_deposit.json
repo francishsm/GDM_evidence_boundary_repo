@@ -1,0 +1,27 @@
+{
+  "round": "R63",
+  "date": "2026-12-25",
+  "scope": "Zenodo deposit prepared for the audit registry, scripts and derived tables (user-operated publish): draft created via API with user-provided scoped token",
+  "deposit": {
+    "record_id": 25612118,
+    "url": "https://zenodo.org/deposit/25612118",
+    "state": "unsubmitted draft; publish is a deliberate user action in the web UI",
+    "upload_type": "dataset",
+    "license": "CC-BY-4.0",
+    "creators": "Tian, Jinhua; Li, Suting; Wang, Zhi; Li, Hongming; Hong, Li; He, Songming (matches prior account deposits)",
+    "keywords": ["gestational diabetes mellitus", "colocalization", "evidence boundary", "negative controls", "audit registry", "reproducibility", "credible sets", "cross-ancestry replication"]
+  },
+  "files_uploaded": [
+    "README.md (round-by-round registry index, 55.4 KB)",
+    "audit_registry_R11_R36.zip (100 JSONs, cross-trait integration / external coloc / cross-ancestry rounds, 254.1 KB)",
+    "audit_registry_R37_R44_HKDC1.zip (16 JSONs, HKDC1 chain incl. permutation + structural nulls, 40.3 KB)",
+    "audit_registry_R45_R62.zip (18 JSONs, figure consolidation and submission audits, 34.9 KB)",
+    "audit_registry_misc.zip (49 JSONs from preliminary rounds, 51.1 KB)",
+    "derived_tables.zip (R33 direction-audited catalog associations, glycemic classification, Z_common_snps.tsv, 99.4 KB)",
+    "scripts.zip (all 118 Python analysis scripts, 278.8 KB)"
+  ],
+  "excluded": "1.7 GB downloaded GWAS source files (GCST*.tsv.gz etc., publicly available from GWAS Catalog); RDS artifacts included in derived selection; R42b_perm_null.csv / R43d_perm_all.csv exist only as nested sections inside R42/R43 JSONs (registry-based traceability intact)",
+  "constraints_encountered": "Zenodo legacy bucket API is flat (no subdirectories) and caps 100 files per record -> consolidated into 7 zip files; parallel deletes hit record locks (serial retry solved); transient 504s retried",
+  "verification": "7/7 files confirmed server-side; md5 of uploaded zips matches local copies (scripts.zip 115ed78006bc03ceb18587fbaf0a6ad3; audit_registry_R11_R36.zip 3cf137e2103d8d873cf1490b6edf62cb)",
+  "security": "token file deleted from sandbox after upload; user advised to revoke the Zenodo token after publishing"
+}

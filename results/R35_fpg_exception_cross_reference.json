@@ -1,0 +1,24 @@
+{
+ "method": "Three-way cross-reference of the two fasting-glucose exceptions (HKDC1 rs10762264, TCF7L2 rs7903146): discovery-cohort FPG scan (R34 file-level, GCST90566420) x FinnGen T2D positive control (R31) x FinnGen GDM replication, all under the authoritative-allele convention",
+ "rs10762264_HKDC1": {
+  "discovery_GDM_beta": 0.1281,
+  "finngen_GDM_beta_aligned": 0.05291,
+  "finngen_GDM_p": 2.38875e-05,
+  "finngen_T2D_beta_aligned": -0.00427022,
+  "finngen_T2D_p": 0.509948,
+  "discovery_FPG_beta_aligned": -0.07,
+  "discovery_FPG_p": 6.9e-12,
+  "curated_glycemic_associations": 0,
+  "interpretation": "GDM-concordant (FinnGen P=2.4e-5) yet T2D-null (P=0.51) and FPG-opposite in the same cohort: a pregnancy-specific glycemic-handling architecture at HKDC1 that spares non-pregnant fasting glycemia and T2D. No curated glycemic association exists for this variant in the Catalog, so the FPG discordance is a novel file-level observation, bounded by the curation-gap caveat."
+ },
+ "rs7903146_TCF7L2": {
+  "discovery_GDM_beta": 0.0904,
+  "finngen_GDM_beta_aligned": 0.15233,
+  "finngen_GDM_p": 1.32556e-30,
+  "finngen_T2D_beta_aligned": 0.249356,
+  "finngen_T2D_p": 1.42889e-284,
+  "discovery_FPG_p": 0.52,
+  "interpretation": "Fully concordant with GDM and the strongest T2D control signal in the entire scan (P=1.4e-284); the FPG sign flip is non-significant and reads as sampling noise rather than architecture."
+ },
+ "note": "The T2D-null/GDM-concordant contrast at HKDC1 is exactly the specificity pattern the evidence-boundary framework is designed to detect."
+}

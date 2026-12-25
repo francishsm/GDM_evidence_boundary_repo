@@ -1,0 +1,128 @@
+{
+ "registered_sources": [
+  {
+   "id": "PACE_placental_mQTL_2026",
+   "desc": "PACE consortium placental cis-mQTL resource, 2,583 placentas from 9 cohorts, >44 million cis-mQTLs / 289,101 CpGs, full summary statistics public at pace-placenta-mqlt.streamlit.app",
+   "paper": "medRxiv 2026.07.07 (DOHaD placental DNAm mQTL resource), preprint",
+   "status": "REGISTERED, not yet retrieved - candidate next-round increment: SMR/coloc between placental cis-mQTL instruments and GDM/BW GWAS at CDKAL1 & GLIS3",
+   "relevance": "Complements the placenta eQTL (Zenodo 10243341) with an epigenetic regulatory layer; Tekola-Ayele birth-weight-placenta pathway precedent"
+  },
+  {
+   "id": "INMA_placental_cis_mQTL_2025",
+   "desc": "Cilleros-Portet et al. Nat Commun 2025 (PMID ~40074585), placental cis-mQTL database, 214,830 CpG sites in 368 fetal placenta samples (INMA), nominal + permuted + conditional databases public at irlab.shinyapps.io/shiny_mqtl_placenta",
+   "paper": "Nat Commun 2025;16: doi 10.1038/s41467-025-57760-3",
+   "status": "REGISTERED, not yet retrieved",
+   "relevance": "Smaller n but includes gestational-age/sex/cell-type imQTL models; useful if PACE preprint access is blocked"
+  },
+  {
+   "id": "Random_glucose_GWAS_2023",
+   "desc": "GWAS of random glucose in 476,326 individuals (EUR n=458,862 full stats deposited, GCST90271557, CC0), Nat Genet 2023, PMID 37679419",
+   "status": "DOWNLOADING (chunked resumable, EBI FTP intermittent 502)",
+   "relevance": "Non-pregnancy mixed-meal glycaemic trait: independent check of the GLIS3 phenotype-timing pattern (2hG-concordant vs FG/1hG-opposite) at general-population level"
+  },
+  {
+   "id": "Gestational_duration_MoBa_2023",
+   "desc": "Juodakis 2023 HMG GCST90268419-21 (maternal/child GA effect, maternal PTB) full stats; files turned out to be filtered subsets without our leads - NOT USABLE, recorded",
+   "status": "REJECTED after inspection"
+  },
+  {
+   "id": "Gestational_duration_meta_2023_Pasanen",
+   "desc": "Pasanen 2023 PLoS Genet GCST90271752-57; meta files are top-10k SNP subsets (documented in Data Availability) - not suitable for lead-level lookup of our loci; full FinnGen cohort stats are top-hits subsets",
+   "status": "REJECTED (top-10k subset)"
+  },
+  {
+   "id": "Gestational_duration_195k",
+   "desc": "GCST90275117 (PMID 37012456), largest gestational duration meta n=195,555 EUR - full_summary_stats_available=False",
+   "status": "UNAVAILABLE"
+  },
+  {
+   "id": "FinnGen_R13_preeclampsia",
+   "desc": "FinnGen R13 endpoint O15_PREECLAMPS full summary statistics (803,899,724 B, GRCh38, 13 cols, GCS direct), retrieved 2026-12-23; composite O15_PREEC_OR_FETGRO downloading; phenotype def: O15_PREECLAMPS 9,151 cases / 258,775 controls; O15_PREEC_OR_FETGRO 14,616 / 267,293",
+   "status": "RETRIEVED & ANALYSED (5 endpoints: PE 9,151; PE/FGR 14,616; gestational HTN 12,314; preterm 11,543 + GDM replication 19,420). All 4 complication endpoints: 0 genome-wide variants in the 7 core gene regions +/-500kb; sign tests 45 leads, no enrichment (PE 28/17 P=0.14; PE/FGR 20/25 P=0.55; GH 23/22 P=1.0; PTB 28/17 P=0.14). See R28_finngen_all_pheno_sign_tests_authoritative.json",
+   "relevance": "Orthogonality/specificity increment: GDM lead loci show no genetic evidence for preeclampsia susceptibility -> supports glucose-metabolic specificity of the main line and reduces concern that GDM signals reflect nonspecific pregnancy-complication architecture"
+  },
+  {
+   "id": "PACE_placenta_mQTL_access_boundary",
+   "desc": "Third-party replication repo (github qxw-AS/placental-mqtl-preeclampsia, Zenodo 24486082, BMC Genomics under review) confirms: PACE streamlit resource releases significant SNP-CpG pairs only (655,543 pairs -> 288,760 CpG-level mSites, export 2025-12-09), NO bulk endpoint, NO versioned release, manual export only; colocalization impossible by construction; SMR feasible with 1000G EUR LD (Zenodo 7768714)",
+   "status": "BOUNDARY CONFIRMED - not machine-retrievable; any use requires manual UI export with version-drift caveat; documented in registry for transparent reporting",
+   "relevance": "Prevents overclaiming: placental mQTL layer can only support SMR-style, not coloc; register as manual-export boundary"
+  },
+  {
+   "id": "FinnGen_R13_GDM_replication",
+   "desc": "FinnGen R13 GEST_DIABETES register-based gestational diabetes endpoint, 19,420 cases / 262,489 controls (804,400,821 B GRCh38 full stats, GCS direct), retrieved 2026-12-23",
+   "status": "RETRIEVED & ANALYSED - MAJOR INCREMENT: 45/45 leads testable; 43 concordant / 2 discordant (two-sided binomial P=5.9e-11, Pearson r=0.73 vs Gu2025 discovery betas); MTNR1B rs10830963 P=1.7e-246, rs10466351 P=2.1e-155, CDKAL1 rs9348441 P=4.9e-18 (EAF-arbitrated palindromic, concordant), TCF7L2 P=1.3e-30, PCSK1 P=9.1e-34, GLIS3 rs10758593 P=5.2e-8 (GWS); 308 GWS variants in core gene regions; 2 discordant leads are SD4 ancestry-heterogeneity novel loci (RMST rs77864822 P=1.6e-9, CCND2 rs76895963 P=1.8e-13) - honest ancestry-difference finding",
+   "relevance": "Register-based, clinically ascertained, fully independent European GDM cohort (no overlap with GenDiP research cohorts) -> complements GenDiP_EUR replication with a different endpoint definition and health-system context"
+  },
+  {
+   "id": "VULNERABILITY_PATCH_discovery_allele_table",
+   "desc": "\u53d1\u73b0\u8f6e\u95f4\u7b49\u4f4d\u94fe\u5411\u53e3\u5f84\u51b2\u7a81: R25_multi_ancestry_leads.json \u7684 effect_allele \u662f GenDiP \u5b58\u50a8\u94fe\u5411 (e.g. rs10466351 EA=C/EAF=0.619), \u800c\u4e3b\u7ebf\u53d1\u73b0\u6e90 Gu2025 GCST90566419 \u7684\u6548\u5e94\u7b49\u4f4d\u4e3a T/EAF=0.4311; \u4e24\u8005\u4e0d\u53ef\u4e92\u6362",
+   "status": "FIXED - authoritative table built from GCST90566419 full stats (39 leads) + GenDiP SD4 EUR rows (7 novel leads) in R28_gu2025_discovery_alleles.json; all FinnGen sign tests recomputed with it (initial deposit-strand-based tests superseded and annotated); rule: cross-dataset direction analyses MUST align to discovery-source effect alleles, palindromics resolved by EAF nearest-match",
+   "relevance": "\u4fee\u8865\u903b\u8f91\u4e25\u5bc6\u6027: \u9632\u6b62\u8de8\u6570\u636e\u96c6\u65b9\u5411\u5224\u5b9a\u88ab\u5b58\u50a8\u94fe\u5411\u6c61\u67d3; \u672c\u8f6e\u65e9\u524d\u7684 PE/FETGRO \u521d\u7248\u7b26\u53f7\u68c0\u9a8c\u56e0\u6b64\u88ab\u91cd\u7b97\u8986\u76d6"
+  },
+  {
+   "id": "EGG_gestational_duration_2023",
+   "desc": "EGG 2023 maternal gestational-duration GWAS (Sol\u00e0-Morata et al., Nat Genet 2023, PMID 37012456): GAraw n=151,987 spontaneous deliveries (days, no 23andMe), allPTD n=233,290 (15,419 cases), postTerm n=131,279; GRCh37, ~9M variants, egg-consortium.org/GA_2022/",
+   "status": "RETRIEVED & ANALYSED (GAraw 231,331,723 B + allPTD 219,702,755 B; postTerm downloading): 43/45 leads testable; index-SNP overlap with 30 catalog GA loci = 0; 5/43 pass lead-set Bonferroni (expected 0.05, binomial P=0.018); strongest rs76895963/CCND2 -0.95 days P=1.2e-6 (= FinnGen GDM ancestry-discordant locus); PTD internally consistent (rs537224022 +0.88 d / lower PTD odds P=0.001; rs76895963 shorter / higher odds). See R29_egg_GA_direction_analysis.json, R29_egg_PTD_direction_analysis.json. Written into manuscript 3.24 + Data availability + ref [33]",
+   "relevance": "New maternal-pregnancy angle: GDM lead effects on timing of parturition; MTNR1B melatonin-uterine-contractility literature link makes this a mechanistically motivated check; complements FinnGen O15_PRETERM lead-level result with quantitative gestational days"
+  },
+  {
+   "id": "EGG_placental_weight_2023_trio",
+   "desc": "EGG 2023 placental weight trio-decomposed GWAS: fetal (21 studies)/maternal (16)/paternal (6), each with sex+gestational-duration adjustment (and sex-only variants); within-family weighted linear model; egg-consortium.org/PW/",
+   "status": "DOWNLOADING (queued behind postTerm; maternal 589MB + paternal 496MB)",
+   "relevance": "R21 upgrade: maternal placental-weight GLIS3 signal can now be compared against the paternal GWAS as a natural negative control for intrauterine maternal-effect causality (paternal genotype affects the fetus only through inheritance, not the uterine environment)"
+  },
+  {
+   "id": "EGG_gestational_weight_gain_2017",
+   "desc": "EGG 2017 gestational weight gain GWAS, 6 files: maternal/offspring x total/early/late GWG; HapMap2 Build 36 coordinates (rsID-based matching required); egg-consortium.org/GWG/",
+   "status": "REGISTERED, NOT DOWNLOADED (Build36 legacy coordinates; moderate priority)",
+   "relevance": "GDM-GWG clinical association; maternal/offspring decomposition fits the maternal-fetal framework"
+  },
+  {
+   "id": "GenDiP_DINGO_fetal_full_stats",
+   "desc": "GenDiP family EUR fetal-side DINGO full summary statistics GCST90841466-69 (fetal GDM 1,484/82,605; fFG 6,629; f1hG 4,465; f2hG 5,838; CC0, GWAS Catalog FTP); previously used only at lead level (dingo_leads_raw.json)",
+   "status": "DOWNLOADING GCST90841466 (6/73 parts, EBI 502 intermittent)",
+   "relevance": "45-lead fetal-side extension of the maternal-fetal decomposition: full-statistics fetal GDM allows lead-level direction checks with authoritative alleles for all 45 leads, completing the maternal vs fetal vs paternal evidence triangle at file level"
+  },
+  {
+   "id": "R30_leave_one_out_sensitivity",
+   "status": "RETRIEVED & ANALYSED - LOO of the 45-lead FinnGen GDM sign test: 42-43/44 concordant on every single-lead removal; two-sided binomial P range 5.1e-12 to 1.1e-10 (full 45-lead 5.9e-11); |discovery-beta|-weighted concordance 94.7%; the only significance-increasing removals are the two discordant ancestry-heterogeneity novel loci (RMST rs77864822, CCND2 rs76895963). No single lead drives the replication. See R30_finngen_gdm_loo_sensitivity.json; manuscript 3.20-extension + Figure 11A + Abstract."
+  },
+  {
+   "id": "R30_gdm_x_gestational_duration_formal_coloc",
+   "status": "RETRIEVED & ANALYSED - coloc.abf at 39 Gu2025 discovery-lead regions (+/-500kb GRCh38; 90,226 rsID-matched, allele-aligned variants incl. EAF-arbitrated palindromics; Gu2025 cc n=79,869 s=0.1506 x EGG 2023 maternal GA per-SNP n 92,750-99,943; p12=1e-5 main, 1e-6 sensitivity): PP.H4 < 0.02 in ALL 39 regions (median 0.0046, max 0.019 rs1975283), 0 regions H4>0.5 - dominant posterior H0/H3 everywhere. Upgrades index-SNP non-overlap to region-level causal distinction; boundary stated: PP.H4 concerns variant identity, lead-level sub-GWS GA associations can persist as linked-distinct-causal signals. 7 SD4 novel leads excluded (absent from discovery full stats). See R30_gdm_gestage_coloc.json; manuscript 3.24-extension + Figure 11B + Methods reinforcement paragraph."
+  },
+  {
+   "id": "R30_positive_control_pregnancy_glycemic_traits",
+   "status": "PRESPECIFIED, DOWNLOADING - Gu2025 sister-study pregnancy glycemic full statistics confirmed machine-retrievable via GWAS Catalog v2 (PMID 40325049): GCST90566420 FPG n=56,912; GCST90566421 OGTT-0h n=85,086; GCST90566422 OGTT-1h n=85,856; GCST90566423 OGTT-2h n=84,743; GCST90566424 HbA1c n=69,269 (Chinese pregnancies, same cohort lineage as discovery). Purpose: positive-control triangle - GDM risk alleles should show concordant-direction enrichment on pregnancy glycemia if the sign-test pipeline has sensitivity; specificity claims of 3.24-3.25 rest on this sensitivity being demonstrated. EBI FTP currently throttled to ~10KB/s per connection; chunked resumable downloader running (2MB chunks); analysis script ready (R30e_glyc_lookup.py); manuscript Methods reinforcement paragraph (iii) declares prespecification and pending full-file verification. Wuhan 14,744-maternity glycemic GWAS (Cell Genomics 2024, doi:10.1016/j.xgen.2024.100631) checked: bulk stats only via MANE PheWeb browser, n far smaller - registered as boundary/superseded by the Gu2025 sister traits."
+  },
+  {
+   "id": "R30_east_asian_novel_locus_crosscheck",
+   "status": "CHECKED - Tam 2025 DMJ (doi:10.4093/dmj.2024.0139) Chinese GDM novel locus TBR1-SLC4A10 rs117781972 (OR 2.05, P=7.6e-9, meta of 464+564 cases): present in FinnGen R13 GEST_DIABETES (af_alt=0.0103) with beta=-0.046, P=0.389 - no European replication signal, consistent with an East-Asian-pregnancy-specific locus; logged as registry note only (no manuscript change; single-locus absence-of-replication is uninformative about the 45-lead framework)."
+  },
+  {
+   "id": "R31_finngen_T2D_positive_control",
+   "status": "RETRIEVED & ANALYSED - FinnGen R13 T2D full stats (finngen_R13_T2D.gz, 811,044,867 bytes, gzip-verified, same public bucket) scanned file-level with the 45 authoritative-allele leads: 40/45 direction-concordant (two-sided binomial P=7.9e-8, r=0.30; 29 leads GWS in T2D, 37/45 pass lead-set Bonferroni 1.1e-3). Positive-control axis #2 CLOSED: the pipeline is sensitive where polygenic sharing is expected, complementing the four negative-complication endpoints. KEY FINDING: CCND2 rs76895963 (T2D P=1.8e-142) and RMST rs77864822 (P=1.2e-10) are European risk alleles for BOTH T2D and register GDM but protective in the Chinese discovery cohort - ancestry-direction reversal triangulated across two independent European endpoints; written into manuscript Methods (iv) + results + Figure 12B/C + Abstract."
+  },
+  {
+   "id": "R31_egg_placental_weight_maternal_paternal_sign_tests",
+   "status": "RETRIEVED & ANALYSED - EGG 2023 placental-weight GWAMA full stats (sex+gestation adjusted): maternal 589,202,515 B + paternal 496,069,039 B, both gzip-verified; 45 leads aligned to discovery effect alleles (GWAMA Effect=Allele1; palindromic via Freq1 nearest match). MATERNAL 31/44 concordant (P=9.6e-3, r=0.32; MTNR1B rs10830963 P=1.4e-5, GLIS3 rs10758593 concordant, rs6975024 P=5.9e-7); PATERNAL 16/43 (P=0.13, r=-0.31) - intrauterine-maternal signature; contrast two-prop z=3.11 P=0.0019, McNemar b=19/c=4 exact P=0.0026. Written into manuscript Methods (v) + results + Figure 12A + Abstract + Data availability. rs5831573 excluded (dup indel absent from EGG files)."
+  },
+  {
+   "id": "R31_random_glucose_assembly",
+   "status": "ASSEMBLED & VERIFIED - GCST90271557 (random glucose TMM Japan) 72/72 chunks re-verified and assembled (301,863,694 bytes, gzip header OK) - closes the R27 in-flight item."
+  },
+  {
+   "id": "R32_sd4_per_ancestry_encoding_audit_and_full_recompute",
+   "status": "SELF-CORRECTION CLOSED - R32 EAF triage across six datasets exposed that the published SD4 per-ancestry table (Nat Commun 2026 PMID 42225636 MOESM3, sheet SD4) reports NEA frequency+beta for TWO rows (CCND2 rs76895963, RMST rs77864822) while the other five audited rows are EA-encoded. Arbitration per row: EAF distance to FinnGen-measured allele frequency + z-difference compatibility of beta vs FinnGen R13 European betas (naive reading rejected at |z-diff|=14.0-16.9, corrected compatible at 2.0-2.2). Consequences applied to the manuscript: GDM 45-lead sign test 43/45 -> 45/45 (P=5.7e-13, r=0.90); LOO 42-43/44 -> 44/44 everywhere (weighted 100%); T2D positive control 40/45 -> 42/45 (P=8.7e-10, r=0.65); the R31 three-dataset ancestry-direction-reversal paragraph is RETRACTED as an encoding artifact; surviving genuine finding = RMST rs77864822 EUR(-0.133)/EAS(+0.227) G-allele sign difference (SD4 ancestry-heterogeneity P=0.011). Methods reinforcement (iii-a) encoding-audit clause added; Figure 11/12 redrawn; superseded JSONs annotated. See R32_authoritative_alleles_v2.json, R32_sd4_encoding_arbitration.json, R32_post_correction_sign_tests.json."
+  },
+  {
+   "id": "R32_coloc_statistics_precision_correction",
+   "status": "SELF-CORRECTION CLOSED - re-examination of R30_gdm_gestage_coloc.json shows the R30 claim 'PP.H4<0.02 in all 39 regions' was imprecise: true max H4=0.447 (rs2882298; also 0.447 rs10036439, 0.040 rs72964564, 0.028 rs7018475), median 0.0046 unchanged, 35/39 <0.02, all four drop sharply under sensitivity p12=1e-6 (max 0.075). Manuscript corrected (Abstract + 3.24-block coloc paragraph + Figure 11B caption): no region exceeds H4>0.5 or the 0.8 shared-variant threshold, so the causal-distinctness conclusion stands with precise statistics."
+  },
+  {
+   "id": "R32_five_new_finngen_pregnancy_endpoints",
+   "status": "RETRIEVED & ANALYSED - five full FinnGen R13 endpoint files downloaded via GCS direct bucket (gzip-verified, ~800MB each): O15_ICP_WIDE (3,563 cases), O15_HAEMORRH_EARLY_PREG (13,212), O15_ABORT_SPONTAN (23,609), O15_DELIV_CAESAR (19,405), O15_POSTPART_HEAMORRH_ALLW (12,264); 45-lead sign tests under corrected encoding: ICP 22/45 P=1.0, spontaneous abortion 18/45 P=0.23, caesarean 22/45 P=1.0, postpartum haemorrhage 23/45 P=1.0, early-pregnancy haemorrhage 31/45 P=0.016 r=0.39 (borderline, not multiplicity-robust across nine pregnancy endpoints - reported as boundary observation). Specificity control matrix extended from 4 to 9 pregnancy endpoints, 8/9 null. See R32_gdm_leads_x_five_new_pregnancy_endpoints.json; manuscript 3.25-preceding paragraph extended."
+  }
+ ],
+ "placenta_eqtl_download": "Zenodo 10243341 v3 fetus eQTL (Kim & Choi, 102 EAS placenta, 1.18GB), dual-process chunked resumable download ongoing, ~52% at round start"
+}

@@ -1,0 +1,5 @@
+scripts/GCST90861010.tsv.gz
+scripts/GCST90861010.tsv.gz.parts/
+*.parts/
+__pycache__/
+*.pyc

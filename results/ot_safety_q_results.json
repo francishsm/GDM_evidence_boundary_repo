@@ -1,0 +1,185 @@
+[
+ {
+  "gene": "GLIS3",
+  "ensembl": "ENSG00000106692",
+  "symbol": "FKTN",
+  "n_safety": 0,
+  "safety_events": [],
+  "tractable": [
+   "AB:UniProt SigP or TMHMM"
+  ],
+  "n_drug_candidates": 0
+ },
+ {
+  "gene": "PAX4",
+  "ensembl": "ENSG00000106554",
+  "symbol": "CHCHD3",
+  "n_safety": 0,
+  "safety_events": [],
+  "tractable": [
+   "PR:Database Ubiquitination",
+   "PR:Half-life Data"
+  ],
+  "n_drug_candidates": 0
+ },
+ {
+  "gene": "SLC30A8",
+  "ensembl": "ENSG00000164756",
+  "symbol": "SLC30A8",
+  "n_safety": 0,
+  "safety_events": [],
+  "tractable": [
+   "AB:GO CC high conf",
+   "AB:Human Protein Atlas loc",
+   "AB:UniProt SigP or TMHMM",
+   "AB:UniProt loc high conf"
+  ],
+  "n_drug_candidates": 0
+ },
+ {
+  "gene": "KCNJ11",
+  "ensembl": "ENSG00000187486",
+  "symbol": "KCNJ11",
+  "n_safety": 15,
+  "safety_events": [
+   "abnormal pulse",
+   "atrioventricular block",
+   "cardiac arrhythmia",
+   "cardiac lesions",
+   "decreased blood glucose",
+   "decreased blood insulin",
+   "decreased blood pressure",
+   "decreased convulsions",
+   "decreased heart rate",
+   "increased blood insulin",
+   "increased heart rate",
+   "increased urinary sodium excretion",
+   "increased urine excretion",
+   "increased/decreased blood glucose",
+   "new-onset diabetes after transplantation (NODAT)"
+  ],
+  "tractable": [
+   "AB:GO CC high conf",
+   "AB:UniProt SigP or TMHMM",
+   "OC:Advanced Clinical",
+   "PR:Database Ubiquitination",
+   "PR:Half-life Data",
+   "PR:Small Molecule Binder",
+   "SM:Approved Drug",
+   "SM:Druggable Family",
+   "SM:High-Quality Ligand",
+   "SM:Structure with Ligand"
+  ],
+  "n_drug_candidates": 15
+ },
+ {
+  "gene": "MTNR1B",
+  "ensembl": "ENSG00000151532",
+  "symbol": "VTI1A",
+  "n_safety": 0,
+  "safety_events": [],
+  "tractable": [
+   "AB:UniProt SigP or TMHMM",
+   "PR:Database Ubiquitination",
+   "PR:Half-life Data"
+  ],
+  "n_drug_candidates": 0
+ },
+ {
+  "gene": "DGKB",
+  "ensembl": "ENSG00000136235",
+  "symbol": "GPNMB",
+  "n_safety": 0,
+  "safety_events": [],
+  "tractable": [
+   "AB:Advanced Clinical",
+   "AB:GO CC high conf",
+   "AB:UniProt SigP or TMHMM",
+   "AB:UniProt loc med conf",
+   "OC:Advanced Clinical",
+   "PR:Database Ubiquitination",
+   "PR:Half-life Data"
+  ],
+  "n_drug_candidates": 1
+ },
+ {
+  "gene": "CDKAL1",
+  "ensembl": "ENSG00000145675",
+  "symbol": "PIK3R1",
+  "n_safety": 2,
+  "safety_events": [
+   "hyperglycemia",
+   "leukopenia"
+  ],
+  "tractable": [
+   "AB:GO CC high conf",
+   "PR:Database Ubiquitination",
+   "PR:Half-life Data",
+   "PR:Small Molecule Binder",
+   "PR:UniProt Ubiquitination",
+   "SM:Advanced Clinical",
+   "SM:Druggable Family",
+   "SM:High-Quality Ligand",
+   "SM:Med-Quality Pocket",
+   "SM:Structure with Ligand"
+  ],
+  "n_drug_candidates": 24
+ },
+ {
+  "gene": "PCSK1",
+  "ensembl": "ENSG00000120438",
+  "symbol": "TCP1",
+  "n_safety": 0,
+  "safety_events": [],
+  "tractable": [
+   "PR:Database Ubiquitination",
+   "PR:Half-life Data",
+   "SM:Structure with Ligand"
+  ],
+  "n_drug_candidates": 0
+ },
+ {
+  "gene": "FOXA2",
+  "ensembl": "ENSG00000125798",
+  "symbol": "FOXA2",
+  "n_safety": 2,
+  "safety_events": [
+   "Increased, Liver Steatosis",
+   "regulation of transcription factor activity"
+  ],
+  "tractable": [],
+  "n_drug_candidates": 0
+ },
+ {
+  "gene": "NUDT5",
+  "ensembl": "ENSG00000165688",
+  "symbol": "PMPCA",
+  "n_safety": 0,
+  "safety_events": [],
+  "tractable": [
+   "PR:Database Ubiquitination",
+   "PR:Half-life Data"
+  ],
+  "n_drug_candidates": 0
+ },
+ {
+  "gene": "MYO5C",
+  "ensembl": "ENSG00000106144",
+  "symbol": "CASP2",
+  "n_safety": 1,
+  "safety_events": [
+   "regulation of catalytic activity"
+  ],
+  "tractable": [
+   "PR:Database Ubiquitination",
+   "PR:Half-life Data",
+   "PR:Small Molecule Binder",
+   "SM:Advanced Clinical",
+   "SM:Druggable Family",
+   "SM:High-Quality Ligand",
+   "SM:Med-Quality Pocket",
+   "SM:Structure with Ligand"
+  ],
+  "n_drug_candidates": 1
+ }
+]

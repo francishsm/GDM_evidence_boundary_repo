@@ -1,0 +1,106 @@
+{
+ "source": "GCST90861010 MR-MEGA trans-ancestry GDM meta, n=906,568 (PMID 42225636), md5 verified",
+ "note": "overall beta column is #NA for these leads; verification uses the MR-MEGA omnibus association P (P.value_association), ancestry-heterogeneity P, and the SD4 labeled per-ancestry table where available. Per-ancestry beta_0..3 columns in the full file are exploded for small ancestries (e.g., beta_2=-20.2 at rs10758593) and are NOT used for direction claims.",
+ "leads": {
+  "rs10758593": {
+   "assoc_P": 1.27323713172775e-13,
+   "het_P": 0.0127765397515187,
+   "n": "779602",
+   "EAF": "0.418666",
+   "EA_meta": "A",
+   "EA_gu": "A",
+   "lnBF": "26.7873",
+   "in_sd4": false
+  },
+  "rs35859536": {
+   "assoc_P": 9.30754703825498e-23,
+   "het_P": 0.000217682869089984,
+   "n": "805659",
+   "EAF": "0.660758",
+   "EA_meta": "C",
+   "EA_gu": "T",
+   "lnBF": "47.6968",
+   "in_sd4": false
+  },
+  "rs4148646": {
+   "assoc_P": 3.4300110912444e-05,
+   "het_P": 0.180006895875616,
+   "n": "807525",
+   "EAF": "0.393727",
+   "EA_meta": "C",
+   "EA_gu": "C",
+   "lnBF": "5.53546",
+   "in_sd4": false
+  },
+  "rs10466351": {
+   "assoc_P": 3.02071396570252e-274,
+   "het_P": 1.11677774655369e-14,
+   "n": "805089",
+   "EAF": "0.619164",
+   "EA_meta": "C",
+   "EA_gu": "T",
+   "lnBF": "629.206",
+   "in_sd4": false
+  },
+  "rs10487796": {
+   "assoc_P": 0.0429780318750403,
+   "het_P": 0.810907458778017,
+   "n": "807646",
+   "EAF": "0.52321",
+   "EA_meta": "T",
+   "EA_gu": "A",
+   "lnBF": "-2.45126",
+   "in_sd4": false
+  },
+  "rs9348441": {
+   "assoc_P": 4.86374516467938e-45,
+   "het_P": 2.79748906697227e-07,
+   "n": "807674",
+   "EAF": "0.717791",
+   "EA_meta": "T",
+   "EA_gu": "A",
+   "lnBF": "99.3364",
+   "in_sd4": true
+  },
+  "rs2882298": {
+   "assoc_P": 1.93112464755936e-41,
+   "het_P": 0.00742610311545693,
+   "n": "794952",
+   "EAF": "0.7009",
+   "EA_meta": "A",
+   "EA_gu": "A",
+   "lnBF": "91.0194",
+   "in_sd4": false
+  },
+  "rs6113722": {
+   "assoc_P": 2.39970465125651e-11,
+   "het_P": 0.823053771834021,
+   "n": "777314",
+   "EAF": "0.0412525",
+   "EA_meta": "A",
+   "EA_gu": "A",
+   "lnBF": "21.543",
+   "in_sd4": false
+  },
+  "rs10795945": {
+   "assoc_P": 0.000287524166673542,
+   "het_P": 0.0622140982948911,
+   "n": "771927",
+   "EAF": "0.305076",
+   "EA_meta": "T",
+   "EA_gu": "T",
+   "lnBF": "3.33055",
+   "in_sd4": false
+  },
+  "rs149336329": {
+   "assoc_P": 0.030668127375687,
+   "het_P": 0.621504643625939,
+   "n": "778819",
+   "EAF": "0.961637",
+   "EA_meta": "G",
+   "EA_gu": "T",
+   "lnBF": "-1.4048",
+   "in_sd4": false
+  }
+ }
+}

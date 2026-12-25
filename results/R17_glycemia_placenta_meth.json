@@ -1,0 +1,50 @@
+{
+ "source": "Habtewold TD et al., J Clin Endocrinol Metab 2026 (PMID 41507059, DOI 10.1210/clinem/dgag006), NICHD Fetal Growth Study placental methylation EWAS of cumulative maternal glycemic exposure (AUCgluc/AUCinsl/AUCHbA1c), CpG-level FDR<0.05, sex-stratified",
+ "method": "Paper Table 2 CpG->gene mapping (GRCh37); descriptive cross-check against 11 Gu2025 GDM lead genes; no causal inference",
+ "glycemia_cpgs": [
+  {
+   "cpg": "cg23951198",
+   "marker": "AUCgluc_male",
+   "genes": "CBLN3;KHNYN",
+   "chrpos": "chr14:24899306",
+   "FDR": 0.012
+  },
+  {
+   "cpg": "cg15608939",
+   "marker": "AUCgluc_male",
+   "genes": "NTN1",
+   "chrpos": "chr17:8907074",
+   "FDR": 0.025
+  },
+  {
+   "cpg": "cg26529437",
+   "marker": "AUCinsl_male",
+   "genes": "ITGB8",
+   "chrpos": "chr7:20381092",
+   "FDR": 0.047
+  },
+  {
+   "cpg": "cg05471842",
+   "marker": "AUCHbA1c_female",
+   "genes": "AMICA1 (JAML)",
+   "chrpos": "chr11:118086770",
+   "FDR": 0.023
+  }
+ ],
+ "lead_genes": [
+  "GLIS3",
+  "PAX4",
+  "SLC30A8",
+  "KCNJ11",
+  "MTNR1B",
+  "DGKB",
+  "CDKAL1",
+  "PCSK1",
+  "FOXA2",
+  "NUDT5",
+  "MYO5C"
+ ],
+ "overlap_with_lead_genes": 0,
+ "interpretation": "Zero overlap between placental glycemia-methylation genes and GDM lead genes: maternal glycemia-associated placental methylation operates on genes distinct from genetic lead loci - further calibrates the boundary that genetic lead loci lack direct placental environmental-methylation support.",
+ "phenome_note": "Also PACE ppBMI placenta EWAS (Commun Biol 2022, PMID 36446949): 27 CpGs adjusted model, full genome-wide results (Supplementary Data 3/4) being retrieved via Springer static-content; analysis in R17_pace_analysis.py"
+}

@@ -1,0 +1,23 @@
+{
+  "round": "R55",
+  "date": "2026-12-24",
+  "task": "Extend publication-readiness polish (R54 standard) to the remaining submission-package files: main supplementary material, methods supplementary tables, cover letter, and the internal Chinese manuscript.",
+  "supplementary_main_changes": {
+    "heading_s_prefixes": "All 40 Part S1/S2 sub-headings renamed from '2.x'/'3.x' to 'S2.x'/'S3.x' (plus sub-part headers S2.B/S3.C), eliminating number collisions with the restructured main text (Results 3.1-3.17) and matching how the main manuscript cites them ('Supplementary Results S3.21' etc.).",
+    "pointer_remapping": "All 19 Part S1 '(Result 3.x)' pointers remapped to their current homes: those promoted into the main text now read '(main Results 3.8/3.10/3.11/3.12/3.13)', those still in the supplement read '(S3.x)'. S2.5 pointer split '(main Results 3.6-3.7; S3.8-S3.9)'.",
+    "part_s2_note": "Part S2 header now explicitly lists the omitted subsection numbers (3.10, 3.11, 3.19, 3.25-3.27, 3.33 original numbering) that were promoted into the main-text Results, explaining the numbering gaps.",
+    "body_refs_updated": "'Methods 2.x'->'Methods S2.x' (18 tokens), '(Results 3.5-3.9, 3.27)' -> '(main Results 3.5-3.7, S3.8-S3.9, and main Results 3.17)', 'Result 3.10'->'main Results 3.8', 'Result 3.13'->'S3.13', 'the 3.22 five-ancestry GDM meta, so  A regional' -> 'the S3.22 five-ancestry GDM meta-analysis. A regional' (also fixed a missing sentence break), 'end of Results 3.25' -> 'the rigor-reinforcement Results section (main Results 3.13)'.",
+    "typography": "60 plain 'x10^-N' tokens converted to Unicode '×10⁻ᴺ' (122 total now); 37 spaced hyphens -> en dashes; 1 double space removed.",
+    "citation_superscripts": "18 plain bracketed citations restored to superscript (refs 7,14,15,16,18,19,20,21,22x2,23,24,27x2,28,29,30); PMID-count '(7)/(6)' tokens correctly left plain."
+  },
+  "supplementary_methods_changes": "3 spaced hyphens converted to en dashes; tables and structure otherwise already clean.",
+  "cover_letter_changes": "Three stale old-numbering references remapped: 'Result 3.22' -> 'Supplementary Results S3.31' (the lead-level GenDiP East Asian replication section, more precise), 'Result 3.28' -> 'Supplementary Results S3.28', 'Result 3.20' -> 'Supplementary Results S3.34' (multivariable-MR applicability boundary, the correct section). Cover-letter title verified byte-identical to the manuscript title.",
+  "author_block_unification": "Main manuscript author block brought to the same format as the methods paper: 'Jinhua Tian1, Hongming Li1, Songming He1,*' with superscript affiliation markers and '1 Department of ...' affiliation line (previously unnumbered); the Author-information section (para 121) already used the numbered format.",
+  "chinese_manuscript_audit": "论文正文_中文压缩版.docx audited: zero typography artifacts (0 'x10^', 0 ' - ', 0 double spaces; 102 '×10⁻' already Unicode), complete self-consistent heading numbering 2.1-2.27+ — no changes required (internal archive version, not part of the submission package).",
+  "verification": {
+    "supplementary_main": "0 residual artifacts; all 40 sub-headings S-prefixed; 0 stale old-numbering refs (remaining 'Results 3.10/3.11' matches are the new correct '(main Results 3.x)' pointers); 17 superscript citation runs.",
+    "cover_letter": "no remaining bare 'Result 3.x' references; title matches manuscript."
+  },
+  "backup": "/workspace/存档_补充材料精修前_20261224/ (byte-identical copies of all four files)",
+  "tooling": "editor_sdk channel only (doc_find + doc_replace_text + doc_update_text_property with occurrence-count/context guards and fresh finds before each mutation); no python-docx writes."
+}

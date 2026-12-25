@@ -1,0 +1,167 @@
+{
+  "FUSION_adipose|GLIS3": {
+    "gwas_n": 1419,
+    "qtl_n": 937,
+    "aligned_n": 783,
+    "qtl_p05": 132,
+    "allele": {
+      "same": 0,
+      "flip": 783,
+      "other": 1
+    }
+  },
+  "FUSION_adipose|KCNJ11": {
+    "gwas_n": 920,
+    "qtl_n": 648,
+    "aligned_n": 560,
+    "qtl_p05": 90,
+    "allele": {
+      "same": 0,
+      "flip": 560,
+      "other": 1
+    }
+  },
+  "FUSION_adipose|CDKAL1": {
+    "gwas_n": 1018,
+    "qtl_n": 725,
+    "aligned_n": 633,
+    "qtl_p05": 16,
+    "allele": {
+      "same": 0,
+      "flip": 633,
+      "other": 1
+    }
+  },
+  "FUSION_adipose|NUDT5": {
+    "gwas_n": 1171,
+    "qtl_n": 699,
+    "aligned_n": 511,
+    "qtl_p05": 77,
+    "allele": {
+      "same": 0,
+      "flip": 511,
+      "other": 2
+    }
+  },
+  "FUSION_adipose|MYO5C": {
+    "gwas_n": 1010,
+    "qtl_n": 372,
+    "aligned_n": 285,
+    "qtl_p05": 26,
+    "allele": {
+      "same": 0,
+      "flip": 285,
+      "other": 1
+    }
+  },
+  "GTEx10_pancreas|GLIS3": {
+    "gwas_n": 1419,
+    "qtl_n": 1069,
+    "aligned_n": 817,
+    "qtl_p05": 61,
+    "allele": {
+      "same": 0,
+      "flip": 817,
+      "other": 0
+    }
+  },
+  "GTEx10_pancreas|KCNJ11": {
+    "gwas_n": 920,
+    "qtl_n": 689,
+    "aligned_n": 546,
+    "qtl_p05": 91,
+    "allele": {
+      "same": 0,
+      "flip": 546,
+      "other": 0
+    }
+  },
+  "GTEx10_pancreas|CDKAL1": {
+    "gwas_n": 1018,
+    "qtl_n": 808,
+    "aligned_n": 622,
+    "qtl_p05": 51,
+    "allele": {
+      "same": 0,
+      "flip": 622,
+      "other": 1
+    }
+  },
+  "GTEx10_pancreas|NUDT5": {
+    "gwas_n": 1171,
+    "qtl_n": 789,
+    "aligned_n": 545,
+    "qtl_p05": 4,
+    "allele": {
+      "same": 0,
+      "flip": 545,
+      "other": 2
+    }
+  },
+  "GTEx10_pancreas|MYO5C": {
+    "gwas_n": 1010,
+    "qtl_n": 553,
+    "aligned_n": 446,
+    "qtl_p05": 97,
+    "allele": {
+      "same": 0,
+      "flip": 446,
+      "other": 1
+    }
+  },
+  "GTEx10_adipose_sub|GLIS3": {
+    "gwas_n": 1419,
+    "qtl_n": 1109,
+    "aligned_n": 817,
+    "qtl_p05": 97,
+    "allele": {
+      "same": 0,
+      "flip": 817,
+      "other": 0
+    }
+  },
+  "GTEx10_adipose_sub|KCNJ11": {
+    "gwas_n": 920,
+    "qtl_n": 700,
+    "aligned_n": 546,
+    "qtl_p05": 61,
+    "allele": {
+      "same": 0,
+      "flip": 546,
+      "other": 0
+    }
+  },
+  "GTEx10_adipose_sub|CDKAL1": {
+    "gwas_n": 1018,
+    "qtl_n": 835,
+    "aligned_n": 636,
+    "qtl_p05": 108,
+    "allele": {
+      "same": 0,
+      "flip": 636,
+      "other": 1
+    }
+  },
+  "GTEx10_adipose_sub|NUDT5": {
+    "gwas_n": 1171,
+    "qtl_n": 813,
+    "aligned_n": 548,
+    "qtl_p05": 56,
+    "allele": {
+      "same": 0,
+      "flip": 548,
+      "other": 2
+    }
+  },
+  "GTEx10_adipose_sub|MYO5C": {
+    "gwas_n": 1010,
+    "qtl_n": 615,
+    "aligned_n": 448,
+    "qtl_p05": 2,
+    "allele": {
+      "same": 0,
+      "flip": 448,
+      "other": 1
+    }
+  }
+}

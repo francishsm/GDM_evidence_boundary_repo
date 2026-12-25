@@ -1,0 +1,363 @@
+{
+  "GLIS3": {
+    "n_studies": 104,
+    "n_pmid": 56,
+    "domains": {
+      "pregnancy": 6,
+      "glycemic": 35,
+      "other": 26
+    },
+    "pregnancy_traits": [
+      [
+        "42225636",
+        "Gestational diabetes",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "36653562",
+        "Gestational diabetes (for exclusion)",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "34131076",
+        "Birth weight (direct effects)",
+        [
+          "birth weight"
+        ]
+      ],
+      [
+        "40325049",
+        "Gestational diabetes mellitus",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "40069456",
+        "ICD10 O24.4: Diabetes mellitus arising in pregnancy",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "42109742",
+        "Gestational diabetes mellitus",
+        [
+          "gestational diabetes"
+        ]
+      ]
+    ]
+  },
+  "PAX4": {
+    "n_studies": 19,
+    "n_pmid": 12,
+    "domains": {
+      "pregnancy": 0,
+      "glycemic": 12,
+      "other": 1
+    },
+    "pregnancy_traits": []
+  },
+  "SLC30A8": {
+    "n_studies": 200,
+    "n_pmid": 63,
+    "domains": {
+      "pregnancy": 3,
+      "glycemic": 62,
+      "other": 5
+    },
+    "pregnancy_traits": [
+      [
+        "42225636",
+        "Gestational diabetes",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "42109742",
+        "Gestational diabetes mellitus",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "36653562",
+        "Gestational diabetes (for exclusion)",
+        [
+          "gestational diabetes"
+        ]
+      ]
+    ]
+  },
+  "KCNJ11": {
+    "n_studies": 189,
+    "n_pmid": 55,
+    "domains": {
+      "pregnancy": 0,
+      "glycemic": 40,
+      "other": 21
+    },
+    "pregnancy_traits": []
+  },
+  "CDKAL1": {
+    "n_studies": 200,
+    "n_pmid": 62,
+    "domains": {
+      "pregnancy": 10,
+      "glycemic": 43,
+      "other": 20
+    },
+    "pregnancy_traits": [
+      [
+        "40968291",
+        "Glycated hemoglobin HbA1c levels",
+        [
+          "HbA1c measurement"
+        ]
+      ],
+      [
+        "42109742",
+        "Gestational diabetes mellitus",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "36653562",
+        "Gestational diabetes (for exclusion)",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "40325049",
+        "Oral glucose tolerance test-1h",
+        [
+          "glucose tolerance test"
+        ]
+      ],
+      [
+        "31681408",
+        "Birth weight (MTAG)",
+        [
+          "birth weight"
+        ]
+      ],
+      [
+        "42225636",
+        "2-hour glucose during pregnancy",
+        [
+          "gestational blood glucose level"
+        ]
+      ],
+      [
+        "38182742",
+        "Gestational diabetes",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "40069456",
+        "ICD10 O24.4: Diabetes mellitus arising in pregnancy",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "27680694",
+        "Birth weight",
+        [
+          "birth weight"
+        ]
+      ],
+      [
+        "31043758",
+        "Birth weight",
+        [
+          "birth weight"
+        ]
+      ]
+    ]
+  },
+  "DGKB": {
+    "n_studies": 134,
+    "n_pmid": 50,
+    "domains": {
+      "pregnancy": 0,
+      "glycemic": 47,
+      "other": 9
+    },
+    "pregnancy_traits": []
+  },
+  "PCSK1": {
+    "n_studies": 167,
+    "n_pmid": 51,
+    "domains": {
+      "pregnancy": 7,
+      "glycemic": 29,
+      "other": 31
+    },
+    "pregnancy_traits": [
+      [
+        "42225636",
+        "Gestational diabetes",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "36653562",
+        "Other maternal disorders predominantly related to pregnancy",
+        [
+          "pregnancy disorder"
+        ]
+      ],
+      [
+        "23903356",
+        "Glycemic traits (pregnancy)",
+        [
+          "blood glucose amount"
+        ]
+      ],
+      [
+        "40325049",
+        "Glycated hemoglobin levels",
+        [
+          "HbA1c measurement"
+        ]
+      ],
+      [
+        "40069456",
+        "ICD10 O24.4: Diabetes mellitus arising in pregnancy",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "42109742",
+        "Gestational diabetes mellitus",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "38182742",
+        "Gestational diabetes",
+        [
+          "gestational diabetes"
+        ]
+      ]
+    ]
+  },
+  "FOXA2": {
+    "n_studies": 43,
+    "n_pmid": 23,
+    "domains": {
+      "pregnancy": 6,
+      "glycemic": 21,
+      "other": 0
+    },
+    "pregnancy_traits": [
+      [
+        "42109742",
+        "Gestational diabetes mellitus",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "40325049",
+        "Fasting plasma glucose",
+        [
+          "blood glucose amount"
+        ]
+      ],
+      [
+        "40968291",
+        "Birth weight (UKB data field 20022)",
+        [
+          "birth weight"
+        ]
+      ],
+      [
+        "36653562",
+        "Gestational diabetes (for exclusion)",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "34131076",
+        "Birth weight (direct effects)",
+        [
+          "birth weight"
+        ]
+      ],
+      [
+        "42225636",
+        "Gestational diabetes",
+        [
+          "gestational diabetes"
+        ]
+      ]
+    ]
+  },
+  "MTNR1B": {
+    "n_studies": 31,
+    "n_pmid": 21,
+    "domains": {
+      "pregnancy": 3,
+      "glycemic": 18,
+      "other": 3
+    },
+    "pregnancy_traits": [
+      [
+        "40325049",
+        "Gestational diabetes mellitus",
+        [
+          "gestational diabetes"
+        ]
+      ],
+      [
+        "42225636",
+        "Fasting glucose during pregnancy",
+        [
+          "gestational blood glucose level"
+        ]
+      ],
+      [
+        "22233651",
+        "Diabetes (gestational)",
+        [
+          "gestational diabetes"
+        ]
+      ]
+    ]
+  },
+  "NUDT5": {
+    "n_studies": 35,
+    "n_pmid": 25,
+    "domains": {
+      "pregnancy": 0,
+      "glycemic": 17,
+      "other": 9
+    },
+    "pregnancy_traits": []
+  },
+  "MYO5C": {
+    "n_studies": 80,
+    "n_pmid": 22,
+    "domains": {
+      "pregnancy": 0,
+      "glycemic": 12,
+      "other": 11
+    },
+    "pregnancy_traits": []
+  }
+}

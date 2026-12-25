@@ -1,0 +1,23 @@
+{
+ "round": "R67",
+ "date": "2026-12-25",
+ "scope": "P0 vulnerability fixes from R67 advisory: (1) Zenodo v3 licence-package repair, (2) deCODE public pQTL source verification for NUDT5 boundary closure, (3) advisory memo delivered (GitHub mirror + manuscript data-availability wording pending user decision)",
+ "R67a_zenodo_v3": {
+  "motivation": "R66 advisory audit confirmed LICENSE.md/DATA_LICENSE.md promised in record description but absent from all 18 files (scripts.zip/derived_tables.zip contain no licence docs); README_v2.md keywork leftover from R66 poisoned-key workaround",
+  "executed": "v3 draft 25618128 created via reused token (user confirmed old token unrevoked; user additionally supplied a second token 09:40, both verified working); LICENSE.md + DATA_LICENSE.md + README.md (R65/R66 state) uploaded and committed with md5 verification; metadata version=v3, related_identifiers=[10.5281/zenodo.23938291 references] (requires relation_type:{id:references} OBJECT format - string form silently dropped), license cc-by-4.0 retained",
+  "published_prematurely": "v3 first published with ONLY 3 files - InvenioRDM new-version drafts do NOT inherit previous-version files (same trap as R66, under-appreciated); 17 remaining files upload attempt hit 'Bucket is locked for modifications' 403 caused by concurrent script instances (auto-backgrounded + manual retry overlapped); processes killed, lock persisting >10min, long-poll in progress",
+  "target_final_state": "v3 = 20 files (v2's 18 minus README_v2.md plus LICENSE.md/DATA_LICENSE.md/README.md), then republish",
+  "user_action_requested": "fill deCODE form at https://download.decode.is/form/folder/proteomics (name/email/institution only, no DUA) to receive download link for per-protein pQTL files"
+ },
+ "R67b_decode_pqtl_verification": {
+  "finding": "decode.com/summarydata hosts PUBLIC per-protein pQTL summary statistics: Ferkingstad 2021 Nat Genet (35,559 Icelanders, SomaScan 4,907 proteins) at download.decode.is/form/folder/proteomics; Eldjarn 2023 Nature Olink comparison 19.7TB (skip); form-gated (email-logged link, no DUA)",
+  "implication_for_boundary": "R64b NUDT5 boundary ('UKB-PPP Synapse-gated, CS-restricted coloc would inflate H4, not run') can be CLOSED with full genome-wide deCODE SomaScan stats for NUDT5 (measured, sentinel rs7099650 per R64b): region-restricted coloc with proper credible sets avoids the CS-subset inflation trap entirely; MYO5C boundary unchanged (measured nowhere)",
+  "bonus_resource": "Juliusdottir 2021 parental-origin birth weight stats (Birthweight_offspring_mothers/fathers .gz) - potential upgrade material for R16 maternal-vs-fetal layer",
+  "next_step": "user fills form -> download NUDT5 (Q9UKK9) genome-wide gz -> region extraction + allele alignment (r64c_refetch.py pipeline pattern) -> coloc.abf P-value mode + SuSiE with fixed alignment -> supplement S3.18/S3.13 update"
+ },
+ "pending_user_decisions": [
+  "manuscript Data availability rewrite: single-blind DOI citation vs anonymous-review wording (P0-2)",
+  "GitHub mirror execution - needs user GitHub credential/token (P0-3)",
+  "deCODE form filling (P1-1 prerequisite)"
+ ]
+}

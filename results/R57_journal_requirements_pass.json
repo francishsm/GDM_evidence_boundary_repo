@@ -1,0 +1,34 @@
+{
+ "round": "R57",
+ "date": "2026-12-24",
+ "scope": "journal-requirements completeness pass across all five submission files",
+ "backup": "/workspace/存档_R57终审前_20261224/ (byte-identical copies of all five files)",
+ "stale_pointer_remap": {
+  "finding": "R55 renamed the 40 supplement headings to S-prefixes but left ~45 in-body bare pointers ('3.24-3.25', 'Whereas 3.22', 'in 3.10', 'extracted in 2.20', 'islet data in 2.14', '(see 2.23)', '3.31-3.33') referring to the OLD pre-compression numbering; after R55's renaming most of these numbers no longer resolve (S3.22 does not exist; 3.10/3.19/3.25-3.27/3.33 were promoted into the main text), making the supplement unreadable at those points.",
+  "mapping_derived": "old Results 3.22 (five-ancestry GenDiP meta) -> main Results 3.11; old 3.10/3.11 -> main Results 3.8/3.9; old 3.19 -> main Results 3.10; old 3.25 -> main Results 3.13; old 3.27 -> main Results 3.17; old 3.24/3.14/3.12/3.17/3.18/3.20 etc. -> S3.x (numbers preserved); old Methods 2.14 -> Methods S2.13 (van de Bunt islet), old 2.20 -> Methods S2.12 (FinnGen endpoint extraction), 'see 2.23' -> 'see below' (content is in the same S2.22).",
+  "fix": "47 remappings applied in the supplement (each occurrence located, mapped to its content-bearing target, verified zero residue by strict re-scan; remaining hits are range expressions, the intentional 'original numbering' historical lists, and decimals)."
+ },
+ "intro_numbering_fixes": [
+  "Part S1 note: 'sixteen retained Results subsections as 3.1-3.16' -> 'seventeen ... as 3.1-3.17' (stale pre-R52 count)",
+  "main Methods: retained-subsection enumeration '(original numbering 3.8-3.9, 3.12-3.18, 3.20-3.21, 3.23, 3.28-3.32, 3.34)' was missing 3.24 -> '3.23-3.24' (19 retained = heading inventory)",
+  "Part S2 header promoted-list was missing 3.22 (S3.22 has no heading) -> list now complete: 3.10, 3.11, 3.19, 3.22, 3.25-3.27, 3.33"
+ ],
+ "backmatter_style_unification": {
+  "change": "main manuscript back-matter headings unnumbered per Frontiers convention (matching the methods paper): '5 Data availability'->'Data availability', '6 Code availability'->'Code availability', '8 Author contributions (CRediT)'->..., '9 Conflict of interest'->..., '10 Funding and acknowledgments'->...; no in-text cross-references to those numbers existed (verified).",
+  "author_info_dedup": "numbered section '7 Author information and affiliation' duplicated the title page; its unique content (other-author emails) merged into the title-page correspondence line ('*Correspondence: ... ORCID .... Emails: Jinhua Tian ...; Hongming Li ....') and the heading + duplicate paragraph deleted (main 160->158 paragraphs). Note: an intermediate buggy replace loop appended the email string 12x (old string was a prefix of the new); repaired to exactly 1 and verified."
+ },
+ "frontiers_requirements_check": {
+  "keywords": "main 8 keywords (within limit); methods paper had 10 -> trimmed to 8 by dropping 'HLA' and 'Bayes factor' (least distinctive)",
+  "abstract": "main abstract 275 words (limit ~350) — pass",
+  "funding": "methods paper Funding read bare 'No.' -> expanded to 'None. Acknowledgments: We thank the 1KCP consortium (YangLab portal), the Chinese pregnancy glycemic GWAS and GDBIG consortia, GWAS Catalog/EBI, the Human Cell Atlas and OneK1K consortia, Open Targets, Connectivity Map/LINCS, GEO and the 1000 Genomes Project...' (resource list matched to its own Data availability section)",
+  "cover_letter_labels": "four paragraph lead-ins were glued to their body text without a period and without bold ('Why this fits the journalGestational...', 'standardWe are aware', 'What is newThree features', 'boundariesWe state') -> separator '. ' inserted and all five lead-in labels (incl. the 2024-policy one) bolded, matching the existing bold section headings; 'Three features distinguish this work' corrected to 'Four features' (it lists items (1)-(4))",
+  "value_consistency": "cover-letter statistics re-verified against the final manuscript: GenDiP EAS replication (4,346 cases/23,286 controls; 8/11 detectable, 7 nominal, 3 GWS: MTNR1B 3.9e-34, CDKAL1 1.8e-19, SLC30A8 3.9e-10) matches S3.31 verbatim; H4 0.931/0.900/0.032, rho=0.688, 2/30, 5/8->3/8, score weights all match — no changes needed"
+ },
+ "main_pointer_fix": "main Methods 'method blocks (2.5-2.23)' -> '(S2.5-S2.23)' (they are supplement sections)",
+ "verified_clean": [
+  "supplement: zero unresolved bare pointers after remap (strict re-scan; only ranges, historical 'original numbering' lists and decimals remain, all intentional)",
+  "main: back-matter now Frontiers-style unnumbered; title page carries full correspondence incl. all author emails; paragraph count 158",
+  "cover: five bold lead-in labels with proper sentence separation; 'Four features' count fixed; all statistics match the manuscript",
+  "methods: 8 keywords; funding statement complete; (from R56) citation style, P-italics, exponents unchanged"
+ ]
+}

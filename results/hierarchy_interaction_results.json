@@ -1,0 +1,37 @@
+{
+ "feasibility_note": "EAS independent maternal lacks 1hG; China-discovery lead is single-phenotype marginal with allele flips -> not an independent third ancestry. Downgraded to interaction test on 24 pairs.",
+ "n": 24,
+ "phenotypes": [
+  "2hG",
+  "FG",
+  "GDM"
+ ],
+ "main_slope": 0.934,
+ "main_r2": 0.872,
+ "interaction_LR": 0.153,
+ "interaction_df": 2,
+ "interaction_p": 0.9263215404088307,
+ "per_phenotype": {
+  "GDM": {
+   "n": 8,
+   "slope": 0.965,
+   "lo": 0.703,
+   "hi": 1.227,
+   "p": 0.00010436437115095958
+  },
+  "FG": {
+   "n": 8,
+   "slope": 0.941,
+   "lo": 0.602,
+   "hi": 1.28,
+   "p": 0.0004979524792679936
+  },
+  "2hG": {
+   "n": 8,
+   "slope": 0.896,
+   "lo": 0.453,
+   "hi": 1.339,
+   "p": 0.0025831077057388435
+  }
+ }
+}

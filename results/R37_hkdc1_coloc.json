@@ -1,0 +1,228 @@
+{
+  "question": "Is the HKDC1 rs10762264 association the SAME causal signal in GDM (discovery and FinnGen) and in OGTT-2h glucose (companion trait of the same discovery study, Chinese pregnancies), rather than two distinct LD-linked signals?",
+  "method": "Approximate ABF colocalization (Giambartolomei 2014 Bayes-factor formula; V=SE^2; prior W=0.20 for case-control log-OR traits, W=0.15 for quantitative log-glucose traits), region = chr10:68,717,077-69,717,077 (rs10762264 +/-500kb); alleles aligned to file-a effect allele; palindromic pairs resolved by EAF nearest match; p12 sensitivity grid and W sensitivity; structure identical to the R coloc.abf 5.2.3 runs used in R11.",
+  "region": {
+    "chr": "10",
+    "lo": 68717077,
+    "hi": 69717077,
+    "window_kb": 500
+  },
+  "files": {
+    "gu_gdm": "Gu2025 GDM GCST90566419, 12,024 cases / 67,845 controls",
+    "fg_gdm": "FinnGen R13 gestational diabetes (TYPE2 DIABETES OF PREGNANCY)",
+    "ogtt2h_eur": "OGTT-2h glucose during pregnancy, COMPANION GWAS OF THE SAME DISCOVERY STUDY (Gu2025, GCST90566423, n=84,743 Chinese pregnancies, PMID 40325049)"
+  },
+  "pairs": {
+    "gu_gdm__x__ogtt2h_eur": {
+      "file_a": "Gu2025 GDM GCST90566419, 12,024 cases / 67,845 controls",
+      "file_b": "OGTT-2h glucose during pregnancy, COMPANION GWAS OF THE SAME DISCOVERY STUDY (Gu2025, GCST90566423, n=84,743 Chinese pregnancies, PMID 40325049)",
+      "n_common": 5017,
+      "W_a": 0.2,
+      "W_b": 0.15,
+      "grid": {
+        "1e-05": {
+          "PP_H4": 0.982931,
+          "PP_H3": 0.017068,
+          "PP_H0": 0.0,
+          "PP_H1": 0.0,
+          "PP_H2": 1.25e-06,
+          "max_SNP_PP_H4": 0.9691,
+          "top_snp": "rs35199395",
+          "lead_is_top": false
+        },
+        "1e-06": {
+          "PP_H4": 0.852039,
+          "PP_H3": 0.14795,
+          "PP_H0": 0.0,
+          "PP_H1": 0.0,
+          "PP_H2": 1.083e-05,
+          "max_SNP_PP_H4": 0.9691,
+          "top_snp": "rs35199395",
+          "lead_is_top": false
+        }
+      },
+      "W_sens": [
+        {
+          "W_a": 0.1,
+          "PP_H4": 0.983459
+        },
+        {
+          "W_a": 0.3,
+          "PP_H4": 0.982745
+        }
+      ],
+      "lead": {
+        "gu_gdm": {
+          "pos": 69217077,
+          "ea": "A",
+          "oa": "G",
+          "beta": 0.1281,
+          "se": 0.0251,
+          "eaf": 0.2545,
+          "p": 3.183e-07
+        },
+        "ogtt2h_eur": {
+          "pos": 69217077,
+          "ea": "A",
+          "oa": "G",
+          "beta": 0.1425,
+          "se": 0.0084,
+          "eaf": 0.2545,
+          "p": 2.069e-64
+        }
+      },
+      "independence_class": "within-cohort (same study, same pregnancies; consistency not replication)"
+    },
+    "fg_gdm__x__ogtt2h_eur": {
+      "file_a": "FinnGen R13 gestational diabetes (TYPE2 DIABETES OF PREGNANCY)",
+      "file_b": "OGTT-2h glucose during pregnancy, COMPANION GWAS OF THE SAME DISCOVERY STUDY (Gu2025, GCST90566423, n=84,743 Chinese pregnancies, PMID 40325049)",
+      "n_common": 3024,
+      "W_a": 0.2,
+      "W_b": 0.15,
+      "grid": {
+        "1e-05": {
+          "PP_H4": 0.965544,
+          "PP_H3": 0.031919,
+          "PP_H0": 0.0,
+          "PP_H1": 0.0,
+          "PP_H2": 0.00253642,
+          "max_SNP_PP_H4": 0.9803,
+          "top_snp": "rs35199395",
+          "lead_is_top": false
+        },
+        "1e-06": {
+          "PP_H4": 0.737,
+          "PP_H3": 0.243639,
+          "PP_H0": 0.0,
+          "PP_H1": 0.0,
+          "PP_H2": 0.01936052,
+          "max_SNP_PP_H4": 0.9803,
+          "top_snp": "rs35199395",
+          "lead_is_top": false
+        }
+      },
+      "W_sens": [
+        {
+          "W_a": 0.1,
+          "PP_H4": 0.965578
+        },
+        {
+          "W_a": 0.3,
+          "PP_H4": 0.965512
+        }
+      ],
+      "lead": {
+        "fg_gdm": {
+          "pos": 69217077,
+          "ea": "A",
+          "oa": "G",
+          "beta": 0.0529104,
+          "se": 0.012523,
+          "eaf": 0.745506,
+          "p": 2.38875e-05
+        },
+        "ogtt2h_eur": {
+          "pos": 69217077,
+          "ea": "A",
+          "oa": "G",
+          "beta": 0.1425,
+          "se": 0.0084,
+          "eaf": 0.2545,
+          "p": 2.069e-64
+        }
+      },
+      "independence_class": "cross-cohort and cross-ancestry (FinnGen EUR vs Gu2025 Chinese OGTT-2h); independent of discovery"
+    },
+    "gu_gdm__x__fg_gdm": {
+      "file_a": "Gu2025 GDM GCST90566419, 12,024 cases / 67,845 controls",
+      "file_b": "FinnGen R13 gestational diabetes (TYPE2 DIABETES OF PREGNANCY)",
+      "n_common": 3018,
+      "W_a": 0.2,
+      "W_b": 0.2,
+      "grid": {
+        "1e-05": {
+          "PP_H4": 0.986871,
+          "PP_H3": 0.012161,
+          "PP_H0": 7e-08,
+          "PP_H1": 0.00096646,
+          "PP_H2": 9e-07,
+          "max_SNP_PP_H4": 0.3304,
+          "top_snp": "rs4746822",
+          "lead_is_top": false
+        },
+        "1e-06": {
+          "PP_H4": 0.882586,
+          "PP_H3": 0.108762,
+          "PP_H0": 6.4e-07,
+          "PP_H1": 0.00864327,
+          "PP_H2": 8.08e-06,
+          "max_SNP_PP_H4": 0.3304,
+          "top_snp": "rs4746822",
+          "lead_is_top": false
+        }
+      },
+      "W_sens": [
+        {
+          "W_a": 0.1,
+          "PP_H4": 0.986572
+        },
+        {
+          "W_a": 0.3,
+          "PP_H4": 0.986935
+        }
+      ],
+      "lead": {
+        "gu_gdm": {
+          "pos": 69217077,
+          "ea": "A",
+          "oa": "G",
+          "beta": 0.1281,
+          "se": 0.0251,
+          "eaf": 0.2545,
+          "p": 3.183e-07
+        },
+        "fg_gdm": {
+          "pos": 69217077,
+          "ea": "A",
+          "oa": "G",
+          "beta": 0.0529104,
+          "se": 0.012523,
+          "eaf": 0.745506,
+          "p": 2.38875e-05
+        }
+      },
+      "independence_class": "positive control"
+    }
+  },
+  "lead_region_rank": {
+    "gu_gdm": {
+      "rank": 19,
+      "n": 5017,
+      "top_snp": "rs4746822",
+      "top_p": 2.482e-09,
+      "lead_p": 3.183e-07
+    },
+    "fg_gdm": {
+      "rank": 14,
+      "n": 7485,
+      "top_snp": "rs537982442",
+      "top_p": 2.66318e-07,
+      "lead_p": 2.38875e-05
+    },
+    "ogtt2h_eur": {
+      "rank": 13,
+      "n": 5017,
+      "top_snp": "rs35199395",
+      "top_p": 5.009e-72,
+      "lead_p": 2.069e-64
+    }
+  },
+  "independence_correction_note": "R38 CORRECTION (2026-12-24): the file_b label previously read 'OGTT-2h glucose, EUR (GCST90566423, Chen 2021)'. GWAS Catalog v2 metadata (PMID 40325049, Gu et al. 2025 Nat Commun) shows GCST90566423 is the COMPANION OGTT-2h GWAS of the same discovery study in CHINESE pregnancies (n=84,743), not a European cohort. Verified empirically: EAF of 119,999 shared SNPs correlates r=1.0000 (mean |dEAF|=0.0000) with the discovery GDM file (GCST90566419), i.e. the same sample base and imputation pipeline. Interpretation updated: pair gu_gdm x ogtt2h is a WITHIN-COHORT consistency result (same pregnancies; the GDM lead and post-load glycaemia share one causal signal inside the same sample - expected behaviour under mediation, NOT independent evidence); pair fg_gdm(FinnGen, EUR) x ogtt2h(Chinese) is the genuinely cross-cohort AND cross-ancestry colocalization (PP_H4=0.966), and is the strongest same-causal-variant evidence. All posterior numbers are unchanged; only labels and interpretation were corrected. The manuscript Methods/Results/data-availability sentences were fixed in the same round.",
+  "ancestry_verification": {
+    "method": "EAF correlation on shared SNPs vs discovery GDM file (GCST90566419) and vs FinnGen R13 (EUR)",
+    "n_shared_with_gu2025": 119999,
+    "pearson_r_eaf": 1.0,
+    "mean_abs_eaf_diff": 0.0,
+    "conclusion": "GCST90566423 = companion Chinese-ancestry GWAS of the discovery study"
+  }
+}

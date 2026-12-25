@@ -1,0 +1,394 @@
+{
+ "question": "Why do 22/33 curated HDL associations go AGAINST the insulin-resistance expectation (GDM risk alleles raise rather than lower HDL)?",
+ "method": "per-row reconstruction from R33_direction_audited.tsv with dual study-family exclusion (GCST90861010, GCST90566419, GCST90566420-24), GWS P<5e-8, expectation: GDM risk allele lowers HDL (insulin-resistance dyslipidemia)",
+ "summary": {
+  "n": 37,
+  "as_expected": 11,
+  "against": 26,
+  "binom_p_as_expected": 0.020073851919732988
+ },
+ "per_lead": [
+  {
+   "rs": "rs76895963",
+   "n_rows": 11,
+   "n_against": 11,
+   "min_p": 1e-24,
+   "mean_b": 0.0791568264,
+   "gene": "CCND2",
+   "disc_sign": 1
+  },
+  {
+   "rs": "rs7970695",
+   "n_rows": 15,
+   "n_against": 10,
+   "min_p": 9e-63,
+   "mean_b": -0.0037761998,
+   "gene": "HNF1A",
+   "disc_sign": -1
+  },
+  {
+   "rs": "rs4665972",
+   "n_rows": 11,
+   "n_against": 5,
+   "min_p": 6e-36,
+   "mean_b": 0.0026224832,
+   "gene": "SNX17",
+   "disc_sign": -1
+  }
+ ],
+ "tg_cross": {
+  "tg_concordant_leads": [
+   "rs35859536",
+   "rs4665972",
+   "rs76895963"
+  ],
+  "tg_discordant_leads": [
+   "rs4665972",
+   "rs7970695",
+   "rs9379084"
+  ],
+  "hdl_against_and_tg_concordant": [
+   "rs4665972",
+   "rs76895963"
+  ],
+  "hdl_against_and_tg_discordant": [
+   "rs4665972",
+   "rs7970695"
+  ]
+ },
+ "rows": [
+  {
+   "rs": "rs7970695",
+   "study": "GCST90828008",
+   "first_author": "Farashi S",
+   "traits": "cholesterol to total lipids in very large HDL percentage",
+   "beta_aligned": 0.0914234,
+   "p": 6.0000000000000004e-18,
+   "against_expect": false
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90827934",
+   "first_author": "Farashi S",
+   "traits": "Phospholipids:total lipids ratio",
+   "beta_aligned": -0.0279314,
+   "p": 3e-22,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90827931",
+   "first_author": "Farashi S",
+   "traits": "total lipids in small HDL measurement",
+   "beta_aligned": 0.0144835,
+   "p": 2e-09,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90827930",
+   "first_author": "Farashi S",
+   "traits": "free cholesterol measurement",
+   "beta_aligned": -0.0393114,
+   "p": 6.999999999999999e-16,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90827927",
+   "first_author": "Farashi S",
+   "traits": "free cholesterol in small HDL measurement",
+   "beta_aligned": 0.00233299,
+   "p": 1e-08,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90827926",
+   "first_author": "Farashi S",
+   "traits": "cholesteryl esters in HDL measurement",
+   "beta_aligned": 0.0393114,
+   "p": 6.999999999999999e-16,
+   "against_expect": false
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90827921",
+   "first_author": "Farashi S",
+   "traits": "remnant cholesterol measurement",
+   "beta_aligned": 0.0364244,
+   "p": 5.9999999999999996e-36,
+   "against_expect": false
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90827906",
+   "first_author": "Farashi S",
+   "traits": "total cholesterol measurement",
+   "beta_aligned": 0.0517216,
+   "p": 1e-31,
+   "against_expect": false
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90827867",
+   "first_author": "Farashi S",
+   "traits": "free cholesterol measurement",
+   "beta_aligned": -0.0346569,
+   "p": 2e-19,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90827865",
+   "first_author": "Farashi S",
+   "traits": "free cholesterol measurement",
+   "beta_aligned": -0.000745197,
+   "p": 2e-19,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90827863",
+   "first_author": "Farashi S",
+   "traits": "cholesteryl esters in HDL measurement",
+   "beta_aligned": 0.0346569,
+   "p": 2e-19,
+   "against_expect": false
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90827806",
+   "first_author": "Farashi S",
+   "traits": "Phospholipids:total lipids ratio",
+   "beta_aligned": 0.037635,
+   "p": 2e-11,
+   "against_expect": false
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90827773",
+   "first_author": "Farashi S",
+   "traits": "lipoprotein measurement",
+   "beta_aligned": -0.0212556,
+   "p": 3.0000000000000002e-18,
+   "against_expect": true
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90827771",
+   "first_author": "Farashi S",
+   "traits": "lipoprotein measurement",
+   "beta_aligned": 0.000505115,
+   "p": 3.0000000000000004e-09,
+   "against_expect": false
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90827769",
+   "first_author": "Farashi S",
+   "traits": "free cholesterol measurement",
+   "beta_aligned": -0.0280359,
+   "p": 4e-12,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90827765",
+   "first_author": "Farashi S",
+   "traits": "cholesteryl esters in HDL measurement",
+   "beta_aligned": 0.0280359,
+   "p": 4e-12,
+   "against_expect": false
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90302084",
+   "first_author": "Karjalainen MK",
+   "traits": "high density lipoprotein cholesterol measurement|Free cholesterol:total lipids ratio",
+   "beta_aligned": 0.0289,
+   "p": 2e-12,
+   "against_expect": false
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90302082",
+   "first_author": "Karjalainen MK",
+   "traits": "high density lipoprotein cholesterol measurement|Cholesteryl esters:total lipids ratio",
+   "beta_aligned": -0.0436,
+   "p": 1e-26,
+   "against_expect": true
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90302080",
+   "first_author": "Karjalainen MK",
+   "traits": "high density lipoprotein cholesterol measurement|Cholesterol:total lipids ratio",
+   "beta_aligned": -0.0423,
+   "p": 3.0000000000000002e-25,
+   "against_expect": true
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90269499",
+   "first_author": "Davyson E",
+   "traits": "remnant cholesterol measurement",
+   "beta_aligned": 0.0384682,
+   "p": 2e-15,
+   "against_expect": false
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90179147",
+   "first_author": "Koskeridis F",
+   "traits": "high density lipoprotein cholesterol measurement",
+   "beta_aligned": -0.04538,
+   "p": 9.000000000000001e-63,
+   "against_expect": true
+  },
+  {
+   "rs": "rs4665972",
+   "study": "GCST90179147",
+   "first_author": "Koskeridis F",
+   "traits": "high density lipoprotein cholesterol measurement",
+   "beta_aligned": -0.02972,
+   "p": 3e-28,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90239670",
+   "first_author": "Graham SE",
+   "traits": "non-high density lipoprotein cholesterol measurement",
+   "beta_aligned": 0.0768166,
+   "p": 1e-24,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90093015",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement|Triglycerides:total lipids ratio",
+   "beta_aligned": 0.0940833,
+   "p": 4e-10,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90093013",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement|Phospholipids:total lipids ratio",
+   "beta_aligned": -0.0281835,
+   "p": 6.000000000000001e-13,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90093012",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement|amount of phospholipid",
+   "beta_aligned": -0.0251826,
+   "p": 4.9999999999999995e-11,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90093011",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement",
+   "beta_aligned": -0.0253661,
+   "p": 4e-11,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90093010",
+   "first_author": "Richardson TG",
+   "traits": "lipid measurement|high density lipoprotein cholesterol measurement",
+   "beta_aligned": -0.0239918,
+   "p": 4e-10,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90093009",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement|Free cholesterol:total lipids ratio",
+   "beta_aligned": 0.0250568,
+   "p": 3e-11,
+   "against_expect": false
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90092954",
+   "first_author": "Richardson TG",
+   "traits": "triglyceride measurement|high density lipoprotein cholesterol measurement",
+   "beta_aligned": 0.104642,
+   "p": 2e-11,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90092952",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement|amount of phospholipid",
+   "beta_aligned": 0.0972165,
+   "p": 1e-09,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90092951",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement",
+   "beta_aligned": 0.0938135,
+   "p": 5e-09,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90092950",
+   "first_author": "Richardson TG",
+   "traits": "lipid measurement|high density lipoprotein cholesterol measurement",
+   "beta_aligned": 0.102109,
+   "p": 2e-10,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90092948",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement|free cholesterol measurement",
+   "beta_aligned": 0.0958104,
+   "p": 1e-09,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90092902",
+   "first_author": "Richardson TG",
+   "traits": "triglyceride measurement|high density lipoprotein cholesterol measurement",
+   "beta_aligned": 0.094872,
+   "p": 2e-09,
+   "against_expect": true
+  },
+  {
+   "rs": "rs7970695",
+   "study": "GCST90092848",
+   "first_author": "Richardson TG",
+   "traits": "high density lipoprotein cholesterol measurement|free cholesterol measurement",
+   "beta_aligned": -0.024274,
+   "p": 8e-11,
+   "against_expect": true
+  },
+  {
+   "rs": "rs76895963",
+   "study": "GCST90092829",
+   "first_author": "Richardson TG",
+   "traits": "triglyceride measurement|high density lipoprotein cholesterol measurement",
+   "beta_aligned": 0.0945453,
+   "p": 2e-09,
+   "against_expect": true
+  }
+ ]
+}

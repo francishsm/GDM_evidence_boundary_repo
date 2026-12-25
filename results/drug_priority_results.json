@@ -1,0 +1,138 @@
+{
+ "method": "score=0.34*evidence_tier+0.33*transformability-0.33*safety_caution (illustrative)",
+ "n": 11,
+ "preg_graded_targets": [
+  "KCNJ11"
+ ],
+ "preg_boundary": "妊娠分级属药物层面（制剂/剂量/药代），不是 KCNJ11 基因或 lead 等位基因的效应；GWAS lead 只提示靶点关联，不能推断携带者用药风险；FDA 已逐步取消 A-B-C-D-X 字母分级；全部作提示性交叉，不作用药建议或因果结论。",
+ "ranking": [
+  {
+   "gene": "CDKAL1",
+   "tier": 3,
+   "tract": 10,
+   "ndrug": 24,
+   "nsafe": 2,
+   "preg_flag": 0,
+   "trans": 1.0,
+   "caution": 0.067,
+   "score": 1.328
+  },
+  {
+   "gene": "SLC30A8",
+   "tier": 3,
+   "tract": 4,
+   "ndrug": 0,
+   "nsafe": 0,
+   "preg_flag": 0,
+   "trans": 0.2,
+   "caution": 0.0,
+   "score": 1.086
+  },
+  {
+   "gene": "MTNR1B",
+   "tier": 3,
+   "tract": 3,
+   "ndrug": 0,
+   "nsafe": 0,
+   "preg_flag": 0,
+   "trans": 0.15,
+   "caution": 0.0,
+   "score": 1.07
+  },
+  {
+   "gene": "KCNJ11",
+   "tier": 3,
+   "tract": 10,
+   "ndrug": 15,
+   "nsafe": 15,
+   "preg_flag": 1,
+   "trans": 0.812,
+   "caution": 1.0,
+   "score": 0.958
+  },
+  {
+   "gene": "DGKB",
+   "tier": 2,
+   "tract": 7,
+   "ndrug": 1,
+   "nsafe": 0,
+   "preg_flag": 0,
+   "trans": 0.371,
+   "caution": 0.0,
+   "score": 0.802
+  },
+  {
+   "gene": "PCSK1",
+   "tier": 2,
+   "tract": 3,
+   "ndrug": 0,
+   "nsafe": 0,
+   "preg_flag": 0,
+   "trans": 0.15,
+   "caution": 0.0,
+   "score": 0.73
+  },
+  {
+   "gene": "GLIS3",
+   "tier": 2,
+   "tract": 1,
+   "ndrug": 0,
+   "nsafe": 0,
+   "preg_flag": 0,
+   "trans": 0.05,
+   "caution": 0.0,
+   "score": 0.697
+  },
+  {
+   "gene": "FOXA2",
+   "tier": 2,
+   "tract": 0,
+   "ndrug": 0,
+   "nsafe": 2,
+   "preg_flag": 0,
+   "trans": 0.0,
+   "caution": 0.067,
+   "score": 0.658
+  },
+  {
+   "gene": "MYO5C",
+   "tier": 1,
+   "tract": 8,
+   "ndrug": 1,
+   "nsafe": 1,
+   "preg_flag": 0,
+   "trans": 0.421,
+   "caution": 0.033,
+   "score": 0.468
+  },
+  {
+   "gene": "NUDT5",
+   "tier": 1,
+   "tract": 2,
+   "ndrug": 0,
+   "nsafe": 0,
+   "preg_flag": 0,
+   "trans": 0.1,
+   "caution": 0.0,
+   "score": 0.373
+  },
+  {
+   "gene": "PAX4",
+   "tier": 0,
+   "tract": 2,
+   "ndrug": 0,
+   "nsafe": 0,
+   "preg_flag": 0,
+   "trans": 0.1,
+   "caution": 0.0,
+   "score": 0.033
+  }
+ ],
+ "evidence_only_top4": [
+  "CDKAL1",
+  "KCNJ11",
+  "MTNR1B",
+  "SLC30A8"
+ ],
+ "key_observation": "KCNJ11 证据分处于最高梯队（tier=3，与 CDKAL1／MTNR1B／SLC30A8 并列），转化价值亦高，但安全事件最多（15 项）且是唯一有妊娠分级覆盖的靶点（C 级／不推荐／禁用），综合「优先—审慎」分因此降至第 4；CDKAL1 药物候选最多（24 个）且有高血糖安全事件，同样需审慎。该排序把第五、六轮的「高价值—需注意安全」提示形式化，但妊娠分级仅覆盖 1 个靶点，纯提示性。"
+}

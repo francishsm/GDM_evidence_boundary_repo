@@ -1,0 +1,119 @@
+{
+ "rows": [
+  {
+   "gene": "MTNR1B",
+   "attribution": "maternal-only",
+   "tier": "A",
+   "n_modalities": 3,
+   "modalities": [
+    "AB",
+    "PR",
+    "SM"
+   ],
+   "n_safety": 9
+  },
+  {
+   "gene": "DGKB",
+   "attribution": "neither",
+   "tier": "B",
+   "n_modalities": 2,
+   "modalities": [
+    "AB",
+    "PR"
+   ],
+   "n_safety": 2
+  },
+  {
+   "gene": "GLIS3",
+   "attribution": "maternal-only",
+   "tier": "B",
+   "n_modalities": 0,
+   "modalities": [],
+   "n_safety": 0
+  },
+  {
+   "gene": "NUDT5",
+   "attribution": "neither",
+   "tier": "C",
+   "n_modalities": 2,
+   "modalities": [
+    "PR",
+    "SM"
+   ],
+   "n_safety": 0
+  },
+  {
+   "gene": "MYO5C",
+   "attribution": "maternal-only",
+   "tier": "C",
+   "n_modalities": 2,
+   "modalities": [
+    "PR",
+    "SM"
+   ],
+   "n_safety": 0
+  },
+  {
+   "gene": "PCSK1",
+   "attribution": "maternal-only",
+   "tier": "B",
+   "n_modalities": 3,
+   "modalities": [
+    "AB",
+    "PR",
+    "SM"
+   ],
+   "n_safety": 0
+  },
+  {
+   "gene": "SLC30A8",
+   "attribution": "maternal-only",
+   "tier": "A",
+   "n_modalities": 1,
+   "modalities": [
+    "AB"
+   ],
+   "n_safety": 0
+  },
+  {
+   "gene": "KCNJ11",
+   "attribution": "neither",
+   "tier": "A",
+   "n_modalities": 4,
+   "modalities": [
+    "AB",
+    "OC",
+    "PR",
+    "SM"
+   ],
+   "n_safety": 15
+  },
+  {
+   "gene": "FOXA2",
+   "attribution": "bidirectional-opposite",
+   "tier": "B",
+   "n_modalities": 0,
+   "modalities": [],
+   "n_safety": 2
+  },
+  {
+   "gene": "CDKAL1",
+   "attribution": "maternal-only",
+   "tier": "A",
+   "n_modalities": 2,
+   "modalities": [
+    "AB",
+    "PR"
+   ],
+   "n_safety": 0
+  }
+ ],
+ "n_mat": 6,
+ "n_oth": 4,
+ "tractable_mat": 5,
+ "tractable_oth": 3,
+ "fisher_or": 1.6666666666666667,
+ "fisher_p": 1.0,
+ "mw_mod_p": 1.0,
+ "mw_safety_p": 0.1479729884046065
+}

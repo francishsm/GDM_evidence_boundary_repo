@@ -1,0 +1,16 @@
+{
+ "design": "151 intersection SNPs, identical GWAS beta (verified 0 discordance), matched N=102, label-permutation test B=500",
+ "n_snps": 151,
+ "obs_H4_EAS": 0.8366,
+ "obs_H4_EUR_N102": 0.1308,
+ "obs_H4_EUR_N149": 0.1602,
+ "obs_H4_EUR_SE_inflated_to_N102": 0.1088,
+ "delta_obs": 0.7058,
+ "perm_mean": -0.0024,
+ "perm_q025": -0.4548,
+ "perm_q975": 0.4018,
+ "p_empirical": 0.002,
+ "B": 500,
+ "interpretation": "同一GWAS、匹配样本量后东亚胎盘H4=0.837显著高于EUR胎盘0.131(Δ=0.706);置换零分布均值≈0、95%范围[-0.455,0.402],观测值远在右尾之外(经验P=0.002);EUR SE膨胀到n=102等效后H4仍仅0.109,说明差异不是样本量假象。",
+ "boundary": "置换仅随机化QTL标签,不能消除组织来源(胎儿vs母体胎盘)与平台差异;样本量匹配用N统一与SE膨胀两种近似,均非个体级重采样;结论仍为支持性,非祖先因果定论。"
+}

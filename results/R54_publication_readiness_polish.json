@@ -1,0 +1,29 @@
+{
+  "round": "R54",
+  "date": "2026-12-24",
+  "task": "Full publication-readiness polish of both manuscripts (main submission + methods paper): formatting, typography, readability, coherence and citation integrity.",
+  "main_manuscript_changes": {
+    "scientific_notation": "19 plain-text 'x10^-N' tokens converted to Unicode '×10⁻ᴺ' (matching the 23 already-correct instances); document now uses one consistent notation (42 total ×10⁻ᴱ tokens).",
+    "citation_superscripts": "20 bracketed citations found as plain text after earlier replace rounds were restored to superscript '(n)' style, matching the existing 15: (12,26) normalized to (12, 26); Stage 2 (4,5); studies(8,13); traits(8); Catalog(16); API(15); test(22); of (11); et al.(17); frequency(25); effect(12,26); eQTL(18,19); colocalization(24); chromatin(31); lowering(12); UKB-PPP(27,28); deCODE(29); ARIC(30); ClinicalTrials.gov(21); COJO approximation (23) ('ref ' dropped). Off-by-one superscript leakage onto preceding characters (e.g. final 's' of 'agonists', 'P' of 'UKB-PPP') detected and corrected to baseline.",
+    "roadmap_bold_fix": "Roadmap paragraph was fully bold (821 chars, a previous-round replacement artifact); restored to normal weight with only the 'Roadmap. ' label bold.",
+    "bold_leadins_added": "Note: x3 (Table notes), Results: x2 (3.8/3.11 result paragraphs), Interpretation. (3.11), plus two new parallel Discussion labels: 'HKDC1 as a convergence case.' (was unlabelled 'One locus concentrates...') and 'GLIS3 as a boundary case.' (was unlabelled 'A locus-level juxtaposition...'), mirroring 'KCNJ11 as a ranking trap.'",
+    "orphan_reference": "Ref [32] (Sola-Navais 2023, EGG parturition timing) was uncited; cited at the EGG 2023 data-resource entry in Data availability as superscript (32). All 32 refs now cited.",
+    "typography": "4 spaced hyphens ' - ' converted to en dashes.",
+    "italic_statistics": "57 statistical 'P' tokens (P=/P</P>, incl. tables) italicized per journal convention.",
+    "word_count_line": "Updated to 'Word count: 9,840; Figures: 10; Tables: 6.'"
+  },
+  "methods_paper_changes": {
+    "tier_ring_labels": "4.2 three-tier gate now has complete Tier 1/2/3 bold labels (added 'Tier 2 (SNP-SNP linkage).' and 'Tier 3 (cross-type linkage).'); 4.5 three-ring chain now has Ring 1/2/3 (added 'Ring 3 (gene -> drug).').",
+    "poc_labels": "5.3 Results paragraphs brought to parallel bold-label structure: added 'Priority genes.', 'Empirical-prior stress test.', 'Verification summary.' (matching existing 'Credible sets and effect sizes.' / 'Colocalization.').",
+    "scientific_notation": "2 spaced '7.6 x 10^-9' tokens converted to '7.6×10⁻⁹'.",
+    "orphan_reference": "Ref [18] (Lansoprazole-for-preeclampsia transcriptomic repurposing precedent) was uncited; anchored in 4.5 Ring 3 connectivity-limitation sentence. All 33 refs now cited.",
+    "typography": "22 spaced hyphens converted to en dashes (incl. CRediT 'writing – review and editing').",
+    "italic_statistics": "6 statistical P tokens italicized."
+  },
+  "verification": {
+    "main": "0 residual 'x10^'/' - '; figure captions 1-10 in order; 3.1-3.17 headings intact; all 32 refs cited; no non-superscript genuine citations (remaining plain '(n)' are legitimate enumerators/counts); Roadmap bold=label-only; word count 9,840 (9,412 para + 428 tables).",
+    "methods": "S1-S6, Tier 1-3, Ring 1-3 label sequences complete; all 33 refs cited; 0 residual artifacts; 7,837 paragraph words."
+  },
+  "backup": "/workspace/存档_投稿精修前_20261224/",
+  "tooling": "editor_sdk channel only (doc_find + doc_replace_text + doc_update_text_property with occurrence-count and context guards, fresh find before each mutation); no python-docx writes."
+}

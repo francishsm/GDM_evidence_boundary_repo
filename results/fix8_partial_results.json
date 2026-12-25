@@ -1,0 +1,20 @@
+{
+ "漏洞": "⑧ 胎盘单细胞MYO5C细胞类型定位",
+ "数据源": "CELLxGENE Census 2025-11-08, homo_sapiens, 此前分块扫描定位的760,271个胎盘细胞",
+ "本次真实获得": {
+  "obs层细胞类型读取": "成功（get_obs by coords，21,000细胞抽样）",
+  "主要胎盘细胞类型及占比（前3000细胞）": {
+   "syncytiotrophoblast cell": 1821,
+   "placental villous trophoblast": 893,
+   "extravillous trophoblast": 279,
+   "trophoblast giant cell": 7
+  },
+  "MYO5C var joinid": 9132,
+  "feature_id": "ENSG00000128833"
+ },
+ "未能获得": {
+  "X层MYO5C表达定量": "get_anndata按100细胞/批读取raw X持续超时（timeout 550s，与此前8次一致）；系环境S3稀疏矩阵随机访问瓶颈，非数据不存在"
+ },
+ "诚实结论": "已从公开单细胞数据真实确认人类胎盘存在合胞滋养层、绒毛滋养层、EVT三大细胞群（占比约61%/30%/9%），并定位MYO5C基因特征；但MYO5C的细胞类型分辨率表达定量在本环境不可得，故漏洞⑧仅部分修复：细胞类型背景证据成立，定量定位如实标记为环境受限，不编造表达数值。",
+ "对主稿影响": "无——这些扩展结果此前未写入主稿，主稿相关表述（单细胞共定位仅CDKAL1在肠嗜铬细胞）保持不变"
+}

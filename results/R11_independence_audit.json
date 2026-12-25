@@ -1,0 +1,142 @@
+{
+ "问题": "Liu2026 (GCST90837243) 与发现队列 Gu2025 (GCST90566419) 是否真正独立？",
+ "作者重叠": "Gu Y, Zheng H, Liu S, Yang Z, Zhen J, Wei Y, Liu Y, Guo X, Hu L, Chen X, Zhang Q, Wei F 同时出现在 PMID 40325049 (Gu 2025) 与 PMID 42509370 (Liu 2026) 作者名单；两篇均基于中国NIPT妊娠测序队列(116,144 vs up to 121,579 pregnancies)，样本框架高度一致。",
+ "N对比": {
+  "Gu2025_GCST90566419": 79869,
+  "Liu2026_GCST90837243": 77566
+ },
+ "诊断原理": "若两队列独立，同一SNP的β差 d=β_Gu-β_Liu 的期望SD=sqrt(SE_Gu²+SE_Liu²)，故 z=|d|/sqrt(SE_Gu²+SE_Liu²) 应服从半正态分布(均值≈0.798, 95%分位≈1.96)；若共享样本/高度重叠，z 会系统性趋近0，且Cochran Q不显著、I²=0%、GWAS-GWAS coloc H4≈1。",
+ "n_leads": 11,
+ "mean_z_diff": 0.251,
+ "median_z_diff": 0.181,
+ "max_z_diff": 0.625,
+ "n_z_lt_05": 10,
+ "ks_vs_halfnorm_p": 0.00018,
+ "joint_chi2_vs_independent": 0.96,
+ "joint_p": 0.9999582798310575,
+ "rows": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "beta_Gu": 0.1854,
+   "beta_Liu": 0.1901,
+   "se_Gu": 0.0223,
+   "se_Liu": 0.0234,
+   "diff": -0.0047,
+   "sd_if_independent": 0.03232,
+   "z_diff": 0.145
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "beta_Gu": 0.3572,
+   "beta_Liu": 0.3403,
+   "se_Gu": 0.0386,
+   "se_Liu": 0.0406,
+   "diff": 0.0169,
+   "sd_if_independent": 0.05602,
+   "z_diff": 0.302
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "beta_Gu": -0.1844,
+   "beta_Liu": -0.1874,
+   "se_Gu": 0.0268,
+   "se_Liu": 0.028,
+   "diff": 0.003,
+   "sd_if_independent": 0.03876,
+   "z_diff": 0.077
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "beta_Gu": 0.0378,
+   "beta_Liu": 0.0427,
+   "se_Gu": 0.0186,
+   "se_Liu": 0.0196,
+   "diff": -0.0049,
+   "sd_if_independent": 0.02702,
+   "z_diff": 0.181
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "beta_Gu": 0.4485,
+   "beta_Liu": 0.4462,
+   "se_Gu": 0.024,
+   "se_Liu": 0.025,
+   "diff": 0.0023,
+   "sd_if_independent": 0.03466,
+   "z_diff": 0.066
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "beta_Gu": -0.0683,
+   "beta_Liu": -0.0729,
+   "se_Gu": 0.0211,
+   "se_Liu": 0.0221,
+   "diff": 0.0046,
+   "sd_if_independent": 0.03056,
+   "z_diff": 0.151
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "beta_Gu": 0.2529,
+   "beta_Liu": 0.2601,
+   "se_Gu": 0.0178,
+   "se_Liu": 0.0186,
+   "diff": -0.0072,
+   "sd_if_independent": 0.02574,
+   "z_diff": 0.28
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "beta_Gu": 0.1052,
+   "beta_Liu": 0.0891,
+   "se_Gu": 0.0178,
+   "se_Liu": 0.0186,
+   "diff": 0.0161,
+   "sd_if_independent": 0.02574,
+   "z_diff": 0.625
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "beta_Gu": -0.1555,
+   "beta_Liu": -0.1684,
+   "se_Gu": 0.0238,
+   "se_Liu": 0.0249,
+   "diff": 0.0129,
+   "sd_if_independent": 0.03444,
+   "z_diff": 0.375
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "beta_Gu": 0.1003,
+   "beta_Liu": 0.0946,
+   "se_Gu": 0.0227,
+   "se_Liu": 0.0238,
+   "diff": 0.0057,
+   "sd_if_independent": 0.03289,
+   "z_diff": 0.173
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "beta_Gu": -0.2461,
+   "beta_Liu": -0.2114,
+   "se_Gu": 0.0632,
+   "se_Liu": 0.0654,
+   "diff": -0.0347,
+   "sd_if_independent": 0.09095,
+   "z_diff": 0.382
+  }
+ ],
+ "结论": "z_diff均值仅0.251（独立期望0.798），10/11个lead z<0.5，联合卡方P=1：β在两'队列'间几乎逐位重合，远小于独立抽样误差，强烈提示GCST90837243与GCST90566419共享深圳NIPT妊娠队列（非真正独立外部复制），这与两文作者高度重叠、样本量接近完全一致。因此第十轮'独立中国GDM复制'应降级为'同队列扩展/内部一致性验证'，而本轮GWAS-GWAS coloc H4≈1与I²=0%恰是样本重叠的预期表现，不能作为独立复制证据。",
+ "真正独立的外部证据": "在本课题中，独立于深圳NIPT队列的证据仍为：GenDiP EAS/EUR (GCST90841456/57)、FinnGen R12/R13、eQTLGen/eQTL Catalogue/UKB-PPP/deCODE/ARIC 分子QTL、以及30个GWAS Catalog PMIDs（跨祖先方向核验）；这些可作corroboration但非同一表型独立复制。"
+}

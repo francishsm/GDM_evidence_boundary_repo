@@ -1,0 +1,17 @@
+{
+ "method": "SNP-level bootstrap (20000 reps) on 6th-round ABF; lead=rs149336329",
+ "n_snps": 165,
+ "lead_sharedP_point": 0.3372,
+ "lead_sharedP_boot_mean": 0.2834,
+ "lead_sharedP_CI95": [
+  0.0,
+  0.7384
+ ],
+ "P_lead_top1": 0.5505,
+ "lead_rank_median": 1,
+ "lead_rank_CI95": [
+  1,
+  111
+ ],
+ "boundary": "Bootstrap treats correlated SNPs as independent draws -> CI reflects sampling variation only; does NOT resolve LD structure or p12 prior sensitivity (H4 drops 0.835->0.336 at p12=1e-6)."
+}

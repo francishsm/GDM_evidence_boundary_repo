@@ -1,0 +1,40 @@
+{
+  "round": "R64",
+  "date": "2026-12-26",
+  "scope": "user-requested strengthening execution: (a) new/alternative data search, (b) PWAS gap closure, (c) coloc-SuSiE alignment fix and re-run, plus supplement S3.13 correction",
+  "backup": "/workspace/存档_R64补强执行前_20261225_0339/ (supplement byte copy, md5_before b8644a66bf3a080f8b1e2065821bfb1c = R62 final)",
+  "R64a_new_data_search": {
+    "GCST90837243_Liu2026_NatGenet": "full 7.28M-SNP Chinese GDM sumstats now on GWAS Catalog FTP (CC0) - ALREADY in repo; R11_independence_audit downgraded it to same-NIPT-framework (author overlap, z-diff mean 0.251), manuscript correctly does not use it as independent replication; no change",
+    "GenDiP_SAS_HIS_AFR": "ancestry-specific maternal GWAS for South Asian/Hispanic/African NOT publicly deposited (request + data-use-agreement via UQ eSpace / UQ:2e6c470 contact); opportunity: email corresponding authors, could extend 3.11 five-ancestry CDKAL1 check",
+    "UKB-PPP_full_sumstats": "hosted on Synapse syn51364943 (free account, access-gated per project) and portal metabolomips.org/ukbbpgwas; NOT in GWAS Catalog",
+    "ProteoNexus_scidb_2025": "UKB-PPP reprocessed (2919 proteins, GEMMA + SuSiE PIP) on Science Data Bank doi:10.57760/sciencedb.26857 - 354 GB bulk tar archives, per-protein extraction impractical here; registered as alternative pQTL source",
+    "new_independent_Chinese_GDM": "none found publicly beyond Liu2026 (same framework) / Zhen2024 (NIPT-shared); the residual gap stated in the manuscript Limitations remains valid as of 2026-12-26"
+  },
+  "R64b_pwas_boundary": {
+    "NUDT5": "measured: UKB_PPP_EUR_NUDT5_Q9UKK9_OID21115 credible sets already mined in S3.18 (T1 30/30, T3 3/3 variants); deCODE measures NUDT5 on both Olink (ST21/32) and SomaScan (ST19/33) with sentinel rs7099650; full regional UKB-PPP sumstats are Synapse access-gated, and a credible-set-restricted coloc would inflate H4 by subset selection -> not run, boundary stated",
+    "MYO5C": "NOT measured anywhere public: 0 hits across all 28 deCODE supplementary tables (Olink assays, SomaScan assays, all pQTL/credible-set/replication sheets; r64b_decode_my5c_nudt5_hits.json); Olink has a custom HT assay (olink.com/assay/ht/unconventional-myosin-vc) with no public pQTL dataset -> protein-layer colocalization for MYO5C is structurally impossible with current public data; definitive boundary, replaces 'left as follow-up'",
+    "files": ["results/r64b_decode_my5c_nudt5_hits.json"]
+  },
+  "R64c_coloc_susie_fix": {
+    "root_causes_of_original_failure": "(i) eQTL dataset MAF erroneously set to gwas_eaf without allele matching; (ii) z-vectors not aligned to a common effect-allele basis (24-44% of SNPs per gene required sign flips; 7-15 ambiguous palindromic SNPs per gene dropped)",
+    "fix_executed": "refetched eQTLGen API with assessed_allele/other_allele retained; z aligned to GWAS effect-allele basis (complement-safe); allele-matched MAF for both sides; ambiguous palindromic SNPs (MAF 0.42-0.58) dropped",
+    "results": {
+      "converged_after_fix": ["NUDT5 (all L=3/5/10)", "KCNJ11 (all L)", "GLIS3 (all L)", "CDKAL1 (all L)"],
+      "still_nonconvergent": "MYO5C (persists after alignment; 1000G EUR n=503 LD insufficient for this region, same as R42 GenDiP EUR experience)",
+      "suSiE_H4_reportable": "none decision-changing: NUDT5/KCNJ11 lack GWAS-side credible sets (max PIP 0.496/0.079); CDKAL1 H4 <= 0.089; GLIS3 CS-intersection H4 0.9996 REJECTED as artifact (GWAS region min P = 0.013, no real GWAS signal; CS intersection without GWAS signal inflates H4)",
+      "sign_concordance_after_fix": "NUDT5 0.884, KCNJ11 0.993, CDKAL1 0.855 - high where directional concordance genuinely exists; MYO5C 0.354 and GLIS3 0.477 reflect trait-direction heterogeneity / absent GWAS signal, NOT misalignment; the original '~50% sign concordance = misalignment' diagnosis was wrong"
+    },
+    "key_closing": "the main-text 3.8 colocalization is P-value-mode coloc.abf, which is sign-blind: none of the reported H4 values (NUDT5 0.931, MYO5C 0.900, KCNJ11 0.032) are affected by any alignment issue; the R55 technical-degradation note is now closed quantitatively",
+    "files": ["results/r64c_susie_fixed_results.csv", "results/r64c_sign_concordance.csv", "results/aligned2_NUDT5.tsv", "results/aligned2_MYO5C.tsv", "results/aligned2_KCNJ11.tsv", "results/aligned2_GLIS3.tsv", "results/aligned2_CDKAL1.tsv", "results/r64c_refetch.py", "results/r64c_susie_fix.R"]
+  },
+  "manuscript_changes": {
+    "supplement_S3.13": "first paragraph replaced: coloc-SuSiE clause rewritten from 'failed because ~50% sign concordance' to the R64 audit outcome (converged 4/5, no decision-changing H4, per-gene reasons, P-mode sign-blind immunity); PWAS clause rewritten from 'not performed, left as follow-up' to the closed boundary (NUDT5 access-gated + subset-coloc inflation risk; MYO5C not measurable publicly); strict-negative-control clause unchanged",
+    "Part_S2_note": "amended to declare the S3.13 coloc-SuSiE/PWAS clause replacement in R64",
+    "main_manuscript": "unchanged (no main-text numbers affected; 3.8 conclusions reconfirmed)"
+  },
+  "verification_after_editing": {
+    "supplement_checks": "new S3.13 on disk OK; old '~50% sign concordance' diagnosis removed; PWAS boundary text present; S2 note updated; retained items spot-checked (first 200 associations x2, S3.31, rs7099650)",
+    "md5_after": {"投稿稿件_Frontiers英文稿_补充材料.docx": "60a2d2e4e91411a56cfca2176765f6ef"}
+  },
+  "editor_channel": "editor_sdk (doc_find_and_replace x2, save_file); no python-docx writes"
+}

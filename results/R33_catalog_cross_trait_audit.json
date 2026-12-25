@@ -1,0 +1,189 @@
+{
+ "snapshot": "GWAS Catalog official parquet export 2026-11-19 (ftp.ebi.ac.uk), curated top associations only",
+ "caveat": "Catalog curates per-study top hits; absence of a curated association is NOT evidence of absence of association. Direction read only where reported effect allele maps to the authoritative GDM discovery allele. The GDM discovery study itself (GCST90861010, Brito Nunes 2026) is EXCLUDED from cross-trait classes to avoid circularity.",
+ "discovery_study_excluded": "GCST90861010",
+ "n_catalog_rows_extracted": 1905,
+ "n_leads_covered": 46,
+ "unmappable_allele_rows": 212,
+ "class_counts_nonself": {
+  "other": 751,
+  "glycemic_trait": 352,
+  "T2D": 268,
+  "lipid": 256,
+  "anthropometric": 149,
+  "cardiometabolic_other": 46,
+  "GDM": 22,
+  "pregnancy_offspring": 13,
+  "T1D": 11
+ },
+ "tests": {
+  "glycemic_gws_direction": {
+   "n_pairs": 481,
+   "concordant": 433,
+   "binom_p": 1.4179128056185712e-78
+  },
+  "glycemic_all_direction": {
+   "n_pairs": 515,
+   "concordant": 453,
+   "binom_p": 2.023405264291785e-74
+  },
+  "T2D_direction": {
+   "n_pairs": 218,
+   "concordant": 190,
+   "binom_p": 8.924753231475073e-31
+  },
+  "EARLY_BLEED_x_glycemic_linked": {
+   "n": 7,
+   "concordant_with_EARLY_BLEED": 6,
+   "binom_p": 0.125
+  },
+  "EARLY_BLEED_x_placental_only": {
+   "n": 1,
+   "concordant_with_EARLY_BLEED": 0,
+   "binom_p": 1.0
+  },
+  "EARLY_BLEED_x_all": {
+   "n": 8,
+   "concordant_with_EARLY_BLEED": 6,
+   "binom_p": 0.2890625
+  },
+  "reproductive_axis_direction": {
+   "n_pairs": 0,
+   "concordant": 0
+  },
+  "EARLY_BLEED_x_class_FULL45": {
+   "summary": {
+    "curated_glycemic_linked": {
+     "n": 29,
+     "concordant": 19,
+     "rate": 0.6551724137931034,
+     "binom_p": 0.13604594767093658
+    },
+    "catalog_null": {
+     "n": 16,
+     "concordant": 12,
+     "rate": 0.75,
+     "binom_p": 0.076812744140625
+    }
+   },
+   "table": [
+    [
+     19,
+     10
+    ],
+    [
+     12,
+     4
+    ]
+   ],
+   "fisher_exact_p": 0.7378486733477259,
+   "note": "Full 45-lead scan (independent re-run of R32 EARLY_BLEED scan) cross-tabulated with GWAS Catalog curated glycemic-linked classification. Class definition: curated-glycemic-linked = lead with >=1 curated top association to glycemic/T2D/GDM trait in GWAS Catalog 2026-11-19 snapshot (non-self studies); catalog-null = no such curated association (NOT evidence of absence)."
+  }
+ },
+ "per_lead_summary": {},
+ "glycemic_linked_leads": [
+  "rs10466351",
+  "rs10487796",
+  "rs10758593",
+  "rs10795945",
+  "rs10830963",
+  "rs11257655",
+  "rs11558471",
+  "rs1182412",
+  "rs149336329",
+  "rs1574285",
+  "rs28642213",
+  "rs2882298",
+  "rs35859536",
+  "rs3751297",
+  "rs4148646",
+  "rs4665972",
+  "rs55872725",
+  "rs560887",
+  "rs6021276",
+  "rs6113722",
+  "rs6975024",
+  "rs7018475",
+  "rs72964564",
+  "rs76895963",
+  "rs77864822",
+  "rs7903146",
+  "rs849134",
+  "rs9348441",
+  "rs9379084"
+ ],
+ "n_glycemic_linked": 29,
+ "placental_only_leads": [
+  "rs1975283",
+  "rs10762264",
+  "rs11187141",
+  "rs2299620",
+  "rs7933420",
+  "rs613937",
+  "rs7970695",
+  "rs11087387",
+  "rs6122141",
+  "rs10036439",
+  "rs7767938",
+  "rs113851927",
+  "rs142406759",
+  "rs41279738",
+  "rs537224022",
+  "rs5831573",
+  "rs77090130"
+ ],
+ "n_placental_only": 17,
+ "reproductive_axis_leads": [],
+ "glycemic_linked_leads_R34": [
+  "rs10036439",
+  "rs10466351",
+  "rs10487796",
+  "rs10758593",
+  "rs10795945",
+  "rs10830963",
+  "rs11257655",
+  "rs113851927",
+  "rs11558471",
+  "rs1182412",
+  "rs149336329",
+  "rs1574285",
+  "rs2299620",
+  "rs28642213",
+  "rs2882298",
+  "rs35859536",
+  "rs3751297",
+  "rs4148646",
+  "rs4665972",
+  "rs55872725",
+  "rs560887",
+  "rs6021276",
+  "rs6113722",
+  "rs6975024",
+  "rs7018475",
+  "rs72964564",
+  "rs76895963",
+  "rs77864822",
+  "rs7903146",
+  "rs7933420",
+  "rs849134",
+  "rs9348441",
+  "rs9379084"
+ ],
+ "placental_only_leads_R34": [
+  "rs1975283",
+  "rs10762264",
+  "rs11187141",
+  "rs613937",
+  "rs7970695",
+  "rs11087387",
+  "rs6122141",
+  "rs7767938",
+  "rs142406759",
+  "rs41279738",
+  "rs537224022",
+  "rs5831573",
+  "rs77090130"
+ ],
+ "n_glycemic_linked_R34": 33,
+ "n_placental_only_R34": 13
+}

@@ -1,0 +1,333 @@
+{
+ "rows": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "chr": "9",
+   "pos": "4292083",
+   "Gu": {
+    "ea": "A",
+    "oa": "G",
+    "beta": 0.1854,
+    "se": 0.0223,
+    "eaf": 0.409,
+    "p": 9.567e-17,
+    "pos": 4292083
+   },
+   "GenDiP_EAS": {
+    "ea": "A",
+    "oa": "G",
+    "beta": 0.1114,
+    "se": 0.0312,
+    "eaf": 0.428,
+    "p": 0.0003532,
+    "pos": 4292083
+   },
+   "sign": 1,
+   "beta_EAS_aligned": 0.1114,
+   "same_direction": true,
+   "nominal": true,
+   "GWS": false,
+   "z_diff_vs_Gu": 1.929590907899567,
+   "status": "OK"
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "chr": "7",
+   "pos": "127613496",
+   "Gu": {
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.3572,
+    "se": 0.0386,
+    "eaf": 0.0659,
+    "p": 2.38e-20,
+    "pos": 127613496
+   },
+   "GenDiP_EAS": null,
+   "sign": null,
+   "beta_EAS_aligned": null,
+   "same_direction": false,
+   "nominal": false,
+   "GWS": false,
+   "z_diff_vs_Gu": null,
+   "status": "absent"
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "chr": "8",
+   "pos": "117179236",
+   "Gu": {
+    "ea": "T",
+    "oa": "C",
+    "beta": -0.1844,
+    "se": 0.0268,
+    "eaf": 0.4253,
+    "p": 5.732e-12,
+    "pos": 117179236
+   },
+   "GenDiP_EAS": {
+    "ea": "T",
+    "oa": "C",
+    "beta": -0.2091,
+    "se": 0.0334,
+    "eaf": 0.4353,
+    "p": 3.926e-10,
+    "pos": 117179236
+   },
+   "sign": 1,
+   "beta_EAS_aligned": -0.2091,
+   "same_direction": true,
+   "nominal": true,
+   "GWS": true,
+   "z_diff_vs_Gu": 0.5767943121094737,
+   "status": "OK"
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "chr": "11",
+   "pos": "17393643",
+   "Gu": {
+    "ea": "C",
+    "oa": "G",
+    "beta": 0.0378,
+    "se": 0.0186,
+    "eaf": 0.3929,
+    "p": 0.04284,
+    "pos": 17393643
+   },
+   "GenDiP_EAS": {
+    "ea": "C",
+    "oa": "G",
+    "beta": 0.0942,
+    "se": 0.0312,
+    "eaf": 0.3473,
+    "p": 0.002533,
+    "pos": 17393643
+   },
+   "sign": 1,
+   "beta_EAS_aligned": 0.0942,
+   "same_direction": true,
+   "nominal": true,
+   "GWS": false,
+   "z_diff_vs_Gu": 1.552711837992403,
+   "status": "OK"
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "chr": "11",
+   "pos": "92964815",
+   "Gu": {
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.4485,
+    "se": 0.024,
+    "eaf": 0.4311,
+    "p": 6.653e-78,
+    "pos": 92964815
+   },
+   "GenDiP_EAS": {
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.3859,
+    "se": 0.0317,
+    "eaf": 0.4452,
+    "p": 3.9e-34,
+    "pos": 92964815
+   },
+   "sign": 1,
+   "beta_EAS_aligned": 0.3859,
+   "same_direction": true,
+   "nominal": true,
+   "GWS": true,
+   "z_diff_vs_Gu": 1.574430546025043,
+   "status": "OK"
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "chr": "7",
+   "pos": "15023805",
+   "Gu": {
+    "ea": "A",
+    "oa": "T",
+    "beta": -0.0683,
+    "se": 0.0211,
+    "eaf": 0.3553,
+    "p": 0.001204,
+    "pos": 15023805
+   },
+   "GenDiP_EAS": {
+    "ea": "A",
+    "oa": "T",
+    "beta": -0.0385,
+    "se": 0.0317,
+    "eaf": 0.3136,
+    "p": 0.2243,
+    "pos": 15023805
+   },
+   "sign": 1,
+   "beta_EAS_aligned": -0.0385,
+   "same_direction": true,
+   "nominal": false,
+   "GWS": false,
+   "z_diff_vs_Gu": 0.7825593555038234,
+   "status": "OK"
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "chr": "6",
+   "pos": "20680447",
+   "Gu": {
+    "ea": "A",
+    "oa": "T",
+    "beta": 0.2529,
+    "se": 0.0178,
+    "eaf": 0.4088,
+    "p": 6.676e-46,
+    "pos": 20680447
+   },
+   "GenDiP_EAS": {
+    "ea": "A",
+    "oa": "T",
+    "beta": 0.272,
+    "se": 0.0301,
+    "eaf": 0.3675,
+    "p": 1.753e-19,
+    "pos": 20680447
+   },
+   "sign": 1,
+   "beta_EAS_aligned": 0.272,
+   "same_direction": true,
+   "nominal": true,
+   "GWS": true,
+   "z_diff_vs_Gu": 0.5461938091443798,
+   "status": "OK"
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "chr": "5",
+   "pos": "96391471",
+   "Gu": {
+    "ea": "A",
+    "oa": "G",
+    "beta": 0.1052,
+    "se": 0.0178,
+    "eaf": 0.6647,
+    "p": 3.279e-09,
+    "pos": 96391471
+   },
+   "GenDiP_EAS": {
+    "ea": "A",
+    "oa": "G",
+    "beta": 0.1303,
+    "se": 0.0306,
+    "eaf": 0.6741,
+    "p": 2.117e-05,
+    "pos": 96391471
+   },
+   "sign": 1,
+   "beta_EAS_aligned": 0.1303,
+   "same_direction": true,
+   "nominal": true,
+   "GWS": false,
+   "z_diff_vs_Gu": 0.7090282322676363,
+   "status": "OK"
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "chr": "20",
+   "pos": "22576461",
+   "Gu": {
+    "ea": "A",
+    "oa": "G",
+    "beta": -0.1555,
+    "se": 0.0238,
+    "eaf": 0.1432,
+    "p": 6.993e-11,
+    "pos": 22576461
+   },
+   "GenDiP_EAS": {
+    "ea": "A",
+    "oa": "G",
+    "beta": -0.1706,
+    "se": 0.0453,
+    "eaf": 0.155,
+    "p": 0.0001684,
+    "pos": 22576461
+   },
+   "sign": 1,
+   "beta_EAS_aligned": -0.1706,
+   "same_direction": true,
+   "nominal": true,
+   "GWS": false,
+   "z_diff_vs_Gu": 0.2950857043910468,
+   "status": "OK"
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "chr": "10",
+   "pos": "12260608",
+   "Gu": {
+    "ea": "T",
+    "oa": "C",
+    "beta": 0.1003,
+    "se": 0.0227,
+    "eaf": 0.5649,
+    "p": 1.014e-05,
+    "pos": 12260608
+   },
+   "GenDiP_EAS": null,
+   "sign": null,
+   "beta_EAS_aligned": null,
+   "same_direction": false,
+   "nominal": false,
+   "GWS": false,
+   "z_diff_vs_Gu": null,
+   "status": "absent"
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "chr": "15",
+   "pos": "52295543",
+   "Gu": {
+    "ea": "T",
+    "oa": "G",
+    "beta": -0.2461,
+    "se": 0.0632,
+    "eaf": 0.0484,
+    "p": 9.888e-05,
+    "pos": 52295543
+   },
+   "GenDiP_EAS": null,
+   "sign": null,
+   "beta_EAS_aligned": null,
+   "same_direction": false,
+   "nominal": false,
+   "GWS": false,
+   "z_diff_vs_Gu": null,
+   "status": "absent"
+  }
+ ],
+ "summary": {
+  "n_OK": 8,
+  "n_same_direction": 8,
+  "n_nominal": 7,
+  "n_GWS": 3,
+  "mean_z_diff": 0.9957993381666717,
+  "median_z_diff": 0.7457937938857299,
+  "n_z_lt_05": 1,
+  "KS_D": 0.5786754150488741,
+  "KS_p": 0.005074264665441604,
+  "interpretation": "若独立，z_diff应服从半正态(mean≈0.798,sd≈0.523)；若mean显著<0.5且KS P<0.01则提示样本重叠。"
+ }
+}

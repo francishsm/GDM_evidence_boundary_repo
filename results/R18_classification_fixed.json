@@ -1,0 +1,345 @@
+{
+ "source": "Build-corrected reclassification; GRCh38->GRCh37 via UCSC hg38ToHg19 chain; Zhou S et al., Genome Med 2026 MOESM1 (GRCh37) + Zenodo 19532939 full discovery Non_T2D component file",
+ "bug_fixed": "R16 proximity used GRCh38 lead coordinates against GRCh37 tables (up to ~680 kb offset on chr5), misclassifying at least PCSK1",
+ "leads": [
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "chr": "9",
+   "pos38": 4292083,
+   "pos37": 4292083,
+   "nominal_discovery_nonT2D": {
+    "beta": -0.0990257737837483,
+    "p": 0.000498531373296074
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 104015634,
+    "table": "Table S3",
+    "rs": "rs7047201",
+    "chr": "9",
+    "pos37": 108307717,
+    "p": 7.52060553558e-35
+   },
+   "nearest_dependent_lead": {
+    "d": 155,
+    "rs": "rs10974438",
+    "chr": "9",
+    "pos37": 4291928,
+    "p": 3.22359108926197e-08
+   },
+   "classification_fixed": "T2D-dependent component locus"
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "chr": "7",
+   "pos38": 127613496,
+   "pos37": 127253550,
+   "nominal_discovery_nonT2D": null,
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 21487296,
+    "table": "Table S3",
+    "rs": "rs55726352",
+    "chr": "7",
+    "pos37": 148740846,
+    "p": 1.003510236e-14
+   },
+   "nearest_dependent_lead": {
+    "d": 3199832,
+    "rs": "rs1596972",
+    "chr": "7",
+    "pos37": 130453382,
+    "p": 1.66793840034328e-11
+   },
+   "classification_fixed": "undetermined (variant absent from component file; no information)",
+   "classification_note": "rs2233580 absent from FinnGen-based component file; classification impossible, not evidence of exclusion"
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "chr": "8",
+   "pos38": 117179236,
+   "pos37": 118191475,
+   "nominal_discovery_nonT2D": {
+    "beta": 0.0549322261025266,
+    "p": 0.0617680159126147
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 14448337,
+    "table": "Table S3",
+    "rs": "rs147247861",
+    "chr": "8",
+    "pos37": 103743138,
+    "p": 3.90075935686e-119
+   },
+   "nearest_dependent_lead": {
+    "d": 5742,
+    "rs": "rs11558471",
+    "chr": "8",
+    "pos37": 118185733,
+    "p": 1.10499695995599e-28
+   },
+   "classification_fixed": "T2D-dependent component locus"
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "chr": "11",
+   "pos38": 17393643,
+   "pos37": 17415190,
+   "nominal_discovery_nonT2D": {
+    "beta": -0.00517489879510883,
+    "p": 0.854694446210678
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 8027896,
+    "table": "Table S3",
+    "rs": "rs12795282",
+    "chr": "11",
+    "pos37": 25443086,
+    "p": 1.36698790184e-22
+   },
+   "nearest_dependent_lead": {
+    "d": 6560,
+    "rs": "rs5215",
+    "chr": "11",
+    "pos37": 17408630,
+    "p": 3.84139564919286e-19
+   },
+   "classification_fixed": "T2D-dependent component locus"
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "chr": "11",
+   "pos38": 92964815,
+   "pos37": 92697981,
+   "nominal_discovery_nonT2D": {
+    "beta": -0.553714858396854,
+    "p": 1.68373963615129e-85
+   },
+   "s1_exact": {
+    "locus": 4,
+    "pos37": 92697981,
+    "beta": -0.77501327547083,
+    "se": "0.0415129864558224",
+    "p": 8.82021012806627e-78
+   },
+   "nearest_independent_lead": {
+    "d": 7326,
+    "table": "Table S3",
+    "rs": "rs12804291",
+    "chr": "11",
+    "pos37": 92705307,
+    "p": 2.38404278348e-08
+   },
+   "nearest_dependent_lead": {
+    "d": 10729,
+    "rs": "rs10830963",
+    "chr": "11",
+    "pos37": 92708710,
+    "p": 2.01170324009241e-47
+   },
+   "classification_fixed": "T2D-independent (pregnancy-specific) component locus"
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "chr": "7",
+   "pos38": 15023805,
+   "pos37": 15063430,
+   "nominal_discovery_nonT2D": {
+    "beta": -0.0140962387061169,
+    "p": 0.620209116154691
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 133677416,
+    "table": "Table S3",
+    "rs": "rs55726352",
+    "chr": "7",
+    "pos37": 148740846,
+    "p": 1.003510236e-14
+   },
+   "nearest_dependent_lead": {
+    "d": 11219,
+    "rs": "rs62448618",
+    "chr": "7",
+    "pos37": 15052211,
+    "p": 3.36190173356444e-13
+   },
+   "classification_fixed": "T2D-dependent component locus"
+  },
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "chr": "6",
+   "pos38": 20680447,
+   "pos37": 20680678,
+   "nominal_discovery_nonT2D": {
+    "beta": -0.0570647722872654,
+    "p": 0.0548730918051837
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 18009675,
+    "table": "Table S3",
+    "rs": "rs113777162",
+    "chr": "6",
+    "pos37": 38690353,
+    "p": 2.52501239894e-67
+   },
+   "nearest_dependent_lead": {
+    "d": 23274,
+    "rs": "rs6931514",
+    "chr": "6",
+    "pos37": 20703952,
+    "p": 1.48450073616526e-55
+   },
+   "classification_fixed": "T2D-dependent component locus"
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "chr": "5",
+   "pos38": 96391471,
+   "pos37": 95727175,
+   "nominal_discovery_nonT2D": {
+    "beta": 0.323525843018343,
+    "p": 6.53213588303492e-26
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 7881,
+    "table": "Table S3",
+    "rs": "rs9285019",
+    "chr": "5",
+    "pos37": 95719294,
+    "p": 1.30678390259e-26
+   },
+   "nearest_dependent_lead": {
+    "d": 6734715,
+    "rs": "rs115246607",
+    "chr": "5",
+    "pos37": 102461890,
+    "p": 2.15079838963867e-11
+   },
+   "classification_fixed": "T2D-independent (pregnancy-specific) component locus"
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "chr": "20",
+   "pos38": 22576461,
+   "pos37": 22557099,
+   "nominal_discovery_nonT2D": {
+    "beta": 0.316970955033812,
+    "p": 5.00136249620798e-05
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 10954344,
+    "table": "Table S3",
+    "rs": "rs36049512",
+    "chr": "20",
+    "pos37": 11602755,
+    "p": 1.19688038839e-265
+   },
+   "nearest_dependent_lead": {
+    "d": 10262772,
+    "rs": "rs6142129",
+    "chr": "20",
+    "pos37": 32819871,
+    "p": 3.21518491976216e-08
+   },
+   "classification_fixed": "undetermined (nominal P=5.0e-5, below GWS; cannot exclude component membership)",
+   "classification_note": "nominal GWS in discovery Non_T2D file but not reaching 5e-8; reclassified from \"not a component GWS locus\" to undetermined"
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "chr": "10",
+   "pos38": 12260608,
+   "pos37": 12302607,
+   "nominal_discovery_nonT2D": {
+    "beta": -0.0657132015460385,
+    "p": 0.0298899897930511
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 79521229,
+    "table": "Table S3",
+    "rs": "rs61870173",
+    "chr": "10",
+    "pos37": 91823836,
+    "p": 4.8118325615e-38
+   },
+   "nearest_dependent_lead": {
+    "d": 5287,
+    "rs": "rs11257655",
+    "chr": "10",
+    "pos37": 12307894,
+    "p": 1.25164238369602e-23
+   },
+   "classification_fixed": "T2D-dependent component locus"
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "chr": "15",
+   "pos38": 52295543,
+   "pos37": 52587740,
+   "nominal_discovery_nonT2D": {
+    "beta": -0.0397610329382765,
+    "p": 0.668027090360328
+   },
+   "s1_exact": null,
+   "nearest_independent_lead": {
+    "d": 32069907,
+    "table": "Table S3",
+    "rs": "rs148124765",
+    "chr": "15",
+    "pos37": 84657647,
+    "p": 1.97279219891e-09
+   },
+   "nearest_dependent_lead": {
+    "d": 54674,
+    "rs": "rs79400013",
+    "chr": "15",
+    "pos37": 52533066,
+    "p": 2.45738657953517e-08
+   },
+   "classification_fixed": "T2D-dependent component locus"
+  }
+ ],
+ "summary": {
+  "T2D_independent": 2,
+  "T2D_dependent": 9,
+  "neither": 2,
+  "n_leads": 11
+ },
+ "power_caveat": "Two-component classification has insufficient power for low-signal loci: FOXA2 nominal P=5.0e-5 and PAX4 (absent) are UNDETERMINED, not excluded. Only MTNR1B (P=1.68e-85) and PCSK1 (P=6.53e-26) positively classified as pregnancy-specific.",
+ "classification_counts_fixed": {
+  "pregnancy_specific": [
+   "MTNR1B",
+   "PCSK1"
+  ],
+  "t2d_dependent": [
+   "GLIS3",
+   "SLC30A8",
+   "KCNJ11",
+   "DGKB",
+   "CDKAL1",
+   "NUDT5",
+   "MYO5C"
+  ],
+  "undetermined": [
+   "FOXA2",
+   "PAX4"
+  ]
+ }
+}

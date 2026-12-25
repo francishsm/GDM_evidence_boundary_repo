@@ -1,0 +1,34 @@
+{
+ "round": "R58",
+ "date": "2026-12-24",
+ "scope": "language-consistency pass (spelling unification, notation consistency, caption self-sufficiency, supplementary item numbering, word-count refresh) across all five submission files",
+ "backup": "/workspace/存档_R58语言终审前_20261224/ (byte-identical copies of all five files, md5 verified)",
+ "spelling_unification_US": {
+  "policy": "prose unified to American English (body already overwhelmingly American: colocaliz 51/65/54 occurrences per file); verbatim strings preserved untouched — reference titles (Giambartolomei 'colocalisation', 'Mendelian Randomisation', eQTL Catalogue 'visualisation'), the Open Targets API literal 'colocalisation passed studyTypes', and the quoted GWAS Catalog directory path 'harmonised/'",
+  "main": "behaviour→behavior (1)",
+  "supp": "behaviour→behavior (2); harmonised→harmonized (5 prose refs to Catalog files, keeping only the quoted path); lipid-FAVOURABLE→lipid-FAVORABLE",
+  "meth": "behaviour→behavior (1); labelled→labeled (4); labelling→labeling (1); unfavourable→unfavorable (1); CC0 licence→license (1)",
+  "msupp": "licences→licenses (1)"
+ },
+ "notation_consistency": {
+  "PP_H4_vs_PP.H4": "main 'PP_H4 = 0.983' → 'PP.H4 = 0.983' (dominant package-wide form, 31 occurrences); supp's 2 PP_H4 kept verbatim — they name the actual R37 registry JSON key",
+  "h4_vs_H4": "the deliberate lowercase-h4 (Open Targets internal posterior) vs uppercase-H4 (coloc posterior) distinction was never explained; definition added at first body use in 3.8: '(lowercase h4: the Open Targets internal colocalization posterior; distinct from the coloc posterior H4)'"
+ },
+ "abbreviation_definitions_at_first_use": [
+  "main 3.9: 'Approximate-ABF (approximate Bayes factor) colocalization'",
+  "main Figure 6 caption: 'Taiwan TWB (Taiwan Biobank) serum ALT'",
+  "supp: 'the TWB (Taiwan Biobank) file'"
+ ],
+ "supplementary_item_numbering": {
+  "finding": "supplementary Table S1 was never renumbered after the R55 split: its caption still read 'Table 7. LD ancestry structure...' in the S3.8 narrative while the table itself sits in Part S4 under an inaccurate 'Original caption: LD-ancestry composition...' note (the true original caption is the S3.8 one); plus 3 stale bare pointers — '(Table 7)' (S3.8), '(S3.12; Figure 4)' (original Fig 4 = supp S1), '(two allele flips; Figure 11)' (original Fig 11 = supp S4) — and one unverifiable pointer '(Figure 6)' in S3.20 (old numbering collides with the current HKDC1 figure; no current figure shows that IVW analysis)",
+  "fix": "S3.8 pointer → '(Supplementary Table S1)'; S3.8 caption → 'Supplementary Table S1 (original Table 7). LD ancestry structure ... (table presented in Part S4)'; Part S4 note → proper caption 'Supplementary Table S1 (original Table 7). LD ancestry structure of discovery and corroborating studies, with representative non-corroborated genes. Provenance: moved verbatim with original subsection 3.8.'; '(S3.12; Figure 4)' → '(S3.12; Supplementary Figure S1)'; '(two allele flips; Figure 11)' → '(two allele flips; Supplementary Figure S4)'; S3.20 '(Figure 6)' pointer removed (analysis fully reported in text + Methods S2.15)"
+ },
+ "word_count_refresh": "title-page word count updated 8,113 → 8,084 (R57's author-info dedup changed the total; recomputed over P11..References-1)",
+ "caption_notes": "Figures 9 and 10 share grading/score panels (9A=10B, 9B=10C) — noted as observed redundancy of the two summary figures; panel content lives in the actual figure images, so caption-level dedup was not attempted (flagged for the authors' judgment)",
+ "verified_clean": [
+  "zero US-spelling residue package-wide outside intentional verbatim strings (reference titles, API literal, quoted path)",
+  "zero stale bare figure/table pointers in the supplement (registry historical log entries excluded as intentional quotes)",
+  "supplementary figures S1-S4 captions already correct ('Supplementary Figure SN (original Figure N)'); msupp Tables S1-S8 defined and referenced consistently",
+  "h4/H4/PP.H4/ABF/TWB all defined or unified at first use"
+ ]
+}

@@ -1,0 +1,349 @@
+{
+ "source_note": "GTEx v8 singleTissueEqtl variant-level REST (GRCh38 variant IDs, multi-allelic per-biallelic-combo probes); Roadmap Epigenomics 15-coreMarks mnemonics (GRCh37): E087 pancreatic islet (verified via ENCODE ENCSR034KRZ alias roadmap-epigenomics:E087), E098 pancreas whole tissue (verified ENCSR005DUS); Ensembl GRCh37 REST regulatory feature overlap. Descriptive annotation of Gu2025 SuSiE 95% credible-set variants (R23); hypothesis-generating, not causal inference.",
+ "cs_snps": {
+  "rs9368222": {
+   "gene": "CDKAL1",
+   "pos38": 20686765,
+   "vids": [
+    "chr6_20686765_C_A_b38",
+    "chr6_20686765_C_T_b38"
+   ],
+   "allele38": "C/A/T",
+   "pos37": 20686996
+  },
+  "rs7766070": {
+   "gene": "CDKAL1",
+   "pos38": 20686342,
+   "vids": [
+    "chr6_20686342_C_A_b38",
+    "chr6_20686342_C_G_b38",
+    "chr6_20686342_C_T_b38"
+   ],
+   "allele38": "C/A/G/T",
+   "pos37": 20686573
+  },
+  "rs9348441": {
+   "gene": "CDKAL1",
+   "pos38": 20680447,
+   "vids": [
+    "chr6_20680447_T_A_b38"
+   ],
+   "allele38": "T/A",
+   "pos37": 20680678
+  },
+  "rs4710941": {
+   "gene": "CDKAL1",
+   "pos38": 20693997,
+   "vids": [
+    "chr6_20693997_C_G_b38",
+    "chr6_20693997_C_T_b38"
+   ],
+   "allele38": "C/G/T",
+   "pos37": 20694228
+  },
+  "rs67131976": {
+   "gene": "CDKAL1",
+   "pos38": 20686647,
+   "vids": [
+    "chr6_20686647_C_A_b38",
+    "chr6_20686647_C_G_b38",
+    "chr6_20686647_C_T_b38"
+   ],
+   "allele38": "C/A/G/T",
+   "pos37": 20686878
+  },
+  "rs9350271": {
+   "gene": "CDKAL1",
+   "pos38": 20682933,
+   "vids": [
+    "chr6_20682933_G_A_b38",
+    "chr6_20682933_G_C_b38",
+    "chr6_20682933_G_T_b38"
+   ],
+   "allele38": "G/A/C/T",
+   "pos37": 20683164
+  },
+  "rs35261542": {
+   "gene": "CDKAL1",
+   "pos38": 20675561,
+   "vids": [
+    "chr6_20675561_C_A_b38"
+   ],
+   "allele38": "C/A",
+   "pos37": 20675792
+  },
+  "rs10440833": {
+   "gene": "CDKAL1",
+   "pos38": 20687890,
+   "vids": [
+    "chr6_20687890_T_A_b38",
+    "chr6_20687890_T_G_b38"
+   ],
+   "allele38": "T/A/G",
+   "pos37": 20688121
+  },
+  "rs10758593": {
+   "gene": "GLIS3",
+   "pos38": 4292083,
+   "vids": [
+    "chr9_4292083_G_A_b38"
+   ],
+   "allele38": "G/A",
+   "pos37": 4292083
+  },
+  "rs10116772": {
+   "gene": "GLIS3",
+   "pos38": 4290541,
+   "vids": [
+    "chr9_4290541_C_A_b38",
+    "chr9_4290541_C_T_b38"
+   ],
+   "allele38": "C/A/T",
+   "pos37": 4290541
+  },
+  "rs4237150": {
+   "gene": "GLIS3",
+   "pos38": 4290085,
+   "vids": [
+    "chr9_4290085_G_A_b38",
+    "chr9_4290085_G_C_b38",
+    "chr9_4290085_G_T_b38"
+   ],
+   "allele38": "G/A/C/T",
+   "pos37": 4290085
+  },
+  "rs6476839": {
+   "gene": "GLIS3",
+   "pos38": 4290823,
+   "vids": [
+    "chr9_4290823_A_C_b38",
+    "chr9_4290823_A_T_b38"
+   ],
+   "allele38": "A/C/T",
+   "pos37": 4290823
+  }
+ },
+ "gtex_eqtl": {
+  "rs9368222": [],
+  "rs7766070": [],
+  "rs9348441": [],
+  "rs4710941": [],
+  "rs67131976": [],
+  "rs9350271": [],
+  "rs35261542": [],
+  "rs10440833": [],
+  "rs10758593": [],
+  "rs10116772": [
+   {
+    "variantId": "chr9_4290541_C_A_b38",
+    "gencodeId": "ENSG00000107249.24",
+    "geneSymbol": "GLIS3",
+    "tissueSiteDetailId": "Thyroid",
+    "pValue": 2.174577800289588e-05,
+    "nes": -0.13186387717723846
+   }
+  ],
+  "rs4237150": [],
+  "rs6476839": [
+   {
+    "variantId": "chr9_4290823_A_T_b38",
+    "gencodeId": "ENSG00000107249.24",
+    "geneSymbol": "GLIS3",
+    "tissueSiteDetailId": "Thyroid",
+    "pValue": 1.2318585367234355e-05,
+    "nes": -0.13557206094264984
+   }
+  ]
+ },
+ "chromatin_states": {
+  "rs9368222": {
+   "E087_islet": "15_Quies",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs7766070": {
+   "E087_islet": "15_Quies",
+   "E098_pancreas": "7_Enh"
+  },
+  "rs9348441": {
+   "E087_islet": "15_Quies",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs4710941": {
+   "E087_islet": "5_TxWk",
+   "E098_pancreas": "7_Enh"
+  },
+  "rs67131976": {
+   "E087_islet": "15_Quies",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs9350271": {
+   "E087_islet": "7_Enh",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs35261542": {
+   "E087_islet": "15_Quies",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs10440833": {
+   "E087_islet": "15_Quies",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs10758593": {
+   "E087_islet": "7_Enh",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs10116772": {
+   "E087_islet": "2_TssAFlnk",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs4237150": {
+   "E087_islet": "1_TssA",
+   "E098_pancreas": "5_TxWk"
+  },
+  "rs6476839": {
+   "E087_islet": "2_TssAFlnk",
+   "E098_pancreas": "5_TxWk"
+  }
+ },
+ "regulatory_features": {
+  "rs9368222": [],
+  "rs7766070": [
+   {
+    "source": "Ensembl",
+    "feature_type": "regulatory",
+    "description": "enhancer"
+   }
+  ],
+  "rs9348441": [],
+  "rs4710941": [
+   {
+    "source": "Ensembl",
+    "feature_type": "regulatory",
+    "description": "enhancer"
+   }
+  ],
+  "rs67131976": [],
+  "rs9350271": [],
+  "rs35261542": [],
+  "rs10440833": [],
+  "rs10758593": [],
+  "rs10116772": [],
+  "rs4237150": [],
+  "rs6476839": []
+ },
+ "gtex_verify": {
+  "rs9368222": {
+   "n_queries": 2,
+   "query_status": [
+    "ok",
+    "HTTP Error 502: Bad Gateway"
+   ],
+   "hits": []
+  },
+  "rs7766070": {
+   "n_queries": 3,
+   "query_status": [
+    "ok",
+    "HTTP Error 502: Bad Gateway",
+    "ok"
+   ],
+   "hits": []
+  },
+  "rs9348441": {
+   "n_queries": 1,
+   "query_status": [
+    "ok"
+   ],
+   "hits": []
+  },
+  "rs4710941": {
+   "n_queries": 2,
+   "query_status": [
+    "ok",
+    "HTTP Error 502: Bad Gateway"
+   ],
+   "hits": []
+  },
+  "rs67131976": {
+   "n_queries": 3,
+   "query_status": [
+    "ok",
+    "HTTP Error 502: Bad Gateway",
+    "ok"
+   ],
+   "hits": []
+  },
+  "rs9350271": {
+   "n_queries": 3,
+   "query_status": [
+    "HTTP Error 502: Bad Gateway",
+    "HTTP Error 502: Bad Gateway",
+    "HTTP Error 502: Bad Gateway"
+   ],
+   "hits": []
+  },
+  "rs35261542": {
+   "n_queries": 1,
+   "query_status": [
+    "ok"
+   ],
+   "hits": []
+  },
+  "rs10440833": {
+   "n_queries": 2,
+   "query_status": [
+    "ok",
+    "ok"
+   ],
+   "hits": []
+  },
+  "rs10758593": {
+   "n_queries": 1,
+   "query_status": [
+    "ok"
+   ],
+   "hits": [
+    {
+     "variantId": "chr9_4292083_G_A_b38",
+     "geneSymbol": "GLIS3",
+     "tissueSiteDetailId": "Thyroid",
+     "pValue": 1.4988713808427288e-05,
+     "nes": -0.13461823761463165
+    }
+   ]
+  },
+  "rs10116772": {
+   "n_queries": 2,
+   "query_status": [
+    "HTTP Error 502: Bad Gateway",
+    "ok"
+   ],
+   "hits": []
+  },
+  "rs4237150": {
+   "n_queries": 3,
+   "query_status": [
+    "ok",
+    "HTTP Error 502: Bad Gateway",
+    "ok"
+   ],
+   "hits": []
+  },
+  "rs6476839": {
+   "n_queries": 2,
+   "query_status": [
+    "ok",
+    "ok"
+   ],
+   "hits": [
+    {
+     "variantId": "chr9_4290823_A_T_b38",
+     "geneSymbol": "GLIS3",
+     "tissueSiteDetailId": "Thyroid",
+     "pValue": 1.2318585367234355e-05,
+     "nes": -0.13557206094264984
+    }
+   ]
+  }
+ }
+}

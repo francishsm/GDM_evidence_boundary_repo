@@ -1,0 +1,61 @@
+{
+  "GLIS3": {
+    "n_common": 2173,
+    "n_aligned": 2173,
+    "rho_z": 0.8164
+  },
+  "PAX4": {
+    "n_common": 1221,
+    "n_aligned": 1221,
+    "rho_z": -0.0391
+  },
+  "SLC30A8": {
+    "n_common": 1298,
+    "n_aligned": 1298,
+    "rho_z": 0.949
+  },
+  "KCNJ11": {
+    "n_common": 1396,
+    "n_aligned": 1396,
+    "rho_z": 0.4491
+  },
+  "MTNR1B": {
+    "n_common": 1413,
+    "n_aligned": 1413,
+    "rho_z": 0.9825
+  },
+  "DGKB": {
+    "n_common": 1776,
+    "n_aligned": 1776,
+    "rho_z": 0.7378
+  },
+  "CDKAL1": {
+    "n_common": 1593,
+    "n_aligned": 1593,
+    "rho_z": 0.9628
+  },
+  "PCSK1": {
+    "n_common": 1247,
+    "n_aligned": 1247,
+    "rho_z": 0.6092
+  },
+  "FOXA2": {
+    "n_common": 1386,
+    "n_aligned": 1386,
+    "rho_z": 0.5796
+  },
+  "NUDT5": {
+    "n_common": 1843,
+    "n_aligned": 1843,
+    "rho_z": 0.3952
+  },
+  "MYO5C": {
+    "n_common": 1288,
+    "n_aligned": 1288,
+    "rho_z": 0.0957
+  },
+  "ALL": {
+    "n_aligned": 16634,
+    "rho_z": 0.6875
+  }
+}

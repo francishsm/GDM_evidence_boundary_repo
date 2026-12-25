@@ -1,0 +1,171 @@
+{
+ "genes": [
+  "CDKAL1",
+  "DGKB",
+  "FOXA2",
+  "GLIS3",
+  "KCNJ11",
+  "MTNR1B",
+  "MYO5C",
+  "NUDT5",
+  "PCSK1",
+  "SLC30A8"
+ ],
+ "baseline": {
+  "CDKAL1": 3,
+  "DGKB": 2,
+  "FOXA2": 2,
+  "GLIS3": 2,
+  "KCNJ11": 3,
+  "MTNR1B": 3,
+  "MYO5C": 1,
+  "NUDT5": 1,
+  "PCSK1": 2,
+  "SLC30A8": 3
+ },
+ "flags": {
+  "CDKAL1": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 0.0,
+   "no_tractability": 0.0
+  },
+  "DGKB": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 1.0,
+   "no_tractability": 0.0
+  },
+  "FOXA2": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 1.0,
+   "no_tractability": 1.0
+  },
+  "GLIS3": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 1.0,
+   "no_tractability": 1.0
+  },
+  "KCNJ11": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 1.0,
+   "no_tractability": 0.0
+  },
+  "MTNR1B": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 1.0,
+   "no_tractability": 0.0
+  },
+  "MYO5C": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 0.0,
+   "no_tractability": 0.0
+  },
+  "NUDT5": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 1.0,
+   "no_tractability": 0.0
+  },
+  "PCSK1": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 1.0,
+   "no_tractability": 0.0
+  },
+  "SLC30A8": {
+   "placenta_coloc_null": 1.0,
+   "placenta_eqtl_weak": 1.0,
+   "no_tractability": 0.0
+  }
+ },
+ "lambda_results": {
+  "0": {
+   "scores": {
+    "CDKAL1": 3.0,
+    "DGKB": 2.0,
+    "FOXA2": 2.0,
+    "GLIS3": 2.0,
+    "KCNJ11": 3.0,
+    "MTNR1B": 3.0,
+    "MYO5C": 1.0,
+    "NUDT5": 1.0,
+    "PCSK1": 2.0,
+    "SLC30A8": 3.0
+   },
+   "rho_vs_baseline": 1.0,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "MTNR1B",
+    "SLC30A8"
+   ]
+  },
+  "0.25": {
+   "scores": {
+    "CDKAL1": 2.75,
+    "DGKB": 1.5,
+    "FOXA2": 1.25,
+    "GLIS3": 1.25,
+    "KCNJ11": 2.5,
+    "MTNR1B": 2.5,
+    "MYO5C": 0.75,
+    "NUDT5": 0.5,
+    "PCSK1": 1.5,
+    "SLC30A8": 2.5
+   },
+   "rho_vs_baseline": 0.952,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "MTNR1B",
+    "SLC30A8"
+   ]
+  },
+  "0.5": {
+   "scores": {
+    "CDKAL1": 2.5,
+    "DGKB": 1.0,
+    "FOXA2": 0.5,
+    "GLIS3": 0.5,
+    "KCNJ11": 2.0,
+    "MTNR1B": 2.0,
+    "MYO5C": 0.5,
+    "NUDT5": 0.0,
+    "PCSK1": 1.0,
+    "SLC30A8": 2.0
+   },
+   "rho_vs_baseline": 0.921,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "MTNR1B",
+    "SLC30A8"
+   ]
+  },
+  "1.0": {
+   "scores": {
+    "CDKAL1": 2.0,
+    "DGKB": 0.0,
+    "FOXA2": -1.0,
+    "GLIS3": -1.0,
+    "KCNJ11": 1.0,
+    "MTNR1B": 1.0,
+    "MYO5C": 0.0,
+    "NUDT5": -1.0,
+    "PCSK1": 0.0,
+    "SLC30A8": 1.0
+   },
+   "rho_vs_baseline": 0.808,
+   "top4": [
+    "CDKAL1",
+    "KCNJ11",
+    "MTNR1B",
+    "SLC30A8"
+   ]
+  }
+ },
+ "kcnj11_rank": {
+  "0": 1,
+  "0.25": 2,
+  "0.5": 2,
+  "1.0": 2
+ },
+ "min_pairwise_rho": 0.808
+}

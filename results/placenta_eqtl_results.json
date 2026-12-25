@@ -1,0 +1,147 @@
+{
+ "n_lines": 61194179,
+ "rows": [
+  {
+   "gene": "CDKAL1",
+   "rsid": "rs9348441",
+   "maternal_dominant_phenotypes": 1,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": true,
+   "best_eqtl_mlogp": 3.36,
+   "best_eqtl_symbol": "rs10440833",
+   "lead_snp_is_eqtl": true,
+   "lead_snp_eqtl_mlogp": 2.55609849221834,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "DGKB",
+   "rsid": "rs10487796",
+   "maternal_dominant_phenotypes": 0,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": false,
+   "best_eqtl_mlogp": null,
+   "best_eqtl_symbol": null,
+   "lead_snp_is_eqtl": false,
+   "lead_snp_eqtl_mlogp": null,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "FOXA2",
+   "rsid": "rs6113722",
+   "maternal_dominant_phenotypes": 0,
+   "bidirectional_phenotypes": 1,
+   "has_placenta_eqtl": false,
+   "best_eqtl_mlogp": null,
+   "best_eqtl_symbol": null,
+   "lead_snp_is_eqtl": false,
+   "lead_snp_eqtl_mlogp": null,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "GLIS3",
+   "rsid": "rs10758593",
+   "maternal_dominant_phenotypes": 1,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": true,
+   "best_eqtl_mlogp": 4.02,
+   "best_eqtl_symbol": "rs10511455",
+   "lead_snp_is_eqtl": true,
+   "lead_snp_eqtl_mlogp": 0.26723062737273,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "KCNJ11",
+   "rsid": "rs4148646",
+   "maternal_dominant_phenotypes": 0,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": false,
+   "best_eqtl_mlogp": null,
+   "best_eqtl_symbol": null,
+   "lead_snp_is_eqtl": false,
+   "lead_snp_eqtl_mlogp": null,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "MTNR1B",
+   "rsid": "rs10466351",
+   "maternal_dominant_phenotypes": 2,
+   "bidirectional_phenotypes": 2,
+   "has_placenta_eqtl": true,
+   "best_eqtl_mlogp": 3.15,
+   "best_eqtl_symbol": "rs4753084",
+   "lead_snp_is_eqtl": true,
+   "lead_snp_eqtl_mlogp": 0.840999414093373,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "MYO5C",
+   "rsid": "rs149336329",
+   "maternal_dominant_phenotypes": 2,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": true,
+   "best_eqtl_mlogp": 6.66,
+   "best_eqtl_symbol": "rs2291415",
+   "lead_snp_is_eqtl": true,
+   "lead_snp_eqtl_mlogp": 6.16547605921336,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "NUDT5",
+   "rsid": "rs10795945",
+   "maternal_dominant_phenotypes": 0,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": true,
+   "best_eqtl_mlogp": 3.19,
+   "best_eqtl_symbol": "rs11288297",
+   "lead_snp_is_eqtl": true,
+   "lead_snp_eqtl_mlogp": 0.209063585747089,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "PAX4",
+   "rsid": "rs2233580",
+   "maternal_dominant_phenotypes": 0,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": false,
+   "best_eqtl_mlogp": null,
+   "best_eqtl_symbol": null,
+   "lead_snp_is_eqtl": false,
+   "lead_snp_eqtl_mlogp": null,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "PCSK1",
+   "rsid": "rs2882298",
+   "maternal_dominant_phenotypes": 2,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": true,
+   "best_eqtl_mlogp": 2.46,
+   "best_eqtl_symbol": "rs2927614",
+   "lead_snp_is_eqtl": true,
+   "lead_snp_eqtl_mlogp": 0.047717854062819,
+   "n_cis_eqtl_p1e5": 0
+  },
+  {
+   "gene": "SLC30A8",
+   "rsid": "rs35859536",
+   "maternal_dominant_phenotypes": 1,
+   "bidirectional_phenotypes": 0,
+   "has_placenta_eqtl": true,
+   "best_eqtl_mlogp": 2.13,
+   "best_eqtl_symbol": "rs35418154",
+   "lead_snp_is_eqtl": true,
+   "lead_snp_eqtl_mlogp": 0.539536890311957,
+   "n_cis_eqtl_p1e5": 0
+  }
+ ],
+ "maternal_dom": {
+  "n": 3,
+  "lead_eqtl": 3
+ },
+ "other": {
+  "n": 8,
+  "lead_eqtl": 4
+ },
+ "fisher_or": Infinity,
+ "fisher_p": 0.23636363636363636
+}

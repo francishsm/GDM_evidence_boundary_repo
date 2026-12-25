@@ -1,0 +1,669 @@
+{
+ "method": "Full stream scan of EGG placental-weight GWAS (Beaumont 2023, Nat Genet, GRCh37) for 11 Gu2025 lead rsIDs and +/-500kb window minimum-P SNP. Sign alignment via effect-allele match to Gu2025 discovery EA. Locus-window result is an EUR-LD proxy (sensitivity only); SNP-level exact rsID match is primary. Descriptive orthogonality of GDM leads against maternal/fetal placental-weight genetic architecture; NOT independent GDM replication.",
+ "sources": {
+  "maternal": "https://egg-consortium.org/PW/pw_maternal_sex_gest.gz (n=61,228)",
+  "fetal": "https://egg-consortium.org/PW/pw_fetal_sex_gest.gz (n=65,405)",
+  "ref": "Beaumont RN et al., Nat Genet 2023, PMID 37798380"
+ },
+ "leads": {
+  "rs10758593": {
+   "gene": "GLIS3",
+   "pos37": 4292083,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs10758593",
+     "gene": "GLIS3",
+     "ea": "a",
+     "oa": "g",
+     "eaf": "0.4214",
+     "beta": 0.0176,
+     "se": 0.0057,
+     "p": 0.00213,
+     "ncol": "60493",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs551955941",
+     "pos": 4083007,
+     "chrom": "9",
+     "p": 2.289e-05,
+     "ea": "a",
+     "beta": -0.2418,
+     "se": 0.0571
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs10758593",
+     "gene": "GLIS3",
+     "ea": "a",
+     "oa": "g",
+     "eaf": "0.4193",
+     "beta": 0.003,
+     "se": 0.0055,
+     "p": 0.5893,
+     "ncol": "65405",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs182371041",
+     "pos": 4032088,
+     "chrom": "9",
+     "p": 0.0002426,
+     "ea": "a",
+     "beta": 0.237,
+     "se": 0.0646
+    }
+   },
+   "gu_ea": "A",
+   "gu_nea": "G",
+   "gu_beta": 0.0426554115473792,
+   "gu_p_mat": 1.19748115609352e-10
+  },
+  "rs2233580": {
+   "gene": "PAX4",
+   "pos37": 127253550,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": null,
+    "window_best_500kb": {
+     "rsid": "rs182559040",
+     "pos": 127421209,
+     "chrom": "11",
+     "p": 1.495e-06,
+     "ea": "t",
+     "beta": 0.3664,
+     "se": 0.0761
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": null,
+    "window_best_500kb": {
+     "rsid": "rs11221060",
+     "pos": 127678356,
+     "chrom": "11",
+     "p": 0.0001401,
+     "ea": "t",
+     "beta": -0.1876,
+     "se": 0.0493
+    }
+   }
+  },
+  "rs35859536": {
+   "gene": "SLC30A8",
+   "pos37": 118191475,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs35859536",
+     "gene": "SLC30A8",
+     "ea": "t",
+     "oa": "c",
+     "eaf": "0.3193",
+     "beta": -0.008,
+     "se": 0.0061,
+     "p": 0.1855,
+     "ncol": "60565",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs529195929",
+     "pos": 118656263,
+     "chrom": "8",
+     "p": 0.0007626,
+     "ea": "a",
+     "beta": -0.2088,
+     "se": 0.062
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs35859536",
+     "gene": "SLC30A8",
+     "ea": "t",
+     "oa": "c",
+     "eaf": "0.3260",
+     "beta": 0.0011,
+     "se": 0.0058,
+     "p": 0.8446,
+     "ncol": "65405",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs72672174",
+     "pos": 118622157,
+     "chrom": "8",
+     "p": 0.000741,
+     "ea": "a",
+     "beta": 0.0515,
+     "se": 0.0153
+    }
+   },
+   "gu_ea": "T",
+   "gu_nea": "C",
+   "gu_beta": -0.0248109076315829,
+   "gu_p_mat": 1.35932066940702e-15
+  },
+  "rs4148646": {
+   "gene": "KCNJ11",
+   "pos37": 17415190,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs4148646",
+     "gene": "KCNJ11",
+     "ea": "c",
+     "oa": "g",
+     "eaf": "0.3845",
+     "beta": -0.0098,
+     "se": 0.0058,
+     "p": 0.08972,
+     "ncol": "61176",
+     "ambiguous": true,
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs4757543",
+     "pos": 17574588,
+     "chrom": "11",
+     "p": 4.562e-05,
+     "ea": "t",
+     "beta": 0.0304,
+     "se": 0.0075
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs4148646",
+     "gene": "KCNJ11",
+     "ea": "c",
+     "oa": "g",
+     "eaf": "0.3934",
+     "beta": -0.0113,
+     "se": 0.0056,
+     "p": 0.04308,
+     "ncol": "65405",
+     "ambiguous": true,
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs10832710",
+     "pos": 17012956,
+     "chrom": "11",
+     "p": 0.0001237,
+     "ea": "t",
+     "beta": 0.0222,
+     "se": 0.0058
+    }
+   },
+   "gu_ea": "C",
+   "gu_nea": "G",
+   "gu_beta": 0.017698749068175,
+   "gu_p_mat": 5.78193249601027e-05
+  },
+  "rs10466351": {
+   "gene": "MTNR1B",
+   "pos37": 92697981,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs10466351",
+     "gene": "MTNR1B",
+     "ea": "t",
+     "oa": "c",
+     "eaf": "0.3628",
+     "beta": 0.0138,
+     "se": 0.0059,
+     "p": 0.01916,
+     "ncol": "60616",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs7112766",
+     "pos": 92672021,
+     "chrom": "11",
+     "p": 2.357e-06,
+     "ea": "t",
+     "beta": 0.0284,
+     "se": 0.006
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs10466351",
+     "gene": "MTNR1B",
+     "ea": "t",
+     "oa": "c",
+     "eaf": "0.3692",
+     "beta": 0.0021,
+     "se": 0.0057,
+     "p": 0.7078,
+     "ncol": "65405",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs271029",
+     "pos": 92741663,
+     "chrom": "11",
+     "p": 0.001221,
+     "ea": "t",
+     "beta": -0.0898,
+     "se": 0.0278
+    }
+   },
+   "gu_ea": "T",
+   "gu_nea": "C",
+   "gu_beta": 0.105876777915791,
+   "gu_p_mat": 7.11449403264468e-233
+  },
+  "rs10487796": {
+   "gene": "DGKB",
+   "pos37": 15063430,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs10487796",
+     "gene": "DGKB",
+     "ea": "a",
+     "oa": "t",
+     "eaf": "0.4803",
+     "beta": 0.009,
+     "se": 0.0057,
+     "p": 0.1134,
+     "ncol": "60543",
+     "ambiguous": true,
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs7794154",
+     "pos": 14896479,
+     "chrom": "7",
+     "p": 0.001479,
+     "ea": "t",
+     "beta": 0.0223,
+     "se": 0.007
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs10487796",
+     "gene": "DGKB",
+     "ea": "a",
+     "oa": "t",
+     "eaf": "0.4854",
+     "beta": 0.0021,
+     "se": 0.0055,
+     "p": 0.7071,
+     "ncol": "65405",
+     "ambiguous": true,
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs553100116",
+     "pos": 15331172,
+     "chrom": "7",
+     "p": 9.62e-05,
+     "ea": "c",
+     "beta": -0.2912,
+     "se": 0.0747
+    }
+   },
+   "gu_ea": "A",
+   "gu_nea": "T",
+   "gu_beta": -0.00825604999519638,
+   "gu_p_mat": 0.00462067883952995
+  },
+  "rs9348441": {
+   "gene": "CDKAL1",
+   "pos37": 20680678,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs9348441",
+     "gene": "CDKAL1",
+     "ea": "a",
+     "oa": "t",
+     "eaf": "0.2679",
+     "beta": 0.0132,
+     "se": 0.0064,
+     "p": 0.03855,
+     "ncol": "60625",
+     "ambiguous": true,
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs180983020",
+     "pos": 20680377,
+     "chrom": "6",
+     "p": 0.0003262,
+     "ea": "t",
+     "beta": 0.5053,
+     "se": 0.1406
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs9348441",
+     "gene": "CDKAL1",
+     "ea": "a",
+     "oa": "t",
+     "eaf": "0.2837",
+     "beta": -0.0237,
+     "se": 0.0061,
+     "p": 9.436e-05,
+     "ncol": "65405",
+     "ambiguous": true,
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs6904566",
+     "pos": 20535970,
+     "chrom": "6",
+     "p": 5.272e-05,
+     "ea": "t",
+     "beta": -0.0315,
+     "se": 0.0078
+    }
+   },
+   "gu_ea": "A",
+   "gu_nea": "T",
+   "gu_beta": 0.0509892065488872,
+   "gu_p_mat": 6.89817633178815e-24
+  },
+  "rs2882298": {
+   "gene": "PCSK1",
+   "pos37": 95727175,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs2882298",
+     "gene": "PCSK1",
+     "ea": "a",
+     "oa": "g",
+     "eaf": "0.7051",
+     "beta": 0.0033,
+     "se": 0.0062,
+     "p": 0.5886,
+     "ncol": "61110",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs192359313",
+     "pos": 96200103,
+     "chrom": "5",
+     "p": 3.115e-05,
+     "ea": "t",
+     "beta": 0.3719,
+     "se": 0.0893
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs2882298",
+     "gene": "PCSK1",
+     "ea": "a",
+     "oa": "g",
+     "eaf": "0.7026",
+     "beta": -0.0104,
+     "se": 0.006,
+     "p": 0.08158,
+     "ncol": "65405",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs3822683",
+     "pos": 96080883,
+     "chrom": "5",
+     "p": 9.678e-08,
+     "ea": "a",
+     "beta": 0.0357,
+     "se": 0.0067
+    }
+   },
+   "gu_ea": "A",
+   "gu_nea": "G",
+   "gu_beta": 0.0293736660943441,
+   "gu_p_mat": 2.96068218680418e-39
+  },
+  "rs6113722": {
+   "gene": "FOXA2",
+   "pos37": 22557099,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs6113722",
+     "gene": "FOXA2",
+     "ea": "a",
+     "oa": "g",
+     "eaf": "0.0379",
+     "beta": -0.0273,
+     "se": 0.0152,
+     "p": 0.07293,
+     "ncol": "60570",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs113739040",
+     "pos": 22062129,
+     "chrom": "20",
+     "p": 6.123e-06,
+     "ea": "t",
+     "beta": -0.111,
+     "se": 0.0246
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs6113722",
+     "gene": "FOXA2",
+     "ea": "a",
+     "oa": "g",
+     "eaf": "0.0354",
+     "beta": 0.0172,
+     "se": 0.0148,
+     "p": 0.2469,
+     "ncol": "65405",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs145897688",
+     "pos": 22319085,
+     "chrom": "20",
+     "p": 9.408e-05,
+     "ea": "a",
+     "beta": 0.2949,
+     "se": 0.0755
+    }
+   },
+   "gu_ea": "A",
+   "gu_nea": "G",
+   "gu_beta": -0.0417872318033143,
+   "gu_p_mat": 1.63138728942211e-09
+  },
+  "rs10795945": {
+   "gene": "NUDT5",
+   "pos37": 12302607,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs10795945",
+     "gene": "NUDT5",
+     "ea": "t",
+     "oa": "c",
+     "eaf": "0.2930",
+     "beta": 0.0142,
+     "se": 0.0062,
+     "p": 0.02131,
+     "ncol": "61108",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs148711868",
+     "pos": 12071671,
+     "chrom": "10",
+     "p": 4.542e-06,
+     "ea": "a",
+     "beta": -0.5871,
+     "se": 0.1281
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs10795945",
+     "gene": "NUDT5",
+     "ea": "t",
+     "oa": "c",
+     "eaf": "0.3039",
+     "beta": 0.0141,
+     "se": 0.006,
+     "p": 0.01829,
+     "ncol": "65405",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs12570018",
+     "pos": 12256716,
+     "chrom": "10",
+     "p": 8.593e-06,
+     "ea": "a",
+     "beta": 0.4672,
+     "se": 0.105
+    }
+   },
+   "gu_ea": "T",
+   "gu_nea": "C",
+   "gu_beta": 0.00547634487792812,
+   "gu_p_mat": 0.00164727810271263
+  },
+  "rs149336329": {
+   "gene": "MYO5C",
+   "pos37": 52587740,
+   "maternal": {
+    "source": "maternal effect (n=61,228)",
+    "n_file_rows": 14930692,
+    "lead_row": {
+     "rsid": "rs149336329",
+     "gene": "MYO5C",
+     "ea": "t",
+     "oa": "g",
+     "eaf": "0.0520",
+     "beta": -0.0003,
+     "se": 0.0134,
+     "p": 0.9839,
+     "ncol": "60971",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs1359769774",
+     "pos": 52466722,
+     "chrom": "15",
+     "p": 0.0001583,
+     "ea": "a",
+     "beta": -0.8557,
+     "se": 0.2265
+    }
+   },
+   "fetal": {
+    "source": "fetal effect (n=65,405)",
+    "n_file_rows": 13311132,
+    "lead_row": {
+     "rsid": "rs149336329",
+     "gene": "MYO5C",
+     "ea": "t",
+     "oa": "g",
+     "eaf": "0.0434",
+     "beta": -0.0095,
+     "se": 0.0138,
+     "p": 0.492,
+     "ncol": "65405",
+     "sign": 1
+    },
+    "window_best_500kb": {
+     "rsid": "rs8042428",
+     "pos": 53066823,
+     "chrom": "15",
+     "p": 0.0008864,
+     "ea": "a",
+     "beta": 0.0593,
+     "se": 0.0179
+    }
+   },
+   "gu_ea": "T",
+   "gu_nea": "G",
+   "gu_beta": -0.0236303877453357,
+   "gu_p_mat": 0.00216417764129503
+  }
+ },
+ "summary": {
+  "n_bonferroni_tests": 20,
+  "bonferroni_alpha": 0.0025,
+  "lead_level_bonferroni_significant": [
+   {
+    "gene": "GLIS3",
+    "tag": "maternal",
+    "rsid": "rs10758593",
+    "p": 0.00213
+   },
+   {
+    "gene": "CDKAL1",
+    "tag": "fetal",
+    "rsid": "rs9348441",
+    "p": 9.436e-05
+   }
+  ],
+  "direction_concordance": {
+   "maternal": {
+    "n_ok": 10,
+    "n_same": 8,
+    "binom_p_two_sided": 0.109375,
+    "spearman_rho": 0.6727272727272726,
+    "spearman_p": 0.03304122254543772
+   },
+   "fetal": {
+    "n_ok": 10,
+    "n_same": 4,
+    "binom_p_two_sided": 0.75390625,
+    "spearman_rho": -0.3465061598976368,
+    "spearman_p": 0.3266572580343008
+   }
+  },
+  "window_best_chrcorrected_note": "pcsk1 fetal rs3822683 chr5:96080883 p=9.68e-08 (311kb downstream of PCSK1, within lead+500kb window, EUR LD to rs2882298 not yet established); pax4 maternal rs182559040 chr11:127421209 AF=0.0036 p=1.5e-06",
+  "caveats": [
+   "EUR-LD proxy at window level; cross-ancestry LD transfer not assumed",
+   "lead rs2233580 (PAX4) absent from EGG files (rare variant)",
+   "descriptive orthogonality; NOT independent GDM replication",
+   "ambiguous alleles (KCNJ11/DGKB/CDKAL1) retained at SNP level because EGG provides explicit Allele1/Allele2 (no strand ambiguity after explicit-allele sign alignment)"
+  ]
+ }
+}

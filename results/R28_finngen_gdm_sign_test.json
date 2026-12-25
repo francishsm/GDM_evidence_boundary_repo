@@ -1,0 +1,12 @@
+{
+ "superseded_by": "R28_finngen_gdm_all_pheno_sign_tests_authoritative.json",
+ "note": "SUPERSEDED: \u672c\u6587\u4ef6\u66fe\u8bef\u7528 GenDiP \u5b58\u50a8\u94fe\u5411 effect_allele; \u6743\u5a01\u91cd\u7b97\u7ed3\u679c\u89c1 R28_finngen_all_pheno_sign_tests_authoritative.json",
+ "corrected_summary": {
+  "n_tested": 45,
+  "concordant": 43,
+  "discordant": 2,
+  "excluded": 0,
+  "binom_p_two_sided": 5.88897819397971e-11,
+  "pearson_r": 0.7308
+ }
+}

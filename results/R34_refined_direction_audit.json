@@ -1,0 +1,58 @@
+{
+ "method": "Refined direction audit (R34a): dual study-family exclusion (discovery GCST90566419, pipeline source GCST90861010, same-cohort companions GCST90566420-24), trait-semantics stratification (RISK/HYPER = same-sign expectation; beta-cell-function PROTECT_INV = opposite-sign expectation; AMBIGUOUS excluded), and rs10830963 excluded from the primary count because the same GWAS Catalog snapshot contains conflicting effect-allele codings for this variant across study families (e.g. Dupuis 2010 G-effect glucose+0.067 vs Chen 2021 C-effect glucose+0.0871); its rows are reported separately.",
+ "exclusions": {
+  "GCST90861010": "Brito Nunes 2026 GDM (used in our pipeline; source dependence)",
+  "GCST90566419": "Gu2025 discovery GDM itself",
+  "GCST90566420": "Gu2025 same-cohort companion (prespecified positive control, analysed separately file-level)",
+  "GCST90566421": "same",
+  "GCST90566422": "same",
+  "GCST90566423": "same",
+  "GCST90566424": "same"
+ },
+ "semantics_counts_gws": {
+  "RISK": 223,
+  "HYPER": 144,
+  "OTHER": 92,
+  "AMBIGUOUS": 10,
+  "PROTECT_INV": 6
+ },
+ "primary_no_conflict_locus": {
+  "n": 308,
+  "concordant": 282,
+  "rate": 0.9156,
+  "binom_p": 1.7811358910421812e-55
+ },
+ "with_conflict_locus": {
+  "n": 373,
+  "concordant": 340,
+  "rate": 0.9115,
+  "binom_p": 2.2654052041007926e-65
+ },
+ "per_semantics": {
+  "RISK": {
+   "n": 194,
+   "concordant": 173,
+   "rate": 0.8918,
+   "binom_p": 6.3757200474430965e-31
+  },
+  "HYPER": {
+   "n": 114,
+   "concordant": 109,
+   "rate": 0.9561,
+   "binom_p": 1.4803002619863486e-26
+  },
+  "PROTECT_INV": {
+   "n": 0,
+   "concordant": 0,
+   "rate": null,
+   "binom_p": null
+  }
+ },
+ "rs10830963_rows": 85,
+ "T2D_refined": {
+  "n": 176,
+  "concordant": 155,
+  "rate": 0.8807,
+  "binom_p": 1.949127317037981e-26
+ }
+}

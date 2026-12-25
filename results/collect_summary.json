@@ -1,0 +1,79 @@
+{
+ "GLIS3": {
+  "ensembl": "ENSG00000107249",
+  "api_total": 449,
+  "unique_snp": 449,
+  "gwas_region_snp": 1419,
+  "aligned": 88
+ },
+ "PAX4": {
+  "ensembl": "ENSG00000106331",
+  "api_total": 0,
+  "unique_snp": 0,
+  "gwas_region_snp": 729,
+  "aligned": 0
+ },
+ "SLC30A8": {
+  "ensembl": "ENSG00000164756",
+  "api_total": 0,
+  "unique_snp": 0,
+  "gwas_region_snp": 840,
+  "aligned": 0
+ },
+ "KCNJ11": {
+  "ensembl": "ENSG00000187486",
+  "api_total": 467,
+  "unique_snp": 467,
+  "gwas_region_snp": 920,
+  "aligned": 146
+ },
+ "MTNR1B": {
+  "ensembl": "ENSG00000134640",
+  "api_total": 0,
+  "unique_snp": 0,
+  "gwas_region_snp": 805,
+  "aligned": 0
+ },
+ "DGKB": {
+  "ensembl": "ENSG00000136267",
+  "api_total": 0,
+  "unique_snp": 0,
+  "gwas_region_snp": 1241,
+  "aligned": 0
+ },
+ "CDKAL1": {
+  "ensembl": "ENSG00000145996",
+  "api_total": 820,
+  "unique_snp": 820,
+  "gwas_region_snp": 1018,
+  "aligned": 194
+ },
+ "PCSK1": {
+  "ensembl": "ENSG00000175426",
+  "api_total": 0,
+  "unique_snp": 0,
+  "gwas_region_snp": 782,
+  "aligned": 0
+ },
+ "FOXA2": {
+  "ensembl": "ENSG00000125798",
+  "api_total": 0,
+  "unique_snp": 0,
+  "gwas_region_snp": 978,
+  "aligned": 0
+ },
+ "NUDT5": {
+  "ensembl": "ENSG00000165609",
+  "api_total": 372,
+  "unique_snp": 372,
+  "gwas_region_snp": 1171,
+  "aligned": 189
+ },
+ "MYO5C": {
+  "ensembl": "ENSG00000128833",
+  "api_total": 1214,
+  "unique_snp": 1214,
+  "gwas_region_snp": 1010,
+  "aligned": 206
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "n_items": 8,
+ "items": [
+  {
+   "category": "母胎归因",
+   "finding": "四表型×10 lead 中，胎儿主导效应经 BH-FDR 校正后为 0 个",
+   "evidence": "fetal_counts_fdr=0; nominal fetal: {'1hG': 1, '2hG': 2, 'GDM': 1}",
+   "status": "阴性结果（透明报告）"
+  },
+  {
+   "category": "双向反向位点",
+   "finding": "3 个母胎方向相反且双侧名义显著的组合中，胎儿效应 FDR 后均不显著",
+   "evidence": "MTNR1B-1hG q_f=0.304; MTNR1B-2hG q_f=0.304; FOXA2-GDM q_f=0.365",
+   "status": "阴性/提示性，明确非胎儿因果、非印迹"
+  },
+  {
+   "category": "胎盘共定位（欧洲 bulk）",
+   "finding": "7 个 lead 区域与胎盘 eQTL 共定位 H4 均低（最高 PCSK1 H4=0.115），H1 dominant；无强共定位证据",
+   "evidence": "placenta_coloc_results.csv: H4 0.053–0.115; H1 dominant 0.47–0.89",
+   "status": "阴性结果（已写入稿件 3.21）"
+  },
+  {
+   "category": "成药性×归因排序",
+   "finding": "母体主导 lead 的可成药比例与其它 lead 无差异",
+   "evidence": "Fisher P=1.0; modality P=1.0; n_mat=6, n_oth=4",
+   "status": "零结果（如实归档，不构造叙事）"
+  },
+  {
+   "category": "1hG 架构差异",
+   "finding": "低信噪比（效能）模型不能解释 1hG 较弱的相关性；也不能证明架构独立",
+   "evidence": "obs_exp_rho=-0.029, P=0.957; 1hG SNR=2.56",
+   "status": "不确定/假设生成性观察"
+  },
+  {
+   "category": "胎盘单细胞定位",
+   "finding": "GDM 免疫细胞 scTWAS 已被 PLoS ONE 2026 抢发；无可用胎盘单细胞 eQTL summary；东亚胎盘 eQTL 祖先匹配但为 bulk 胎儿基因型",
+   "evidence": "文献查新 + Zenodo 限流三次尝试失败",
+   "status": "弃用/差异化待评估"
+  },
+  {
+   "category": "多变量孟德尔随机化",
+   "finding": "六表型共享同一发现队列、lead 工具变量重叠，不满足 MVMR 前提，不报告因果估计",
+   "evidence": "方法学适用性评估",
+   "status": "诚实弃用"
+  },
+  {
+   "category": "跨祖先量级可外推",
+   "finding": "方向高度一致（23/24, rho=0.914）但回归斜率跨表型差异大（0.22–0.72）",
+   "evidence": "magnitude_portability_results.json: slope CV=0.41; 边际 vs 条件口径混杂",
+   "status": "支持性证据，非效应量等同"
+  }
+ ]
+}

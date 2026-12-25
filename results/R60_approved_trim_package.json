@@ -1,0 +1,51 @@
+{
+ "round": "R60",
+ "date": "2026-12-25",
+ "scope": "user-approved trim of redundant data/results without touching main-line evidence (11-item proposal verified against full text first; 3 items withdrawn on verification, 8 executed)",
+ "backup": "/workspace/存档_R60删减执行前_20261225_0021/ (main compressed, supplementary, cover letter; md5_before.txt recorded)",
+ "verification_before_editing": {
+  "withdrawn_items": [
+   "S3.31 + Supplementary Figure S4 NOT deleted: main text cites S3.31 twice (3.9 coloc source-dependence; Discussion reviewer-question ii East Asian lead-level analysis) and it carries registered results absent from the main text (MTNR1B P=3.9e-34; NUDT5 coloc 0.948->0.296 source sensitivity; three undetectable leads' 50-kb signals)",
+   "S3.9 NOT deleted: unique GLIS3 cross-protein exception; Figure 5D range-cites S3.9-S3.16; narrative bridge 3.7->3.8",
+   "Methods-paper Table 4 NOT deleted: only 7/10 genes overlap main Table 3, different scope (GCST90566419-only PoC), contains FCN1 0.859 / CTBP1 0.806 and PCSK1 0.844 not in main"
+  ]
+ },
+ "main_manuscript_changes": [
+  "Figure 9/10 merged: old Figure 9 caption paragraph + image paragraph deleted (duplication of Figure 10 panels B/C verified at caption level); Figure 10 caption renamed to Figure 9; body 'transparent score (Figure 10)' -> '(Figure 9)'; 'priority matrix (Figure 9)' -> '(Figure 9B,C)'; word-count line Figures: 10 -> 9",
+  "Figure 5 rebuilt as three-panel composite (4370x2315 PNG, word/media/image5.png): duplicate panel A (platform-internal vs external dumbbell, identical numbers to Figure 3: NUDT5 0.931 / MYO5C 0.900 / KCNJ11 0.032, n=5) removed; panels B/C/D retained and relabelled A/B/C; caption rewritten to three panels; no body text cites individual Figure 5 panels (verified)"
+ ],
+ "supplementary_changes": [
+  "Part S5 registry: five process-audit entries R40/R45/R46/R47/R48 merged into one 'Process-audit entries' paragraph (no manuscript numbers lost; all data-bearing entries R11-R44 kept verbatim); preamble note updated",
+  "S3.13 condensed second paragraph (three unusable extensions kept as one sentence each; CDKAL1 enterochromaffin negative result and section heading retained)",
+  "S3.15 condensed to three sentences (heading kept; Figure 5 range citation 'S3.9-S3.16' stays valid); Part S1 Methods S2.16 left untouched to preserve Part S1 verbatim claim",
+  "S3.18 first paragraph condensed (reconstruction detail); cross-cohort same-SNP replication paragraph (deCODE/ARIC rs7099650) kept verbatim",
+  "S3.29 condensed ~35% (all constraint/expression/candidate/trial numbers retained; Boundary paragraph kept)",
+  "S3.30 condensed, per-gene distribution totals merged into body; separate distribution paragraph deleted; 'first 200 associations' boundary kept (cited by main Limitations)",
+  "Part S2 heading note + Note-on-numbering paragraph amended: verbatim claim now reads 'verbatim except S3.13, S3.15, S3.18, S3.29 and S3.30, condensed in the R60 trim with all registered numbers retained'"
+ ],
+ "not_changed": [
+  "S3.31, S3.9, Figure S4, all negative-control and boundary sections, HKDC1 chain (3.14, Figures 6/7), Table 5, 3.7 Table 6, methods paper and its supplement (Part S1 methods verbatim preserved)",
+  "Cover letter checked: no figure-count or figure-number references, zero changes needed"
+ ],
+ "verification_after_editing": {
+  "main": "Figure 10 residual = 0; 'Figure 9' exactly 3 (renamed caption, score sentence, matrix 9B,C); word-count line 'Figures: 9; Tables: 6.'; 9 drawings in document.xml (1:1 with figures); new Figure 5 media verified in package (4370x2315)",
+  "supplementary": "R45/R46/R47/R48 standalone paragraphs gone (each token now only in merged line); 'Phenotype-domain distribution' paragraph gone; compressed sections confirmed on disk; key retained items spot-checked (first 200 associations x2, S3.31 x1, rs7099650 x2, enterochromaffin x1)",
+  "paragraph_counts": "main text paragraphs 490 -> 489; supplement paragraphs 180 -> 175",
+  "md5_after": {
+   "投稿稿件_Frontiers英文稿_压缩投稿版.docx": "3bda4326b6904d9a43a46e66c03178e2",
+   "投稿稿件_Frontiers英文稿_补充材料.docx": "b8644a66bf3a080f8b1e2065821bfb1c"
+  },
+  "figure_package": {
+   "folder": "/workspace/投稿图片合规版_R60/",
+   "contents": "Figure1.png-Figure9.png + manifest.json",
+   "rule": "manuscript Figure N == word/media/imageN.png, caption-adjacency programmatically verified (9/9 order-matched)",
+   "dpi_fix": "Figure 1 (290dpi) and Figure 2 (251dpi) LANCZOS-resampled to 300dpi and replaced in-document via doc_replace_image; package re-extracted from the saved docx so package == manuscript pixels; all 9 figures now >=300dpi",
+   "note": "old 投稿图片合规版_R38 (12-figure era) superseded; kept for provenance"
+  }
+ },
+ "md5_before": {
+  "投稿稿件_Frontiers英文稿_压缩投稿版.docx": "9ff2b0c4c6afec020b607aaabc8e5c06",
+  "投稿稿件_Frontiers英文稿_补充材料.docx": "51802699a6a006f433dce4092410d30c"
+ },
+ "editor_channel": "editor_sdk (edsdk.py doc_find / doc_find_and_replace / doc_delete_paragraph / doc_replace_image / save_file); no python-docx writes"
+}

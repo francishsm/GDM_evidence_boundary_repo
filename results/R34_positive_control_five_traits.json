@@ -1,0 +1,93 @@
+{
+ "prespecified": "Methods (iii) positive control: concordant-direction enrichment expected at the five companion glycemic-trait GWAS of the discovery cohort",
+ "files": {
+  "GCST90566420": {
+   "label": "FPG (n=56,912)",
+   "n_tested": 39,
+   "concordant": 31,
+   "binom_p": 0.0002940768754342571,
+   "pearson_r": 0.7868482138737751,
+   "n_gws": 15,
+   "n_nominal": 26
+  },
+  "GCST90566421": {
+   "label": "OGTT-0h (n=85,086)",
+   "n_tested": 39,
+   "concordant": 30,
+   "binom_p": 0.0010650196345523,
+   "pearson_r": 0.8204981119158279,
+   "n_gws": 18,
+   "n_nominal": 26
+  },
+  "GCST90566422": {
+   "label": "OGTT-1h (n=85,856)",
+   "n_tested": 39,
+   "concordant": 37,
+   "binom_p": 2.841261448338628e-09,
+   "pearson_r": 0.9494656329589839,
+   "n_gws": 13,
+   "n_nominal": 30
+  },
+  "GCST90566423": {
+   "label": "OGTT-2h (n=84,743)",
+   "n_tested": 39,
+   "concordant": 38,
+   "binom_p": 1.4551915228366852e-10,
+   "pearson_r": 0.9131860339888375,
+   "n_gws": 19,
+   "n_nominal": 29
+  },
+  "GCST90566424": {
+   "label": "HbA1c (n=69,269)",
+   "n_tested": 39,
+   "concordant": 33,
+   "binom_p": 1.429926123819314e-05,
+   "pearson_r": 0.7895085642418962,
+   "n_gws": 7,
+   "n_nominal": 22
+  }
+ },
+ "summary": {},
+ "combined": {
+  "k": 169,
+  "n": 195,
+  "binom_p": 7.06841532282691e-27,
+  "gws_pairs": 72,
+  "nominal_pairs": 133,
+  "traits": {
+   "GCST90566420": "FPG (n=56,912)",
+   "GCST90566421": "OGTT-0h (n=85,086)",
+   "GCST90566422": "OGTT-1h (n=85,856)",
+   "GCST90566423": "OGTT-2h (n=84,743)",
+   "GCST90566424": "HbA1c (n=69,269)"
+  }
+ },
+ "status": "COMPLETE: all five prespecified companion glycemic-trait files downloaded in full, gzip-verified, scanned; prespecified positive-control condition satisfied",
+ "rs10762264_HKDC1_five_trait_profile": {
+  "GCST90566420": {
+   "beta_aligned": -0.0699,
+   "p": 6.873e-12,
+   "concordant": false
+  },
+  "GCST90566421": {
+   "beta_aligned": -0.095,
+   "p": 1.636e-29,
+   "concordant": false
+  },
+  "GCST90566422": {
+   "beta_aligned": 0.0382,
+   "p": 4.895e-06,
+   "concordant": true
+  },
+  "GCST90566423": {
+   "beta_aligned": 0.1425,
+   "p": 2.069e-64,
+   "concordant": true
+  },
+  "GCST90566424": {
+   "beta_aligned": 0.0137,
+   "p": 0.1292,
+   "concordant": true
+  }
+ }
+}
