@@ -1,0 +1,42 @@
+{
+ "round": "R73",
+ "date": "2026-12-25",
+ "scope": "exhaustive web search for required/substitute data to close MVMR-BMI confounding, replication, mediator, and EAS-LD sensitivity gaps",
+ "R73a_major_discovery_liu2026_chinese_pregnancy": {
+  "paper": "Liu S, Zheng H, Gu Y, et al. Genome-wide association analyses of gestational phenotypes identify context-specific genetic effects. Nat Genet 2026-07-27; PMID 42509370",
+  "accession_range": "GCST90837213-GCST90837323 (~110 Chinese-ancestry pregnancy phenotype GWAS)",
+  "license": "CC0",
+  "full_sumstats": "all available at ftp.ebi.ac.uk/pub/databases/gwas/summary_statistics/GCST90837001-GCST90838000/",
+  "significance": "ancestry-matched (Chinese) substitute data for MVMR BMI exposure, birth-weight outcome, and glycaemic mediators; R69 had concluded no new independent Chinese GDM data - this series is the same GDM study already used in fix5 (11/11 lead direction replication), but its OTHER phenotypes are entirely new and unlock the planned strengthening analyses",
+  "selected_studies": {
+   "GCST90837243": "Gestational diabetes mellitus: 11,670 cases / 65,896 controls (n=77,566); already used in fix5_independent_china_results.json -> NOT a new GDM replication",
+   "GCST90837223": "Birth weight: n=77,084 Chinese -> MVMR outcome (EAS-matched)",
+   "GCST90837224": "Body mass index in pregnancy: n=106,875 Chinese -> MVMR exposure 2 (BMI proxy)",
+   "GCST90837241": "Fasting plasma glucose in pregnancy: n=56,665 -> glycaemic mediator",
+   "GCST90837246": "Glycated hemoglobin in pregnancy: n=66,799 -> glycaemic mediator",
+   "GCST90837279": "OGTT 1h in pregnancy: n=82,645 (identified, not downloaded)",
+   "GCST90837280": "OGTT 2h in pregnancy: n=83,399 (identified, not downloaded)",
+   "GCST90837281": "OGTT 0h in pregnancy: n=82,302 (identified, not downloaded)",
+   "GCST90837222": "Birth length: n=71,816 (identified)",
+   "GCST90837230": "Gestational day of delivery: n=76,047 (identified)"
+  }
+ },
+ "R73b_egg_bw5": {
+  "url": "https://egg-consortium.org/BW5/Maternal_Effect_European_meta_NG2019.txt.gz",
+  "size_bytes": 370848708,
+  "gate": "none (direct S3 download)",
+  "status": "downloaded & gzip -t OK",
+  "lead_hits": "10/11 (PAX4 rs2233580 NOT_FOUND, consistent with R16 Warrington fetal-effect lookup)"
+ },
+ "R73c_decode_nudt5_and_mothers": {
+  "status": "user downloaded to local PC at 4.3 MB/s (browser bypasses mod_qos per-IP throttle); local script run_local_prep.py delivered to user to extract chr10 region + 11 lead rows without transferring raw GWAS files"
+ },
+ "R73d_dingo_fetal": {
+  "status": "no new public source found; GenDiP paper confirms fetal GWAS never publicly deposited; UQ:ed470a2 DUA-restricted; GenDiP follow-up email draft (with DINGO DUA request) ready for 2027-01-01 send"
+ },
+ "R73e_east_asian_pqtl_alternatives": {
+  "BBJ_proteome": "3,050 participants released 2025-06 via NBDC controlled access (hum0014 / hum0197) - not open; would require DAC application",
+  "JECS_2026": "80,639 Japanese children, 1,255 traits GWAS (Nature 2026, DOI 10.1038/s41586-026-11450-2), publicly available - potential EAS birthweight/childhood proxy for future work",
+  "conclusion": "no open EAS pQTL GWAS comparable to UKB-PPP/deCODE found; UKB-PPP Synapse remains access-gated (R64 boundary intact)"
+ }
+}

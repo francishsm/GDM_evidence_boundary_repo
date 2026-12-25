@@ -1,0 +1,32 @@
+{
+ "round": "R68",
+ "date": "2026-12-25",
+ "scope": "user-ordered synchronous execution of all outstanding strengthening and vulnerability fixes",
+ "R68a_manuscript_data_availability": {
+  "change": "Code availability section: 'will be deposited in a public repository (Zenodo/GitHub) with a permanent DOI at submission; to respect anonymous review the link is supplied after acceptance' -> 'are publicly archived with a permanent DOI (Zenodo doi: 10.5281/zenodo.25612117, versioned record; v4 = 10.5281/zenodo.25619502) and mirrored at github.com/francishsm/GDM_evidence_boundary_repo (code MIT, derived result files CC BY 4.0)'",
+  "protocol": "byte backup /workspace/存档_R68主稿数据声明修改前_20261225_1152/ (main md5_before 0a2cf8da341ce6bd2453a83c1b5e19f1, supplement 60a2d2e4e91411a56cfca2176765f6ef) -> edsdk open->doc_find_and_replace expect_count=1->save->close->re-extract verify (old string absent, new string present, reproduction cross-ref sentence intact)",
+  "main_md5_after": "7ac21c2f3b355fa4388a01d94f15f64c",
+  "note": "Frontiers is single-blind so direct DOI citation is appropriate; supplement untouched"
+ },
+ "R68b_github_mirror": {
+  "repo": "https://github.com/francishsm/GDM_evidence_boundary_repo (public)",
+  "pushed": "346 files, commit aa4dc46; 865MB raw GWAS source (scripts/GCST90861010.tsv.gz + .parts) excluded via .gitignore per R63 curation rule",
+  "token": "user-provided ghp_ token (scopes repo,workflow,write:packages) used for create+push then scrubbed from remote URL and temp files; user advised to revoke all three tokens (2 zenodo + 1 github)"
+ },
+ "R68c_gwas_catalog_recheck": {
+  "date": "2026-12-25",
+  "result": "no new independent Chinese GDM GWAS beyond Liu2026 GCST90837243 (PMID 42509370, already downgraded as same-NIPT-framework) and GenDiP GCST90841456; manuscript Limitations residual gap statement remains valid as of 2026-12-25"
+ },
+ "R68d_nudt5_decode_download": {
+  "url": "download.decode.is/s3/download?token=<user-folder-uuid>&file=17761_2_NUDT5_NUDT5.txt.gz",
+  "size": "953,206,832 bytes; server ignores HTTP Range (no resume), ~28KB/s -> long single-connection background download running, ETA ~10h",
+  "plan_on_completion": "gzip -t -> column/build inspection -> NUDT5 region extraction (gwas_regions/NUDT5.tsv = discovery GDM side) -> allele alignment -> coloc.abf P-value mode + sign concordance -> register R69; IF significant: supplement S3.18/S3.13 boundary upgrade via editor channel with backup",
+  "boundary_note": "R64b NUDT5 CS-restricted-coloc inflation trap is avoided: full genome-wide deCODE stats allow proper region-level credible sets"
+ },
+ "remaining_open": [
+  "Zenodo <-> GitHub release integration: web-UI only (zenodo.org -> Applications -> GitHub -> authorize, then repo tag release auto-versions); user 2-minute action",
+  "GenDiP SAS/HIS/AFR follow-up email to Gunn-Helen Moen if no reply by ~2027-01-01",
+  "Juliusdottir 2021 parental-origin birth weight files (R16 upgrade candidate) - also form-gated large downloads, await prioritization",
+  "DINGO fetal regional coloc upgrade (R16 -> regional level) - data public at 10.48610/ed470a2"
+ ]
+}

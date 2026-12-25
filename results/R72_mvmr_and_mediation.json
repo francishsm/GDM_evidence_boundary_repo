@@ -1,0 +1,115 @@
+{
+ "round": "R72",
+ "title": "Liu 2026 Chinese pregnancy GWAS lead extraction, MVMR-BMI confounding control, and glycaemic mediation directionality",
+ "data_integrity": {
+  "files": 5,
+  "all_md5_OK": true,
+  "sizes": {
+   "GCST90837223_BW": 152388974,
+   "GCST90837224_BMI": 152169654,
+   "GCST90837241_FPG": 152987517,
+   "GCST90837243_GDM": 156729941,
+   "GCST90837246_HbA1c": 152483087
+  },
+  "note": "md5sum.txt contains 3 entries (tsv.gz, -meta.yaml, md5sum.txt); must match by filename, not first line"
+ },
+ "allele_alignment_fix": "CRITICAL: gwas_regions/*.tsv beta is in REF-allele direction, whereas R16/R16b/manuscript use R12 discovery EA as the unified effect-allele baseline. r72_lead_extract.py was corrected to align all sources onto R12 discovery EA; initial run had all 11 Liu GDM leads spuriously reversed (rho=-0.982), corrected to rho=+0.982 (11/11 same direction), consistent with existing fix5 independent replication.",
+ "lead_hits": {
+  "liu2026_GDM": "11/11",
+  "liu2026_BW": "11/11",
+  "liu2026_BMI_in_pregnancy": "11/11",
+  "liu2026_FPG": "11/11",
+  "liu2026_HbA1c": "11/11",
+  "egg_maternal_BW": "10/11 (PAX4 absent)"
+ },
+ "directionality_vs_discovery": {
+  "liu2026_GDM": {
+   "n": 11,
+   "n_same_disc": 11,
+   "n_nominal": 11,
+   "spearman_rho": 0.9818,
+   "spearman_p": 8.403066433955256e-08
+  },
+  "liu2026_FPG": {
+   "n": 11,
+   "n_same_disc": 9,
+   "n_nominal": 9,
+   "spearman_rho": 0.8091,
+   "spearman_p": 0.002558580199713917
+  },
+  "liu2026_HbA1c": {
+   "n": 11,
+   "n_same_disc": 11,
+   "n_nominal": 9,
+   "spearman_rho": 0.9,
+   "spearman_p": 0.00015997142806871366
+  },
+  "liu2026_BW": {
+   "n": 11,
+   "n_same_disc": 7,
+   "n_nominal": 3,
+   "spearman_rho": 0.4909,
+   "spearman_p": 0.12520440713849548
+  },
+  "liu2026_BMI_in_pregnancy": {
+   "n": 11,
+   "n_same_disc": 4,
+   "n_nominal": 4,
+   "spearman_rho": -0.0818,
+   "spearman_p": 0.8109903943000459
+  },
+  "egg_maternal_BW": {
+   "n": 10,
+   "n_same_disc": 9,
+   "n_nominal": 6,
+   "spearman_rho": 0.9515,
+   "spearman_p": 2.279854920641689e-05
+  }
+ },
+ "MVMR": {
+  "design": "Exposure1 = discovery GDM log-OR (11 leads, R12 EA); Exposure2 = Liu 2026 pregnancy BMI (GCST90837224, n=106875); Outcome A = EGG Warrington maternal-effect BW (EUR, fully independent), Outcome B = Liu 2026 Chinese BW (n=77084, shares cohort with BMI exposure -> caveat)",
+  "A_egg_maternal": {
+   "label": "A: EGG maternal BW (EUR, independent)",
+   "n": 10,
+   "mvmr_beta_GDM": 0.0695565653003491,
+   "mvmr_se_GDM": 0.00828027624489838,
+   "mvmr_p_GDM": 3.06771731756708e-05,
+   "mvmr_beta_BMI": -0.396402902750063,
+   "mvmr_se_BMI": 0.164932644349544,
+   "mvmr_p_BMI": 0.0429467111371809,
+   "Q": 9.08478532710893,
+   "Q_df": 8,
+   "Q_p": 0.335194165544601,
+   "cond_F_GDM": 11.9558076339846,
+   "cond_F_BMI": 3.03851693291494,
+   "uvmr_beta_GDM": 0.0751007805213799,
+   "uvmr_se_GDM": 0.00746258438717268,
+   "uvmr_p_GDM": 7.99831925107947e-24
+  },
+  "B_liu_BW": {
+   "label": "B: Liu Chinese BW (EAS, BMI-overlap caveat)",
+   "n": 11,
+   "mvmr_beta_GDM": 0.0205686536011465,
+   "mvmr_se_GDM": 0.0251311753971578,
+   "mvmr_p_GDM": 0.43423389217874,
+   "mvmr_beta_BMI": -0.37681629440067,
+   "mvmr_se_BMI": 0.401264660345176,
+   "mvmr_p_BMI": 0.372211009056671,
+   "Q": 39.935330019959,
+   "Q_df": 9,
+   "Q_p": 7.80627891405761e-06,
+   "cond_F_GDM": 87.4194676379413,
+   "cond_F_BMI": 4.21290156637586,
+   "uvmr_beta_GDM": 0.0261436793785268,
+   "uvmr_se_GDM": 0.0115927464806451,
+   "uvmr_p_GDM": 0.0241223067889508
+  },
+  "interpretation": "In the independent European maternal-effect BW outcome, the direct GDM genetic effect survives conditioning on pregnancy BMI (beta=+0.0696, SE=0.0083, p=3.07e-5; UVMR +0.0751; Q_p=0.335 no heterogeneity), supporting that GDM lead effects on offspring BW are not solely explained by maternal BMI/adiposity. CAVEAT: conditional F for BMI is 3.04 (<10, weak instrument), so the BMI coefficient itself is unreliable; this is a positive robustness check for GDM direct effect, not a definitive BMI-null proof. In the ancestry-matched Chinese BW outcome with BMI-cohort overlap, the direct GDM effect is attenuated and non-significant (p=0.434) with strong heterogeneity (Q_p=7.8e-6).",
+  "glycaemic_mediation": "9/11 leads direction-concordant with FPG (rho=+0.809, p=0.0026) and 11/11 with HbA1c (rho=+0.900, p=1.6e-4), while pregnancy BMI shows near-zero directional correlation (rho=-0.082, p=0.811) - favours a glycaemic over an adiposity-mediated pathway at these leads."
+ },
+ "files": [
+  "results/r72_lead_lookup.csv",
+  "results/r72_mvmr_results.json",
+  "results/r72_mediator_directionality.json"
+ ]
+}

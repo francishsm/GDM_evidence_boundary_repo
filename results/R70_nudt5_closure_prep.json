@@ -1,0 +1,37 @@
+{
+ "round": "R70",
+ "date": "2026-12-25",
+ "scope": "user-ordered completion of remaining executable strengthening items with rigor verification; NUDT5 closure pipeline made execution-ready, GenDiP follow-up + DINGO DUA email drafted",
+ "R70a_manuscript_reverify": {
+  "check": "independent re-extraction of word/document.xml: old string 'will be deposited in a public repository' ABSENT, new string present with full context (Zenodo concept DOI 25612117, v4 25619502, GitHub mirror, dual licence, reproduction cross-ref sentence intact)",
+  "main_md5": "7ac21c2f3b355fa4388a01d94f15f64c (matches R68 registration exactly)"
+ },
+ "R70b_nudt5_pipeline_readiness": {
+  "assets_verified": [
+   "discovery region gwas_regions/NUDT5.tsv (1171 variants, chr10, n=79869)",
+   "LD matrix orthocoloc/ld_NUDT5.csv (1000G phase3, same convention as r64c SuSiE)",
+   "aligned2_NUDT5.tsv eQTL-side format with flip/ambiguous_pal columns"
+  ],
+  "conventions_locked": "coloc.abf p1=1e-4 p2=1e-4 p12=1e-5; ds1 type=cc N=79869 s=12024/79869 (identical to r64c_susie_fix.R); palindrome SNPs MAF 0.42-0.58 excluded; allele alignment flip code replicated from r64c_refetch.py",
+  "prep_script": "r70_prep.py (artifact): gzip magic verify -> adaptive header detection -> region extraction (discovery bounds +/-100kb) -> rsid join with allele alignment -> ambiguous palindrome exclusion -> LD overlap filter -> r70_nudt5_decode_aligned.tsv + sign concordance + min-p signal-presence check (rigor guard against running coloc on no-signal data, per R64 GLIS3 lesson)",
+  "download_status": "single-connection http1.1 with 45s stall-abort retry loop restarted 13:47 from 0MB; server ignores Range so no resume; historical rate 6-28KB/s",
+  "download_status_detail": {
+   "observed": "after 4 close-together attempts connections cut at 300-600KB within 20-60s (genuine gzip stream, not error page) - mod_qos connection-churn penalty from today's intensive probing, self-inflicted",
+   "mitigation": "backoff strategy: attempts spaced 20 min (80 attempts ~= 24h coverage), single connection, stall-abort 45s, max 12h per attempt",
+   "honest_estimate": "if penalty decays, single-attempt 953MB at historical 6-28KB/s = 9.5-44h; one sustained connection must survive end-to-end (no Range/resume); if multiple nights fail, fallback = user-side PC browser download (~9.5h) or defer NUDT5 closure to a longer window",
+   "rigor_note": "coloc will only be executed after min-p signal-presence check on BOTH sides (R64 GLIS3 pseudo-CS lesson encoded in prep script)"
+  }
+ },
+ "R70c_gendip_followup_email": {
+  "deliverable": "/workspace/GenDiP跟进邮件草稿_含DINGO追加请求_20261225.md",
+  "content": "EN follow-up body replying in-thread to data@library.uq.edu.au (Caroline Brito Nunes): (1) reminder of SAS/HIS/AFR request of 2026-12-25; (2) NEW request for DINGO analysis results UQ:ed470a2 incl. conditional maternal/fetal EUR effects under same terms - explicitly acknowledging per their Data availability that fetal sumstats were never publicly deposited (prevents 'see our statement' stall); (3) summary-level-only commitment, DUA readiness, result tables offered back; CN usage notes: send ~2027-01-01, escalate to Gunn-Helen Moen ~2027-01-08, or dual-channel eSpace Access form"
+ },
+ "R70d_closed_or_waiting": {
+  "manuscript_data_availability": "DONE (R68a, reverified)",
+  "github_release": "DONE (v1.0.0, R69 addendum)",
+  "zenodo_github_autoarchive": "deferred convenience (integration list-sync issue documented)",
+  "gwas_catalog_recheck": "current as of 2026-12-25 (R68c), next due ~2027-01-25",
+  "juliusdottir_download": "awaiting user form link (mothers file priority)",
+  "nudt5_coloc_execution": "auto-runs on download completion, then R71 registers results and S3.18/S3.13 updated only if evidence warrants"
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "round": "R69",
+ "date": "2026-12-25",
+ "scope": "user-ordered accelerated download of Juliusdottir parental-origin birth weight (R16 upgrade) and DINGO fetal regional coloc upgrade; source scouting and bandwidth characterization",
+ "R69a_decode_bandwidth": {
+  "finding": "download.decode.is (Apache mod_qos) throttles ~28KB/s per connection; aggregate caps ~42KB/s at 4 connections and DROPS to 27KB/s at 8 connections; no HTTP Range support (200 not 206) so no multi-chunking; long download died with curl 92 (HTTP/2 stream error) under concurrency contention",
+  "decision": "single connection --http1.1 with auto-retry loop is the optimal stable strategy; NUDT5 (953MB) restarted, ETA ~9.5h, sequential queue for subsequent decode.is files",
+  "sandbox_baseline": "~268KB/s from GitHub CDN, confirming decode.is server-side per-IP throttle is the bottleneck, not sandbox bandwidth"
+ },
+ "R69b_juliusdottir_birthweight": {
+  "files": [
+   "Birthweight2021.gz (620MB)",
+   "Birthweight_offspring_mothers2021.gz (610MB, maternal genetic effects on offspring BW = core for maternal-vs-fetal directionality)",
+   "Birthweight_offspring_fathers2021.gz (620MB, paternal-origin contrast)"
+  ],
+  "gate": "form-gated per dataset (form/2021/ URLs serve SPA form); user to fill form and provide tokened /s3/download links as done for NUDT5",
+  "priority": "mothers first, fathers optional (paternal-origin contrast secondary for this manuscript)",
+  "eta_at_28KBps": "~6.2h per file, serialized after NUDT5"
+ },
+ "R69c_dingo_fetal_availability": {
+  "critical_finding": "GenDiP paper (PMC13226718) Data availability states verbatim: fetal GWAS summary statistics have NOT been publicly deposited (small n, privacy); only DINGO analysis results (incl. fetal EUR GWAS effects) are in UQ eSpace deposit UQ:ed470a2, which is RESTRICTED ACCESS subject to DUA; GWAS Catalog v2 API query of all 19 Brito Nunes studies (PMID 42225636) returned zero fetal/offspring traits",
+  "consequence": "public regional-level fetal coloc is NOT executable without DUA; R16 fetal regional upgrade must be requested from GenDiP corresponding author - recommend appending DINGO UQ:ed470a2 DUA request to the pending SAS/HIS/AFR email thread (same contact data@library.uq.edu.au / Caroline Brito Nunes) instead of separate request",
+  "espace_access_note": "espace.library.uq.edu.au serves bot challenge (202/403) to non-browser clients; even public-looking deposits route through UQ RDM with JS gate, so browser-session download by user may be needed for any public UQ files"
+ },
+ "R69d_zenodo_github_integration": {
+  "user_screenshot": "Zenodo Applications->GitHub page, integration authorized, identityexcess repo enabled with DOI 10.5281/zenodo.24497247; GDM_evidence_boundary_repo not yet enabled",
+  "remaining_user_steps": "Sync now -> scroll Repositories -> toggle GDM_evidence_boundary_repo ON -> then a GitHub release auto-creates a Zenodo software record",
+  "github_token_status": "ghp_ token still valid (repo API 200); release tag can be created by agent once repo toggled; revoke advised after",
+  "outcome": {
+   "github_release": "v1.0.0 created 2026-12-25 via API (tag on main, release notes with Zenodo concept DOI + licence split), https://github.com/francishsm/GDM_evidence_boundary_repo/releases/tag/v1.0.0",
+   "zenodo_autoarchive": "Zenodo GitHub integration Repositories list stayed empty despite OAuth app permissions covering public repos (Never used, sync produced no listing) - deferred as convenience feature; fallback = manual Zenodo deposit v4 already carries GitHub related identifier; if list populates later, enable repo then edit+resave the release to trigger archive",
+   "pragmatic_note": "versioned code release achieved without integration; DOI citation can rely on Zenodo 25612117/25619502"
+  }
+ }
+}

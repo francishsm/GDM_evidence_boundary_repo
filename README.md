@@ -186,3 +186,59 @@ Corresponding author: Songming He, Renmin Hospital of Wuhan University.
 - `R65_gendip_request_and_zenodo_version.json` R65 (2026-12-25) final high-value actions: (a) GenDiP SAS/HIS/AFR data-request email drafted (/workspace/GenDiP数据申请邮件草稿_20261225.md) targeting UQ eSpace UQ:2e6c470 contact channel data@library.uq.edu.au (named contact Caroline Brito Nunes; leads Gunn-Helen Moen, David Evans) — requesting SAS/HIS/AFR maternal GDM + glycaemic-trait sumstats to extend the S3.11 five-ancestry heterogeneity check to all ancestries, quantify beta/EAF divergence power bounds (S3.12), and run regional coloc vs the Chinese discovery cohort where n permits; summary-level only, DUA on request, full-citation acknowledgement, results offered back; (b) Zenodo new-version procedure registered: after user publishes draft 25612118 (7 zips, ~824KB), New version -> append R63/R64 JSONs + r64c csv/tsv + aligned2_*.tsv + r64c_refetch.py/r64c_susie_fix.R + updated supplement docx + refreshed README -> changelog -> version DOI auto-assigned; web UI requires no token, scoped token to be revoked post-publish.
 - `R66_zenodo_v2_upload.json` R66 (2026-12-25) Zenodo v2 published via API with user-authorized still-valid token: version DOI 10.5281/zenodo.25613480 (concept DOI 25612117 unchanged), 18 files = v1 seven (zips checksum-verified) + audit_registry_R63_R65.zip + r64c coloc-fix outputs + aligned2_* allele-aligned eQTL tables + r64c scripts + README_v2.md (refreshed to R65 state); title/description corrected R11-R62/R11-R64 -> R11-R65; license cc-by-4.0 re-verified after initial publish dropped rights (post-publish metadata edit used); all upload md5s verified; legacy /api/deposits confirmed removed, InvenioRDM flow + poisoned-file-key trap documented. Token-holding temp files deleted from sandbox; token to be revoked by user.
 - `R67_v3_lic_fix_in_progress.json` R67 (2026-12-25) advisory round: audit confirmed LICENSE.md/DATA_LICENSE.md absent from Zenodo deposit despite description promise, and manuscript Data availability still 'will be deposited' wording; Zenodo v3 (25618128) created adding the two licence files + README.md (R65/R66 state) + related-identifier to preregistration 10.5281/zenodo.23938291 (relation_type requires OBJECT {id:references} format); first publish released only 3 files (InvenioRDM versions do not inherit files) -> 17-file backfill blocked by concurrent-writer bucket lock, long-poll in progress, final target 20 files then republish; deCODE summarydata verified PUBLIC for per-protein pQTL stats (Ferkingstad 2021 SomaScan 4,907 proteins, form-gated no-DUA) -> R64b NUDT5 boundary closable, user asked to fill the download form; Juliusdottir 2021 parental-origin birth weight files flagged for R16 upgrade; GitHub mirror and manuscript wording await user decision.
+- `R67_v3_lic_fix_in_progress.json` (v2 addendum) FINAL: v3 bucket lock persisted >90min -> Plan B: v4 = 10.5281/zenodo.25619502 published as latest version with the COMPLETE 20-file set (licence package + all registry zips + r64c outputs + aligned2 tables + README), title R11-R67, related-identifiers to preregistration DOI and the new public GitHub mirror https://github.com/francishsm/GDM_evidence_boundary_repo (346 files, raw 865MB GWAS source excluded via .gitignore, commit aa4dc46). v3 remains a 3-file intermediate, explained in v4 changelog. All tokens (2 Zenodo + 1 GitHub) advised revoked by user.
+- `R68_sync_execution.json` R68 (2026-12-25) synchronous execution of all outstanding fixes: (a) main manuscript Code availability rewritten from 'will be deposited / anonymous-review link after acceptance' to direct citation of Zenodo concept DOI 25612117 (v4 25619502) + GitHub mirror + dual-licence note (backup 存档_R68主稿数据声明修改前_20261225_1152/, edsdk channel, old string verified absent, main md5 7ac21c2f3b355fa4388a01d94f15f64c); (b) GitHub mirror pushed (public, 346 files, commit aa4dc46, 865MB raw source excluded); (c) GWAS Catalog recheck 2026-12-25: no new independent Chinese GDM data, Limitations gap statement still valid; (d) deCODE NUDT5 953MB genome-wide pQTL download running (no Range support, ~10h ETA) -> R69 will close the R64b NUDT5 protein-layer boundary via region-level coloc with proper credible sets; open items: Zenodo-GitHub web integration, GenDiP follow-up ~2027-01-01, Juliusdottir R16 upgrade, DINGO fetal regional coloc.
+- `R69_upgrade_data_scouting.json` R69 (2026-12-25) accelerated-download scouting: decode.is mod_qos throttle characterized (~28KB/s single, aggregate caps ~42KB/s at 4 conn, 27KB/s at 8; no Range) -> NUDT5 restarted single-connection http1.1 with retry loop (ETA ~9.5h); Juliusdottir birth-weight files identified (mothers 610MB core / fathers 620MB optional, form-gated, queued after NUDT5); CRITICAL: GenDiP paper states fetal GWAS sumstats never publicly deposited - DINGO results at UQ:ed470a2 are restricted-access DUA only, GWAS Catalog has zero fetal studies among the 19 Brito Nunes studies -> fetal regional coloc (R16 upgrade) requires DUA, recommend appending to the pending GenDiP SAS/HIS/AFR email thread; Zenodo GitHub integration toggling steps registered (user screenshot).
+- `R69_upgrade_data_scouting.json` (addendum) GitHub release v1.0.0 created (2026-12-25, tag on main, notes cite Zenodo concept DOI + licence split); Zenodo GitHub integration repo-list sync stayed empty despite valid OAuth permissions - deferred as convenience; versioned release complete without it.
+- `R70_nudt5_closure_prep.json` R70 (2026-12-25) completion round: manuscript rewrite independently reverified (md5 match); NUDT5 closure pipeline execution-ready (prep script with adaptive deCODE header detection, r64c-identical coloc conventions, palindrome exclusion, min-p signal guard per R64 lesson; download restarted with 45s stall-abort); GenDiP follow-up email with DINGO UQ:ed470a2 DUA request drafted (acknowledges fetal sumstats never publicly deposited to avoid stall); GWAS Catalog recheck current 2026-12-25.
+- `R71_nudt5_closure_and_R16b.json` R71 (2026-12-25) local-derived-file closure: user ran run_local_prep.py locally on deCODE full files (NUDT5 953,206,832 B md5 010d94ea... PASS; mothers 627,675,247 B md5 63bfb858... PASS) and delivered 3 small derived files; R71 NUDT5 deCODE full-region pQTL (537 variants, N=35378, min-p 7.14e-19) x discovery GDM -> PP.H4=0.035 (H3=0.504, distinct peaks), NEGATIVE closure of S3.18 protein-layer boundary and empirical confirmation of R64 subset-inflation warning (manuscript's NUDT5 0.931 is eQTLGen transcript-layer, unaffected); R16b deCODE mothers 9/11 matched, 7/9 same direction, 4/4 nominal hits same direction (p=6.43e-4), EGG maternal cross-check rho=+0.952 -> maternal-genotype direction contrasts with R16 fetal (1/10, rho=-0.794).
+- `R73_data_scouting.json` R73 (2026-12-25) exhaustive web/data scouting: MAJOR discovery Liu S 2026 Nat Genet Chinese gestational-phenotype GWAS series (GCST90837213-323, ~110 traits, CC0, full SSF on EBI FTP) -> ancestry-matched substitutes unlocking MVMR-BMI (224, n=106875), EAS birthweight outcome (223, n=77084), glycaemic mediators FPG (241)/HbA1c (246); GDM (243) is the same study already used in fix5 (NOT new replication); EGG maternal-effect BW5 downloaded + gzip OK (10/11 leads); deCODE NUDT5+mothers closed locally via run_local_prep.py; DINGO fetal still DUA-restricted; BBJ proteome controlled-access, JECS 2026 Japanese childhood GWAS identified for future work.
+- `R72_mvmr_and_mediation.json` R72 (2026-12-25) Liu 2026 five Chinese pregnancy GWAS (BW/BMI/FPG/GDM/HbA1c, all md5 OK) lead extraction + MVMR-BMI + glycaemic mediation: CRITICAL allele-fix aligned all sources to R12 discovery EA (gwas_regions beta was REF-direction; initial all-11 reversal corrected to 11/11 same direction, rho=+0.982). MVMR independent EGG maternal BW: direct GDM beta=+0.0696 p=3.07e-5 survives BMI conditioning (BMI cond F=3.04 weak instrument caveat); Chinese BW: attenuated p=0.434 (Q_p=7.8e-6). Mediation: FPG 9/11 (rho=0.809), HbA1c 11/11 (rho=0.900) vs BMI near-zero (rho=-0.082) -> glycaemic over adiposity pathway.
+
+## 7. R71–R73 post-submission strengthening (scripts and honest boundaries)
+
+All R71–R73 scripts and derived tables are included here so every number in
+`R71_nudt5_closure_and_R16b.json`, `R16b_mothers_directionality.json`,
+`R72_mvmr_and_mediation.json` and `R73_data_scouting.json` is reproducible.
+Raw deCODE and Liu 2026 GWAS files are **not** redistributed (public / DUA-gated
+sources); only derived small tables are deposited.
+
+| Analysis | Script(s) in `scripts/` | Key result file(s) in `results/` |
+|---|---|---|
+| Local-only extraction from the two deCODE full GWAS files (no raw upload) | `run_local_prep.py` | `r71_nudt5_decode_coloc.csv`, `R71_nudt5_closure_and_R16b.json` |
+| R71 deCODE NUDT5 full-region pQTL × discovery GDM coloc | `r71_nudt5_decode.py` | `r71_nudt5_decode_coloc.csv`, `aligned4_NUDT5.tsv` |
+| R16b deCODE maternal-effect birthweight directionality | `R16b_mothers.py` | `R16b_mothers_directionality.json` |
+| R72 Liu 2026 lead extraction (R12 discovery effect-allele baseline) | `r72_lead_extract.py` | `r72_lead_lookup.csv`, `r72_lead_meta.json`, `r72_mediator_directionality.json` |
+| R72 MVMR-BMI (EGG maternal + Chinese BW outcomes) | `r72_mvmr.R` | `r72_mvmr_results.json`, `R72_mvmr_and_mediation.json` |
+| R72 robustness: coloc p12 grid, power bounds, SuSiE refine, CHB-LD check | `r72_prior_sensitivity.R`, `r72_power_bounds.R`, `r72_susie_refine.R`, `r72_chb_coloc.R`, `build_ld_chb.py` | `r72_prior_sensitivity.csv`, `r72_prior_stability.csv`, `r72_power_bounds_raw.csv`, `r72_power_bounds_summary.csv`, `r72_susie_refine_results.csv`, `r72_susie_refine_agg.csv`, `r72_chb_coloc.csv` |
+
+Explicit boundaries (do not over-read these results):
+
+1. **R71 is a protein-layer NEGATIVE closure**, not a refutation of the
+   manuscript's NUDT5 result: deCODE full-region pQTL (537 deduplicated
+   variants, N=35,378) × discovery GDM gives PP.H4=0.035 (H3=0.504, distinct
+   pQTL and GDM peaks), empirically confirming the R64 warning that
+   UKB-PPP credible-set-restricted coloc inflates H4. The manuscript's
+   NUDT5 PP.H4=0.931 is an **eQTLGen whole-blood eQTL × GWAS Catalog GDM**
+   transcript-layer result and is unaffected.
+2. **R16b is descriptive directional concordance**, not causal inference:
+   7/9 matched leads same direction, 4/4 nominally significant leads same
+   direction (binomial P=6.43e-4), EGG maternal cross-check rho=+0.952;
+   contrasts with R16 fetal-effect (1/10, rho=-0.794).
+3. **R72 MVMR has a weak-instrument caveat**: conditional F for pregnancy BMI
+   is 3.04 (<10), so the BMI coefficient itself is unreliable; the surviving
+   direct GDM effect on independent EGG maternal BW (beta=+0.0696,
+   SE=0.0083, P=3.07e-5; Q_p=0.335) is a robustness check, whereas the
+   ancestry-matched Chinese BW outcome is attenuated (P=0.434, Q_p=7.8e-6)
+   and shares a cohort with the BMI exposure.
+4. **Coloc prior sensitivity**: with a 27-point p1/p2/p12 grid, MYO5C (17/27),
+   NUDT5 (15/27) and GLIS3 (1/27) can exceed PP.H4>0.8 under relaxed p12;
+   CDKAL1 (0/27) and KCNJ11 (0/27) are decision-stable. 80% power requires a
+   shared effect of at least OR 1.08 per allele (MYO5C 1.11).
+5. **CHB-LD check is a methodological clarification, not an ancestry-LD
+   test**: `coloc.abf` in P-value mode does not use an LD matrix at all, so
+   CHB-derived and global-LD-derived 186-SNP panels necessarily give identical
+   PP.H4=0.9313. Genuine LD-dependent analysis is `susie_rss` (R64c); the
+   SuSiE refine attempt did not improve convergence, leaving the original
+   P-value-mode coloc specification unchanged.
+

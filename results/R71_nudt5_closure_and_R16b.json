@@ -1,0 +1,116 @@
+{
+ "round": "R71",
+ "title": "deCODE NUDT5 full-region pQTL x discovery GDM coloc + R16b maternal directionality upgrade",
+ "local_inputs": {
+  "NUDT5_region_extract.tsv": {
+   "size_bytes": 2814811,
+   "md5": "bbf6421523048630d30f05610578db44",
+   "variants": 25429,
+   "window": "chr10:11,165,328-13,196,127 (GRCh38, gene +/-1Mb)"
+  },
+  "mothers_lead_lookup.tsv": {
+   "size_bytes": 971,
+   "md5": "39fee2d8504de4fc811763842011f1fd",
+   "leads_matched": "9/11",
+   "leads_unmatched": [
+    "rs2233580 (PAX4)",
+    "rs1493336329 (MYO5C; note lead_variants.txt spelled 10-digit rs1493336329 vs R12 rs149336329)"
+   ]
+  },
+  "local_verify_report.txt": {
+   "source_raw_eqtl": {
+    "file": "17761_2_NUDT5_NUDT5.txt.gz",
+    "size_bytes": 953206832,
+    "md5": "010d94ea68d333758348ad2c5f166cc0",
+    "gzip": "PASS"
+   },
+   "source_raw_mothers": {
+    "file": "Birthweight_offspring_mothers2021.gz",
+    "size_bytes": 627675247,
+    "md5": "63bfb858b3e3be21e22653342d914aad",
+    "gzip": "PASS"
+   }
+  }
+ },
+ "R71_nudt5_decode_coloc": {
+  "pqtL_source": "deCODE Ferkingstad 2021 full public summary stats, 17761_2_NUDT5_NUDT5.txt.gz (N=35378, Olink/SomaScan NUDT5)",
+  "discovery_region": "chr10:12,060,867-12,460,467 (discovery +/-100kb), 1171 discovery variants",
+  "aligned_variants": 544,
+  "unique_after_dedup": 537,
+  "palindromes_excluded": 26,
+  "min_p_discovery": 2.274e-06,
+  "min_p_decode_pqtl": 7.137e-19,
+  "signal_presence_check": "PASS (both traits have real regional signals; not GLIS3-type artifact)",
+  "coloc_abf": {
+   "p1": 0.0001,
+   "p2": 0.0001,
+   "p12": 1e-05,
+   "N_gwas": 79869,
+   "s": 0.15054651992637944,
+   "N_pqtl": 35378,
+   "PP.H0": 2.09e-13,
+   "PP.H1": 2.284e-13,
+   "PP.H2": 0.4612,
+   "PP.H3": 0.5037,
+   "PP.H4": 0.035
+  },
+  "prior_sensitivity": {
+   "p12=1e-6": {
+    "H3": 0.5201,
+    "H4": 0.0036
+   },
+   "p12=1e-5": {
+    "H3": 0.5037,
+    "H4": 0.035
+   },
+   "p12=1e-4": {
+    "H3": 0.383,
+    "H4": 0.2662
+   }
+  },
+  "mechanism": "deCODE pQTL peak rs2399786/rs876089/rs1996999 (p~7e-19) vs GDM peak rs4747971/rs10795945 (p~2e-6): distinct causal variants -> H3-dominant, H4 low",
+  "interpretation": "NEGATIVE closure of the S3.18 protein-layer boundary: first public full-region pQTL test for NUDT5 gives PP.H4=0.035 (no shared causal variant at protein layer), empirically confirming the R64 warning that UKB-PPP credible-set-restricted coloc inflates H4. Does NOT overturn the manuscript's NUDT5 H4=0.931, which is eQTLGen whole-blood eQTL x GWAS Catalog GDM (transcript layer), a different molecular layer.",
+  "files": [
+   "results/r71_nudt5_decode_coloc.csv"
+  ]
+ },
+ "R16b_mothers_directionality": {
+  "source": "deCODE Juliusdottir Birthweight_offspring_mothers2021.gz (maternal genotype effect on offspring birthweight), EGG Warrington 2019 maternal-effect as cross-check",
+  "alignment": "exact R16/R12 discovery effect-allele convention",
+  "summary": {
+   "n_total": 11,
+   "n_ok": 9,
+   "n_same_direction": 7,
+   "direction_binom_p": 0.1796875,
+   "n_nominal": 4,
+   "nominal_binom_p": 0.0006425746953124999,
+   "nominal_same_direction": 4,
+   "spearman_rho_mothers": 0.4666666666666666,
+   "spearman_p_mothers": 0.2053863511058121,
+   "egg_mat_n": 10,
+   "egg_mat_spearman_rho": 0.9515151515151514,
+   "egg_mat_spearman_p": 2.279854920641689e-05,
+   "n_paired_mothers_fetal": 9,
+   "wilcoxon_absz_p": 0.07421875,
+   "fetal_n_same_direction": 1,
+   "fetal_spearman_rho": -0.7939393939393938
+  },
+  "key_conclusion": "At 9 matched leads, deCODE maternal-effect direction is concordant with GDM risk-increasing allele in 7/9 (binom p=0.180), and 4/4 nominally significant leads are direction-concordant (nominal_binom_p=6.43e-4); EGG maternal-effect cross-check Spearman rho=+0.952 (p=2.28e-5). This contrasts sharply with R16 fetal-effect (1/10 same direction, rho=-0.794, p=0.0061), supporting a maternal-genotype-driven (intrauterine) rather than fetal-genome-driven direction at GDM leads. Descriptive concordance only, NOT causal inference.",
+  "files": [
+   "results/R16b_mothers_directionality.json"
+  ]
+ },
+ "note": "All raw deCODE GWAS data stayed on user's local machine; only derived small result files were transferred and verified by md5 + gzip integrity.",
+ "R72f_eas_ld_sensitivity_note": {
+  "method": "r72_chb_coloc.R: coloc.abf on NUDT5 with CHB-ancestry LD-derived SNP panel (186 SNPs) vs global 1000G LD-derived panel (186 SNPs)",
+  "result": {
+   "PP4_chb": 0.931283,
+   "PP4_all": 0.931283,
+   "diff": 0.0
+  },
+  "interpretation": "IMPORTANT methodological caveat: coloc.abf P-value mode does NOT use the LD matrix at all (only SNP list, p-values, MAF, N, s). The CHB vs global LD matrices here only define the same 186-SNP credible-set panel, hence PP.H4 is necessarily identical. This is NOT evidence that ancestry-matched LD has no effect; genuine LD-dependent analysis requires susie_rss (already covered by R64c EAS-LD SuSiE work). Logged honestly to avoid overclaiming.",
+  "files": [
+   "results/R73_data_scouting.json"
+  ]
+ }
+}

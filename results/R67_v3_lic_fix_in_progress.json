@@ -19,5 +19,14 @@
   "manuscript Data availability rewrite: single-blind DOI citation vs anonymous-review wording (P0-2)",
   "GitHub mirror execution - needs user GitHub credential/token (P0-3)",
   "deCODE form filling (P1-1 prerequisite)"
- ]
+ ],
+ "R67c_final_outcome": {
+  "v3_lock": "bucket lock persisted >90min despite zero writers; v3 left published with 3 files only (licence package), documented in v4 changelog",
+  "plan_b": "v4 created as fresh version draft 25619502 (new record id = new bucket, lock escaped); ALL 20 files uploaded first-attempt clean with md5 verified",
+  "v4_doi": "10.5281/zenodo.25619502 (latest version; concept DOI 25612117 unchanged)",
+  "v4_content": "LICENSE.md + DATA_LICENSE.md + README.md (R67 state) + 4 v1 audit zips + R63_R65 registry zip + derived/scripts zips + r64c outputs + aligned2_*5 + r64c scripts",
+  "metadata": "title R11-R67; related_identifiers: prereg 10.5281/zenodo.23938291 (references) + GitHub mirror (references, url scheme - isSupplementTo/isSupplementedBy rejected by this Zenodo instance)",
+  "github_mirror": "https://github.com/francishsm/GDM_evidence_boundary_repo (public, 346 files, 865MB raw GWAS download excluded via .gitignore, commit aa4dc46, pushed with user-provided token then scrubbed from remote URL and /tmp; token revoke advised)",
+  "api_lessons": "Zenodo relation enum on this instance rejects isSupplementTo/isSupplementedBy for url scheme; v4 changelog documents v3 3-file incident"
+ }
 }

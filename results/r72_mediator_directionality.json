@@ -1,0 +1,44 @@
+{
+ "liu2026_GDM": {
+  "n": 11,
+  "n_same_disc": 11,
+  "n_nominal": 11,
+  "spearman_rho": 0.9818,
+  "spearman_p": 8.403066433955256e-08
+ },
+ "liu2026_FPG": {
+  "n": 11,
+  "n_same_disc": 9,
+  "n_nominal": 9,
+  "spearman_rho": 0.8091,
+  "spearman_p": 0.002558580199713917
+ },
+ "liu2026_HbA1c": {
+  "n": 11,
+  "n_same_disc": 11,
+  "n_nominal": 9,
+  "spearman_rho": 0.9,
+  "spearman_p": 0.00015997142806871366
+ },
+ "liu2026_BW": {
+  "n": 11,
+  "n_same_disc": 7,
+  "n_nominal": 3,
+  "spearman_rho": 0.4909,
+  "spearman_p": 0.12520440713849548
+ },
+ "liu2026_BMI_in_pregnancy": {
+  "n": 11,
+  "n_same_disc": 4,
+  "n_nominal": 4,
+  "spearman_rho": -0.0818,
+  "spearman_p": 0.8109903943000459
+ },
+ "egg_maternal_BW": {
+  "n": 10,
+  "n_same_disc": 9,
+  "n_nominal": 6,
+  "spearman_rho": 0.9515,
+  "spearman_p": 2.279854920641689e-05
+ }
+}
