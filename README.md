@@ -217,9 +217,13 @@ Explicit boundaries (do not over-read these results):
 1. **R71 is a protein-layer NEGATIVE closure**, not a refutation of the
    manuscript's NUDT5 result: deCODE full-region pQTL (537 deduplicated
    variants, N=35,378) × discovery GDM gives PP.H4=0.035 (H3=0.504, distinct
-   pQTL and GDM peaks), empirically confirming the R64 warning that
-   UKB-PPP credible-set-restricted coloc inflates H4. The manuscript's
-   NUDT5 PP.H4=0.931 is an **eQTLGen whole-blood eQTL × GWAS Catalog GDM**
+   pQTL and GDM peaks). This is CONSISTENT WITH, but does not directly
+   quantify, the R64b methodological warning that credible-set-restricted
+   coloc can inflate H4 (UKB-PPP full regional summaries are Synapse-gated,
+   so that subset-coloc was never run). The directly demonstrated inflation
+   artifact in this project is R64c GLIS3 CS-intersection H4=0.9996 in a
+   region lacking GWAS signal (min P=0.013). The manuscript's NUDT5
+   PP.H4=0.931 is an **eQTLGen whole-blood eQTL × GWAS Catalog GDM**
    transcript-layer result and is unaffected.
 2. **R16b is descriptive directional concordance**, not causal inference:
    7/9 matched leads same direction, 4/4 nominally significant leads same

@@ -69,7 +69,7 @@
    }
   },
   "mechanism": "deCODE pQTL peak rs2399786/rs876089/rs1996999 (p~7e-19) vs GDM peak rs4747971/rs10795945 (p~2e-6): distinct causal variants -> H3-dominant, H4 low",
-  "interpretation": "NEGATIVE closure of the S3.18 protein-layer boundary: first public full-region pQTL test for NUDT5 gives PP.H4=0.035 (no shared causal variant at protein layer), empirically confirming the R64 warning that UKB-PPP credible-set-restricted coloc inflates H4. Does NOT overturn the manuscript's NUDT5 H4=0.931, which is eQTLGen whole-blood eQTL x GWAS Catalog GDM (transcript layer), a different molecular layer.",
+  "interpretation": "NEGATIVE closure of the S3.18 protein-layer boundary: first public full-region pQTL test for NUDT5 gives PP.H4=0.035 (no shared causal variant at protein layer), consistent with (but not a direct quantification of) the R64b warning that credible-set-restricted coloc can inflate H4 -- UKB-PPP full regional summaries are Synapse-gated, so no UKB-PPP subset coloc was ever run. The directly demonstrated inflation artifact in this project is R64c GLIS3 CS-intersection H4=0.9996 in a region lacking GWAS signal (min P=0.013). Does NOT overturn the manuscript's NUDT5 H4=0.931, which is eQTLGen whole-blood eQTL x GWAS Catalog GDM (transcript layer), a different molecular layer.",
   "files": [
    "results/r71_nudt5_decode_coloc.csv"
   ]

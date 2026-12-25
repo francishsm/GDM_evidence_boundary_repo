@@ -1,0 +1,47 @@
+{
+ "round": "R75",
+ "date": "2026-12-25",
+ "title": "Pre-execution feasibility / novelty / rigour audit of the three proposed strengthening directions",
+ "sync_completed": {
+  "github": "https://github.com/francishsm/GDM_evidence_boundary_repo main -> 288fdf8, plus post-audit wording correction commit",
+  "zenodo_v5": "doi:10.5281/zenodo.25628245 (concept 10.5281/zenodo.25612117), 50 files, 1070107 bytes, all server md5 == local md5, version v5, license cc-by-4.0",
+  "api_note": "InvenioRDM draft metadata PUT requires Accept: application/vnd.inveniordm.v1+json; otherwise RDM fields (creators/resource_type/rights/relation_type/publisher) are silently dropped and publish fails validation"
+ },
+ "P0_rigour_finding_and_fix": {
+  "defect": "R71 JSON, R74 JSON and README section 7 stated that deCODE NUDT5 PP.H4=0.035 'empirically confirms the R64 warning that UKB-PPP credible-set-restricted coloc inflates H4'. R64b explicitly states that UKB-PPP subset coloc was NOT run (full summaries Synapse-gated). The claim upgraded a methodological warning into a non-existent direct measurement.",
+  "fix": "Reworded in README, R71_nudt5_closure_and_R16b.json, R74_archive_sync_and_release_ready.json and Zenodo v5: R71 is CONSISTENT WITH, not a direct quantification of, R64b; the directly demonstrated inflation artifact is R64c GLIS3 CS-intersection H4=0.9996 in a region with no GWAS signal (min P=0.013).",
+  "status": "corrected and published in v5"
+ },
+ "proposal_1_cross_layer_boundary_section": {
+  "feasibility": "HIGH - zero new data; all inputs already in repo (R71, R16b, R72, R73, R64b/c); supplement S2.22/S3.18 and main Data availability already reference the archived repository",
+  "novelty": "MEDIUM-HIGH - conceptual upgrade of the evidence-boundary framing: transcript layer positive (NUDT5 H4=0.931) vs protein layer negative (deCODE H4=0.035) vs maternal directionality concordant vs fetal discordant vs glycaemic mediation stronger than adiposity; adds no new significant positive but strengthens the paper's differentiating thesis",
+  "rigour_requirements": [
+   "Use the corrected R71 wording (no claim of empirically quantified UKB-PPP subset inflation)",
+   "Keep R16b descriptive (7/9, nominal 4/4 p=6.43e-4, EGG rho=+0.952), NOT causal",
+   "Keep MVMR BMI weak-instrument caveat (conditional F=3.04) and Chinese BW attenuation (p=0.434, Q_p=7.8e-6)",
+   "Do not alter already-finalised main-text numbers or the Zenodo v4/v5 data-availability wording except to point to v5"
+  ],
+  "verdict": "RECOMMENDED FIRST (highest value / lowest risk)"
+ },
+ "proposal_2_liu2026_phenome_wide_fingerprint": {
+  "feasibility": "MEDIUM-LOW at full scale, MEDIUM for a pre-registered core subset - EBI FTP indexes GCST90837213-GCST90837323 (91 study IDs visible); each file ~145-155 MB with NO tabix .tbi index and is_sorted:false in meta.yaml, so neither tabixRange lookup nor safe early-stop streaming is possible; full 91-study download ~13-15 GB (84 GB disk free, but Range/HTTP1.1 throttling means many hours). Five files (~765 MB) already on hand.",
+  "novelty": "MEDIUM - ancestry-matched phenome breadth is a genuine asset, but GDM-lead concordance with FPG/HbA1c/OGTT is largely expected from known shared architecture; incremental value lies only in a pre-specified glycaemic-vs-adiposity/BW contrast",
+  "rigour_risks": [
+   "Lead Selection bias: the 11 leads were selected in Gu 2025 discovery, which shares the NIPT framework with Liu 2026 GDM (R11 audit: author overlap, z-diff mean 0.251); NOT an independent replication",
+   "Non-independence: all ~110 phenotypes come from overlapping Chinese pregnancy cohorts with high genetic correlation; cannot apply 11x110=1210 Bonferroni or treat traits as independent tests",
+   "Most informative design is an a priori composite contrast (glycaemic vs adiposity/BW) with family-wise/permutation calibration, reported as descriptive pleiotropy fingerprint, not causal mediation or independent replication"
+  ],
+  "verdict": "DEFER; if pursued, restrict to ~10-15 pre-registered core phenotypes (~1.5-2.2 GB) with explicit non-independence and lead-selection caveats"
+ },
+ "proposal_3_ukbppp_subset_inflation_methods_case": {
+  "feasibility": "TWO-TIER: (a) low-cost methodological caution note is feasible now; (b) a genuine numerical internal control is NOT feasible with current repo assets because UKB-PPP full summaries are Synapse-gated (never run in R64b) and the user's 2.8 MB deCODE NUDT5_region_extract.tsv (25429 variants, md5 bbf6421523048630d30f05610578db44) is not currently in the sandbox - repo only holds the 544-variant aligned4_NUDT5.tsv subset",
+  "novelty": "HIGH IF done as a same-source internal control (deCODE full 2 Mb / 25429 variants vs discovery +/-100 kb / 544 variants vs credible-set restriction); LOW if only a generic caution note",
+  "rigour_risks": [
+   "Cross-platform comparison (UKB-PPP Olink vs deCODE SomaScan) confounds assay/source differences with window-selection effects",
+   "Must NOT claim empirical quantification of UKB-PPP subset inflation (see P0 finding)",
+   "Best target: methods paper section 4.6 (evidence grading) / 6.3 (limitations), only after obtaining the same-source full-region derived file from the user"
+  ],
+  "verdict": "CONDITIONAL - write caution note now; request re-upload of NUDT5_region_extract.tsv (2.8 MB) to execute the clean internal contrast (approx. 1 hour of work)"
+ },
+ "recommended_order": ["1 (immediate)", "3 caution note + user re-upload for internal control", "2 (deferred, core-subset only)"]
+}

@@ -53,7 +53,7 @@
   }
  },
  "honest_boundaries": [
-  "R71 NUDT5 deCODE full-region pQTL x GDM PP.H4=0.035 (H3=0.504) negatively closes the S3.18 protein-layer boundary; it does NOT overturn the manuscript's NUDT5 H4=0.931 (eQTLGen whole-blood eQTL transcript layer).",
+  "R71 NUDT5 deCODE full-region pQTL x GDM PP.H4=0.035 (H3=0.504) negatively closes the S3.18 protein-layer boundary; it is consistent with, NOT a direct quantification of, the R64b credible-set-subset inflation warning (UKB-PPP subset coloc was never run); the directly demonstrated inflation artifact is R64c GLIS3 CS-intersection H4=0.9996 without GWAS signal. It does NOT overturn the manuscript's NUDT5 H4=0.931 (eQTLGen whole-blood eQTL transcript layer).",
   "R16b maternal-effect directionality (7/9 same direction, 4/4 nominal same direction p=6.43e-4, EGG rho=+0.952) is descriptive concordance, not causal inference.",
   "R72 MVMR direct GDM effect on independent EGG maternal BW beta=+0.0696 p=3.07e-5 survives BMI conditioning, but BMI conditional F=3.04 (<10) is a weak instrument; the Chinese BW outcome is attenuated (p=0.434, Q_p=7.8e-6) and cohort-overlapped with BMI exposure.",
   "27-point coloc p12 prior grid: MYO5C 17/27, NUDT5 15/27, GLIS3 1/27 exceed PP.H4>0.8; CDKAL1 and KCNJ11 0/27. 80% power needs shared effect >=OR 1.08 per allele (MYO5C 1.11).",
