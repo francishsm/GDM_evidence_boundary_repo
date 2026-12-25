@@ -1,0 +1,64 @@
+{
+ "round": "R74",
+ "date": "2026-12-25",
+ "title": "R71-R73 reproducibility archiving, honest-boundary README, local git sync and Zenodo v5 release package",
+ "actions": {
+  "scripts_archived_to_repo": [
+   "run_local_prep.py",
+   "r71_nudt5_decode.py",
+   "R16b_mothers.py",
+   "r72_lead_extract.py",
+   "r72_mvmr.R",
+   "r72_prior_sensitivity.R",
+   "r72_power_bounds.R",
+   "r72_susie_refine.R",
+   "r72_chb_coloc.R",
+   "build_ld_chb.py"
+  ],
+  "derived_results_archived_to_repo": [
+   "aligned4_NUDT5.tsv",
+   "r71_nudt5_decode_coloc.csv",
+   "r72_chb_coloc.csv",
+   "r72_lead_lookup.csv",
+   "r72_lead_meta.json",
+   "r72_mediator_directionality.json",
+   "r72_mvmr_results.json",
+   "r72_power_bounds_raw.csv",
+   "r72_power_bounds_summary.csv",
+   "r72_prior_sensitivity.csv",
+   "r72_prior_stability.csv",
+   "r72_susie_refine_agg.csv",
+   "r72_susie_refine_results.csv",
+   "R16b_mothers_directionality.json",
+   "R71_nudt5_closure_and_R16b.json",
+   "R72_mvmr_and_mediation.json",
+   "R73_data_scouting.json",
+   "R68_sync_execution.json",
+   "R69_upgrade_data_scouting.json",
+   "R70_nudt5_closure_prep.json"
+  ],
+  "readme": "Section 7 added: R71-R73 script/result map plus five explicit honest boundaries (protein-layer negative closure, descriptive maternal directionality, MVMR weak-instrument caveat, coloc p12 prior sensitivity and power bounds, coloc.abf P-value mode LD clarification)",
+  "git_local_commit": "6ae4092 (32 files changed, +2659/-2); local repo clean; push NOT performed because no authenticated GitHub credential is present in this sandbox",
+  "zenodo_v5_package": {
+   "path": "/workspace/zenodo_v5_package/",
+   "base_v4": "10.5281/zenodo.25619502 (20 files, all md5 verified on download)",
+   "retained_v4_files": 19,
+   "updated": "README.md -> R74 state",
+   "new_files": 29,
+   "total_files": 48,
+   "total_bytes": 1065944,
+   "manifest": "/workspace/zenodo_v5_package/v5_manifest.json",
+   "upload_helper": "/workspace/publish_zenodo_v5.sh",
+   "status": "prepared, NOT published - requires author's fresh Zenodo token (prior tokens advised revoked)"
+  }
+ },
+ "honest_boundaries": [
+  "R71 NUDT5 deCODE full-region pQTL x GDM PP.H4=0.035 (H3=0.504) negatively closes the S3.18 protein-layer boundary; it does NOT overturn the manuscript's NUDT5 H4=0.931 (eQTLGen whole-blood eQTL transcript layer).",
+  "R16b maternal-effect directionality (7/9 same direction, 4/4 nominal same direction p=6.43e-4, EGG rho=+0.952) is descriptive concordance, not causal inference.",
+  "R72 MVMR direct GDM effect on independent EGG maternal BW beta=+0.0696 p=3.07e-5 survives BMI conditioning, but BMI conditional F=3.04 (<10) is a weak instrument; the Chinese BW outcome is attenuated (p=0.434, Q_p=7.8e-6) and cohort-overlapped with BMI exposure.",
+  "27-point coloc p12 prior grid: MYO5C 17/27, NUDT5 15/27, GLIS3 1/27 exceed PP.H4>0.8; CDKAL1 and KCNJ11 0/27. 80% power needs shared effect >=OR 1.08 per allele (MYO5C 1.11).",
+  "coloc.abf P-value mode ignores LD matrices: identical CHB vs global LD-derived 186-SNP panels necessarily give PP.H4=0.9313; this is a clarification, not ancestry-LD evidence. SuSiE refine did not improve convergence."
+ ],
+ "no_raw_data_redistributed": true,
+ "note": "All raw deCODE and Liu 2026 GWAS files remain outside the repository; only derived small tables and scripts are deposited."
+}
