@@ -1,0 +1,51 @@
+{
+  "round": "R79",
+  "date": "2026-12-26",
+  "title": "P0 manuscript metadata synchronisation and NUDT5 cross-layer cross-reference (open-vulnerability audit follow-up)",
+  "source_audit": "Open-vulnerability inventory of 2026-12-25 (P0 items 1 and 2); P0 item 3 (cross-manuscript duplicate-publication boundary and author order) left to user decision",
+  "backups": {
+    "dir": "/workspace/存档_R79_P0落地前_20261226_0836/",
+    "main_md5_before": "7ac21c2f3b355fa4388a01d94f15f64c",
+    "supp_md5_before": "8172c5734c3cf0e84b12b4a1a01df354"
+  },
+  "P0_1_version_reference_sync": {
+    "finding": "Three stale version/round pointers across deposit and manuscripts: main Code availability 'across all 45 analysis rounds', 'the four most recent registry files (R41-R44)'; Code availability 'v4 = 10.5281/zenodo.25619502'; supplement R77 closure paragraph 'Zenodo doi:10.5281/zenodo.25628245 (v5)' which does not even contain the R76/R77 results it reports; Zenodo latest = v7 (10.5281/zenodo.25629179)",
+    "fixes": [
+      {
+        "file": "投稿稿件_Frontiers英文稿_压缩投稿版.docx",
+        "location": "Data availability",
+        "old": "across all 45 analysis rounds ... the four most recent registry files (R41-R44) are additionally cited at their point of use in the text.",
+        "new": "across the full registered analysis trail ... key post-submission closure registrations (R71-R78, including the NUDT5 protein-layer negative closure and the same-source subset-selection inflation control) are additionally cited at their point of use in the supplementary text."
+      },
+      {
+        "file": "投稿稿件_Frontiers英文稿_压缩投稿版.docx",
+        "location": "Code availability",
+        "old": "(Zenodo doi: 10.5281/zenodo.25612117, versioned record; v4 = 10.5281/zenodo.25619502)",
+        "new": "(Zenodo concept doi: 10.5281/zenodo.25612117, which resolves to the latest versioned record; current latest v7 = 10.5281/zenodo.25629179)"
+      },
+      {
+        "file": "投稿稿件_Frontiers英文稿_补充材料.docx",
+        "location": "R77 closure subsection, final sentence",
+        "old": "All scripts and derived tables are archived at Zenodo doi:10.5281/zenodo.25628245 (v5) and github.com/francishsm/GDM_evidence_boundary_repo.",
+        "new": "All scripts and derived tables are archived at Zenodo concept doi:10.5281/zenodo.25612117 (resolving to the latest version; v7 = 10.5281/zenodo.25629179 contains this closure section and its R76/R77 results) and github.com/francishsm/GDM_evidence_boundary_repo."
+      }
+    ],
+    "rationale": "Concept DOI 10.5281/zenodo.25612117 always resolves to latest version and will not drift again; parenthetical v7 gives reviewers a precise snapshot without hard-coding a stale version"
+  },
+  "P0_2_main_text_cross_layer_reference": {
+    "finding": "Main manuscript reported NUDT5 transcript-layer H4=0.931 without any cross-reference to the post-submission deCODE protein-layer negative closure (PP.H4=0.035, H3=0.504) or the R76 27-fold subset-selection inflation control; these existed only in supplement, weakening the paper's evidence-boundary thesis",
+    "fix": "Appended a Layer-specific boundary sentence to the end of main Limitations, stating transcript-layer 0.931 vs deCODE full-region pQTL PP.H4=0.035 (H3=0.504, peaks ~85-100 kb apart), that this negatively closes the protein-layer boundary without overturning the transcript-layer result, and that GDM-lead-centred window restriction alone can inflate PP.H4 to 0.951 (Supplementary Results R71 and R76)",
+    "statistical_results_changed": false
+  },
+  "verification": {
+    "main_old_strings_residual": 0,
+    "supp_old_strings_residual": 0,
+    "main_key_numbers_intact": ["H4=0.931", "5.7×10⁻¹⁴"],
+    "supp_existing_numbering_intact": "S3.20 Re-checking present, S-numbering untouched",
+    "main_md5_after": "776b130e468f791b8f334cdc98b37492",
+    "supp_md5_after": "4957be186b7697ec94e74e8772fbdab2",
+    "methods_paper_unchanged_md5": "09879a4eed0cc985b3ab570625040b04"
+  },
+  "deposit_scope_note": "Manuscripts (.docx) are not part of the Zenodo code/derived-results deposit; Zenodo v7 remains the authoritative code + derived-table snapshot. R79 is registered in the GitHub audit repository only.",
+  "P0_3_deferred_to_user": "Cross-manuscript duplicate-publication boundary and author-order harmonisation (R47): Chinese compressed and sister-CN manuscripts are the same study snapshot; sister lists He†/Tian† co-first vs main Tian-first; requires user decision on authorship and whether any Chinese journal submission is planned"
+}
