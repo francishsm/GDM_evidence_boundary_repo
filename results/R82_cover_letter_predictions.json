@@ -1,0 +1,33 @@
+{
+  "round": "R82",
+  "date": "2026-12-26",
+  "title": "Update Frontiers cover letter with three falsifiable predictions, anti-artifact rule and live deposit statement",
+  "request": "User-approved: elevate the three falsifiable predictions from Discussion 4.1 (R80) plus R76 same-source inflation control into the cover letter's core contribution statement",
+  "backup": {
+    "dir": "/workspace/存档_R82_投稿信更新前_20261226_0903/",
+    "cover_letter_md5_before": "a4d809c43a5f709350cc26749f89be92"
+  },
+  "edits": {
+    "file": "/workspace/投稿信_Frontiers_政策合规强化版.docx",
+    "location": "after Honest boundaries paragraph, before corresponding-author paragraph; plus header date and Code/data availability arrangement paragraph",
+    "added_heading": "Three falsifiable predictions and an anti-artifact rule.",
+    "prediction_1": "fourth independent GDM GWAS should reproduce coloc flip at GLIS3/NUDT5 with CDKAL1 staying H3-dominant; stable H4 across >=3 sources refutes source-dependence",
+    "prediction_2": "larger Chinese GDM GWAS should keep GDM-specific effects <10% given 2/30 (>20% refutes shared-architecture dominance)",
+    "prediction_3": "molecular-layer stratification: NUDT5 transcript-layer PP.H4=0.931 vs deCODE full-region pQTL PP.H4=0.035 (H3-dominant, peaks ~85-100 kb apart); refuted only by one shared causal variant at both RNA and protein layers in full paired-region tests with signal-presence check (PP.H4>0.8, NOT a lead-centred subset)",
+    "anti_artifact_rule": "same-source R76 control: GDM-lead +/-50 kb restriction inflates PP.H4 0.035 -> 0.951 (27-fold; 0.661 at p12=1e-6) vs pQTL-side 0.058-0.071 with H2 dominant; general rule = only full paired-region coloc with documented signal-presence check may raise a molecular-layer grade",
+    "deposit_sync_fix": "Code/data availability arrangement rewritten from stale '20 modules + will be deposited with placeholder during anonymous review' to live '21 modules + already archived under Zenodo concept doi 10.5281/zenodo.25612117 (latest v7 = 10.5281/zenodo.25629179, CC BY 4.0) + GitHub mirror (MIT); raw third-party GWAS not redistributed', matching main manuscript Code availability",
+    "header_date": "Prepared 2026-12-21 -> Prepared 2026-12-26"
+  },
+  "verification": {
+    "old_stale_strings_residual": 0,
+    "new_heading_count": 1,
+    "key_numbers_intact": ["H4=0.931", "H4=0.900", "0.035 to 0.951", "27-fold", "v7 = 10.5281/zenodo.25629179"],
+    "cover_letter_md5_after": "2f304f1987c370215ec4ea77fafe6d70"
+  },
+  "rigour_alignment": [
+    "Prediction 3 refutation criterion excludes lead-centred subsets, consistent with R76 and R77 Section 4.6",
+    "Deposit statement resolves the same class of version/reference desynchronisation fixed in R79 (P0 item 1)",
+    "No statistical result altered; only framing and deposit status synchronised with main manuscript"
+  ],
+  "deposit_scope_note": "Cover letter .docx is not part of the Zenodo code/derived-results deposit; Zenodo v7 remains authoritative for code and derived tables. R82 registered in GitHub audit repository only."
+}
