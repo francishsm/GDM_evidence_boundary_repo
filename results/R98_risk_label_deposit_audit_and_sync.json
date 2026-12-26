@@ -1,0 +1,34 @@
+{
+  "round": "R98",
+  "date": "2026-12-26",
+  "title": "Risk-label row in the R85 cover letter, audit extended to repository/registry layer, R37 count-correction fix, and GitHub sync with fresh token",
+  "request": "User-approved ('同意上述建议') execution of both R97 value-adding suggestions, with a new GitHub token supplied",
+  "components": {
+    "cover_letter_risk_label": {
+      "file": "/workspace/投稿信_R85方法学短通讯_正文与审稿人要点.docx",
+      "md5_before": "6a3d5a528105ab5b3175d14a997ce1de",
+      "md5_after": "fc2bf50134a2ef66c35f0e1e34411773",
+      "location": "Consistency-audit table (table_index 2), new row inserted after the 'Fixed numbers consistent...' row",
+      "row_content": "Item: 'Risk labelling of the flagged numbers'. Status: 0.9512 (W4 GDM-lead-centred subset) and 0.9996 (GLIS3 credible-set intersection) are reported strictly as a positive control of selection bias and a rejected artifact respectively (R85 Section 8 and Table 6) - not colocalisation claims; 0.931 is the transcript-layer full-paired-region result.",
+      "numbers_changed": false
+    },
+    "audit_extended_to_deposit_and_registry_layer": {
+      "scope": "All repo markdown and JSON: README.md, predictions_registry.md, results/*.json",
+      "checks": {
+        "predictions_registry.md": "P3 refutation criterion states 'lead-centred subsets inadmissible' (front-matter and table row); R76 W4 row = 'Inadmissible for Prediction 3 refutation; positive control of selection bias only'; R64c row = 'Rejected as artifact'. PASS.",
+        "R11_gwas_gwas_coloc.json": "Header carries '独立性质疑_and_downgrade_note' (CRITICAL DOWNGRADE, NOT independent replication, see R11_independence_audit.json / R37_liu45_redundancy.json), matching the supplement's claim. PASS.",
+        "results/*.json": "R76 (key_finding/mechanism/implication all labelled), R84/R82/R91 (NOT lead-centred), R95/R96/R97 labelled. PASS."
+      },
+      "finding": "One prose count defect found and fixed (see R37_count_correction): the R37 conclusion field said 'n=45 / 35/45 leads z<0.5' while the file's own top-level registry fields say n_leads_tested=38, n_with_se=37, n_z_lt_05=35; the supplement docx and repo README said '35/38'. Correct figure: 35/37 (38 tested, 37 with usable SE; rs77864822 has no discovery SE)."
+    },
+    "R37_count_correction": {
+      "file": "results/R37_liu45_redundancy.json",
+      "action": "Appended 'conclusion_correction_R98' field documenting the prose discrepancy; original conclusion text and all statistics/rows preserved verbatim; top-level fields were already correct and unchanged.",
+      "supplement_docx_fix": "投稿稿件_Frontiers英文稿_补充材料.docx md5 5edac2cc876fef02e220e56cf15eace8 -> a0791b8b61b1c46c21e2451d142de45e; '35/38 leads z<0.5' -> '35/37 leads z<0.5 (38 tested, 37 with usable SE; R98 correction)'; zero residual '35/38'.",
+      "repo_readme_fix": "README.md R37 bullet updated to 35/37 with the correction note.",
+      "zenodo_note": "Zenodo v8 (10.5281/zenodo.25651259) is a published, frozen version: the deposited R37 JSON still carries the original prose; the correction takes effect in the repository now and will be included in the next version (v9) of the deposit. No statistical value changed anywhere."
+    }
+  },
+  "governance": "No statistical result, prediction threshold or refutation criterion altered; predictions registry remains v1.2 with P1/P2/P3 OPEN. GitHub remote synced with the user-supplied fresh token (revoked-after-use policy applies; user should revoke it after confirming the push).",
+  "security": "User must revoke the GitHub token shared in chat after the push is confirmed, and all previously shared tokens."
+}

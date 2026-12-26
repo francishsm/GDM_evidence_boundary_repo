@@ -392,5 +392,12 @@
    "z_diff": 0.1454
   }
  ],
- "conclusion": "Confirmed and strengthened: mean z=0.213 vs 0.798 expected under independence (n=45 leads, was 11 in R11); Pearson r between betas=0.9844; 35/45 leads have z<0.5. GCST90837243 must not be used as an independent replication source - it quantitatively replicates the same-cohort diagnosis documented in R11_independence_audit.json."
+ "conclusion": "Confirmed and strengthened: mean z=0.213 vs 0.798 expected under independence (n=45 leads, was 11 in R11); Pearson r between betas=0.9844; 35/45 leads have z<0.5. GCST90837243 must not be used as an independent replication source - it quantitatively replicates the same-cohort diagnosis documented in R11_independence_audit.json.",
+ "conclusion_correction_R98": {
+  "date": "2026-12-26",
+  "round": "R98",
+  "issue": "The prose 'conclusion' field states 'n=45 leads' and '35/45 leads have z<0.5'; the correct counts are in this file's top-level fields (n_leads_tested=38, n_with_se=37, n_z_lt_05=35), i.e. 35/37 usable-SE leads have z<0.5 (rs77864822 has no Gu SE and no z). The supplementary manuscript's '35/38' was likewise corrected to '35/37' in R98.",
+  "statistics_unchanged": true,
+  "original_conclusion_text_preserved": true
+ }
 }
