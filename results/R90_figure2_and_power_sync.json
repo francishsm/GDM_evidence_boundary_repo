@@ -1,0 +1,32 @@
+{
+  "round": "R90",
+  "date": "2026-12-26",
+  "title": "Figure 2 (peak-separation localisation) and quantitative power-bound sync across main Limitations/Conclusions, supplement and Methods Note",
+  "request": "User-approved ('同意'): generate Figure 2 from R87 sweep and move the R88 quantitative power boundary into the main manuscript Limitations",
+  "figure_2": {
+    "file": "/workspace/Figure2_peak_separation_inflation_R90.png",
+    "repo_copy": "results/Figure2_peak_separation_inflation_R90.png",
+    "script": "scripts/r90_figure2.py",
+    "content": "Two-panel curve from r87_separation_sweep.csv: (A) median PP.H4 (log scale) and (B) false H4>0.8 rate vs 0/25/50/85/100/150/180 kb separation, full paired region vs GDM lead +/-50 kb; 80-105 kb band highlighted; 0-kb coincident-peak point explicitly not interpreted as FPR",
+    "landing": "Figure 2 caption + image embedded in /workspace/方法学短通讯_LeadCentredSelection_R85.docx (md5 5c308b487e2b78bcf3117bf80ca850aa; 2 images: power curve + separation curve)"
+  },
+  "manuscript_sync": {
+    "main": {
+      "file": "/workspace/投稿稿件_Frontiers英文稿_压缩投稿版.docx",
+      "md5_after": "19373ef2869160e4dc0dc6665fc1f09a",
+      "edits": [
+        {"location": "Discussion Limitations, layer-specific boundary", "change": "appended quantitative single-SNP power bound: N=35,378, MAF 0.42-0.58, 80% power for effects >=0.0473-0.0479 SD at alpha=5x10^-8 (70.9% of sentinel 0.0667-0.0676 SD); residual <~0.047 SD unexcluded (R88)"},
+        {"location": "Discussion 4.1 Conclusions, Prediction 3 closing caveat", "change": "replaced qualitative 'modest protein effect cannot be excluded' with quantitative 80%-power exclusion >=0.0473-0.0479 SD (70.9% of sentinel) plus residual <~0.047 SD caveat (R88)"}
+      ],
+      "key_numbers_intact": ["H4=0.931", "5.7×10⁻¹⁴", "v7 = 10.5281/zenodo.25629179"],
+      "residual_old_qualitative_phrase": 0
+    },
+    "supplement": {
+      "file": "/workspace/投稿稿件_Frontiers英文稿_补充材料.docx",
+      "md5_after": "23f3a5585decb2c7abb6a37d3206e36c",
+      "edits": ["appended same quantitative power bound to R71/R76 protein-layer closure subsection (R88)"]
+    }
+  },
+  "consistency": "Main Limitations, main Conclusions, supplement S3.18 closure and Methods Note Section 6 now carry the identical 0.0473-0.0479 SD / 70.9% bound; no statistical result or prediction threshold altered.",
+  "deposit_scope_note": "Manuscript .docx files and Figure 2 draft are not part of the Zenodo code/derived-results deposit; Zenodo v7 remains authoritative. R90 registered in GitHub audit repository only."
+}

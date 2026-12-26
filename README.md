@@ -296,6 +296,7 @@ Explicit boundaries (do not over-read these results):
 | R87 | Exact-null simulation benchmark (500 reps × 3 p12; 0–180 kb separation sweep) showing lead-centred inflation localised to 85–100 kb, never FULL H4>0.8; landed as Tables 3–4 in R85 Methods Note | `R87_exact_null_benchmark.json` |
 | R88 | Quantitative single-SNP detectability bound for NUDT5 protein layer (80% power: 0.0473–0.0479 SD at 5e-8 = 70.9% of sentinel); landed as Table 5 + Figure 1 and Prediction 3 power caveat | `R88_protein_layer_power.json` |
 | R89 | Machine-readable YAML front-matter on `predictions_registry.md` (P1/P2/P3 id, status, frozen threshold, expected window) | `R89_registry_machine_readable.json` |
+| R90 | Figure 2 (85–100 kb localisation dual curve) + quantitative protein-layer power bound synced into main Limitations/Conclusions, supplement R71/R76 and R85 Methods Note | `R90_figure2_and_power_sync.json` |
 
 8. **Duplicate-publication boundary closed (R47 -> R81)**: the English main
    (`投稿稿件_Frontiers英文稿_压缩投稿版.docx`) is the sole submission version;
