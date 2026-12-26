@@ -1,0 +1,26 @@
+{
+  "round": "R93",
+  "date": "2026-12-26",
+  "title": "Zenodo v8 deposit closing the R79-R93 reproducibility gap and anchoring the pre-registration registry",
+  "doi": "10.5281/zenodo.25651259",
+  "concept_doi": "10.5281/zenodo.25612117",
+  "record_id": 25651259,
+  "parent_record_id": 25629179,
+  "version": "v8",
+  "files": 97,
+  "md5_verified": true,
+  "published": true,
+  "adds_over_v7": "all R79-R93 registries, scripts (r87_benchmark.R, r88_power.py, r90_figure2.py, r93_*), figures (r88_power.png, Figure2_peak_separation_inflation_R90.png), derived tables (r87_main_null.csv, r87_separation_sweep.csv, r93_grid_generalisation.csv, r93_grid_summary.csv, r93_liu_fingerprint.tsv, r93_susie_recheck.csv) and predictions_registry.md v1.2",
+  "prediction_registry_timestamp": "predictions_registry.md v1.2 (frozen_at 2026-12-26, P1/P2/P3 OPEN, thresholds unchanged) anchored to this v8 deposit",
+  "manuscript_doi_sync": {
+    "投稿稿件_Frontiers英文稿_压缩投稿版.docx": "6344fd9e00",
+    "投稿稿件_Frontiers英文稿_补充材料.docx": "23c6a082ed",
+    "方法学短通讯_LeadCentredSelection_R85.docx": "36aa23ae23",
+    "投稿信_R85方法学短通讯_正文与审稿人要点.docx": "b4ed497343",
+    "投稿信_Frontiers_正文版.docx": "ec122f690e",
+    "审稿回应预置模板_Frontiers_R84.docx": "0159dbbea8",
+    "residual_old_v7_doi_refs": 0
+  },
+  "key_numbers_intact": ["H4=0.931", "5.7×10⁻¹⁴", "0.0473-0.0479 SD", "70.9%", "H4=0.0353", "H4=0.9512", "27-fold"],
+  "github": "local HEAD 8133f3d leads origin/main by 16 commits; push deferred pending a valid GitHub token"
+}

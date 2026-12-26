@@ -96,7 +96,8 @@ predictions:
 | 2026-12-26 | R89 | Machine-readable YAML front-matter added (P1/P2/P3 id, status, frozen threshold, expected window); status remains `OPEN` for all three. |
 | 2026-12-26 | R90 | Figure 2 (peak-separation localisation) and quantitative protein-layer power bound synced into main Limitations/Conclusions, supplement R71/R76 and R85 Methods Note; no prediction threshold changed. |
 | 2026-12-26 | R91 | Non-binding geometry advisory added to Prediction 3 (85–100 kb inflation band from R87/R90 Figure 2); explicit statement that no criterion is added and the >0.8 full-region refutation threshold is unchanged; status remains `OPEN`. |
+| 2026-12-26 | R93 | Strengthening batch landed: LD-aware SuSiE-coloc cross-check (no corroboration of P-value-mode high H4), Liu 2026 five-phenotype minimal fingerprint (same-cohort only), 27-condition exact-null parameter-grid generalisation (FULL P(H4>0.8)<=0.010); all three predictions remain `OPEN`, no threshold changed. |
 
 ---
 
-**Associated deposits:** Zenodo concept DOI `10.5281/zenodo.25612117` (latest v7 `10.5281/zenodo.25629179`); GitHub `francishsm/GDM_evidence_boundary_repo`. Project registries: `results/R76_same_source_subset_inflation.json`, `results/R80_discussion_layered_prediction.json`, `results/R84_reviewer_response_template.json`.
+**Associated deposits:** Zenodo concept DOI `10.5281/zenodo.25612117` (resolving to the latest version; the v8 deposit `10.5281/zenodo.25651259` anchors this registry v1.2 and the R79–R93 audit trail); GitHub `francishsm/GDM_evidence_boundary_repo`. Project registries: `results/R76_same_source_subset_inflation.json`, `results/R80_discussion_layered_prediction.json`, `results/R84_reviewer_response_template.json`, `results/R93_strengthening_and_repair.json`.
