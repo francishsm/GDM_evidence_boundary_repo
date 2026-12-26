@@ -1,0 +1,18 @@
+{
+  "round": "R86",
+  "date": "2026-12-26",
+  "title": "Pre-registered predictions tracking ledger (predictions_registry.md)",
+  "request": "User-approved ('要'): establish the R84 suggestion-2 tracking ledger for the three falsifiable predictions",
+  "output": {
+    "file": "/workspace/GDM_evidence_boundary_repo/predictions_registry.md",
+    "predictions": ["Prediction 1: source-dependence of transcript-layer coloc flip", "Prediction 2: GDM-specific effect <10% vs >20% refutation", "Prediction 3: NUDT5 transcript-positive / protein-negative molecular-layer stratification"],
+    "initial_status": "OPEN (all three)",
+    "governance": "Thresholds and data triggers frozen at R80/R84; criteria never relaxed post hoc; refutation requires dated amendment to Discussion 4.1 and methods-paper §4.6 evidence-grading matrix"
+  },
+  "inadmissible_tests_frozen": [
+    {"control": "R76 W4 GDM-lead +/-50 kb", "number": "H4=0.9512; 0.6608 at p12=1e-6", "rule": "inadmissible for Prediction 3 refutation; positive control of selection bias only"},
+    {"control": "R64c GLIS3 CS-intersection", "number": "H4=0.9996, min GWAS P=0.013", "rule": "rejected artifact; no real GWAS signal"}
+  ],
+  "associated_deposits": "Zenodo concept 10.5281/zenodo.25612117 (v7 10.5281/zenodo.25629179); github.com/francishsm/GDM_evidence_boundary_repo",
+  "deposit_scope_note": "Registry is a GitHub audit-repository tracking document; no statistical content changed in manuscripts."
+}

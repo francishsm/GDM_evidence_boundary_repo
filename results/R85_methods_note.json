@@ -1,0 +1,29 @@
+{
+  "round": "R85",
+  "date": "2026-12-26",
+  "title": "Methods Note draft: lead-centred subset selection inflates coloc PP.H4 up to 27-fold under fixed data and priors",
+  "request": "User-approved ('要'): draft the R84 suggestion-1 Methods Note on the R76 anti-artifact rule",
+  "output": {
+    "file": "/workspace/方法学短通讯_LeadCentredSelection_R85.docx",
+    "md5": "b1a6f270a605c59262a0a46b519b9a7b",
+    "chars": 18917,
+    "language": "English",
+    "length": "2-3 page Methods Note draft"
+  },
+  "content": {
+    "title": "Lead-centred subset selection inflates coloc PP.H4 up to 27-fold under fixed data and priors: a same-source control at NUDT5",
+    "tables": ["Table 1: W0-W5 fixed-data fixed-prior window contrast (p12=1e-5)", "Table 2: W4 prior sensitivity (p12=1e-6/1e-5/1e-4)"],
+    "second_example": "R64c GLIS3 CS-intersection H4=0.9996 with region min GWAS P=0.013",
+    "reporting_rule": ["full paired-region coloc first", "documented signal-presence check on both traits", "symmetric trait-balanced selection (lead-centred as sensitivity only)", "prior sensitivity across p12 + LD-dependent susie_rss where LD matters"]
+  },
+  "rigour_boundaries": [
+    "W0=W1 (536 SNPs): paired-region subset-selection control, NOT a genuine 2-Mb two-sided full-region contrast",
+    "coloc.abf P-value mode does not use LD; no ancestry-LD claim made",
+    "No direct UKB-PPP subset quantification (Synapse-gated); deCODE only, R75 corrected wording preserved",
+    "Does not overturn main-text NUDT5 transcript-layer PP.H4=0.931; protein-layer full-region 0.035 (H3=0.504, N=35,378, 536 variants, sentinel P~7e-19) is negative closure with power caveat",
+    "Second failure mode (GLIS3) and first (NUDT5 W4 asymmetric truncation) distinguished"
+  ],
+  "registered_numbers_verified": ["0.0353", "0.9512", "27-fold", "0.6608", "0.9996", "0.013", "0.931", "7e-19", "1.8e-8", "10.5281/zenodo.25612117", "10.5281/zenodo.25629179"],
+  "authorship_note": "Tian -> Li -> He (He corresponding), aligned with companion main manuscript; full names/affiliations left to be inserted from main manuscript",
+  "deposit_scope_note": "Methods Note .docx is a draft manuscript deliverable, not part of the Zenodo code/derived-results deposit; Zenodo v7 remains authoritative. R85 registered in GitHub audit repository only."
+}

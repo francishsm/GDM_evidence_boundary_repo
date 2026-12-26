@@ -291,6 +291,8 @@ Explicit boundaries (do not over-read these results):
 | R82 | Frontiers cover letter upgraded with three falsifiable predictions + R76 anti-artifact rule; stale 20-module / placeholder deposit text synced to live Zenodo concept DOI + v7 and main-manuscript 21 modules | `R82_cover_letter_predictions.json` |
 | R83 | Cover letter split into submission-ready body and internal memo (with Significance-field text on prediction 3 refutation criterion) | `R83_cover_letter_split.json` |
 | R84 | 1-page pre-emptive Response-to-Reviewers template (3 major objections, each answered via a falsifiable prediction + registered numbers) | `R84_reviewer_response_template.json` |
+| R85 | 2–3 page English Methods Note draft on R76 fixed-data lead-centred subset inflation (0.035 -> 0.951, 27-fold), with GLIS3 CS-intersection second example and 4 reporting checks | `R85_methods_note.json` |
+| R86 | `predictions_registry.md`: frozen pre-registration tracking ledger for Predictions 1/2/3 (thresholds, triggers, expected windows, status OPEN, inadmissible-test controls) | `R86_predictions_registry.json` |
 
 8. **Duplicate-publication boundary closed (R47 -> R81)**: the English main
    (`投稿稿件_Frontiers英文稿_压缩投稿版.docx`) is the sole submission version;
