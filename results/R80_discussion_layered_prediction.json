@@ -1,0 +1,33 @@
+{
+  "round": "R80",
+  "date": "2026-12-26",
+  "title": "Strengthen Discussion into an explicit falsifiable molecular-layer prediction",
+  "request": "User-approved strengthening: upgrade the NUDT5 transcript-positive / protein-negative boundary into a layered, falsifiable prediction in the Discussion",
+  "backup": {
+    "dir": "/workspace/存档_R80_分层预测落地前_20261226_0844/",
+    "main_md5_before": "776b130e468f791b8f334cdc98b37492"
+  },
+  "edit": {
+    "file": "投稿稿件_Frontiers英文稿_压缩投稿版.docx",
+    "location": "Discussion 4.1 Summary and boundary, closing prediction sentence",
+    "old": "Two falsifiable predictions: (1) ... ; (2) ... (>20% would refute shared-architecture dominance).",
+    "new_heading": "Three falsifiable predictions: ... ; (3) molecular-layer stratification: ...",
+    "prediction_3_content": "NUDT5 colocalizes with whole-blood cis-eQTL (PP.H4=0.931) but not deCODE full-region pQTL (PP.H4=0.035, H3-dominant, peaks ~85-100 kb apart); prediction: a larger ancestry-matched full-region cis-pQTL study should still fail to colocalize at the GDM signal while retaining transcript-layer colocalization; refutation condition: one shared causal variant at both RNA and protein layers at the GDM lead (PP.H4>0.8 in paired full-region tests with a documented signal-presence check, NOT a lead-centred subset) would refute the transcript-layer-only boundary and promote the protein layer in the evidence-grading matrix; power caveat: n=35,378 detects sentinel pQTL at P~7e-19 so negative reflects separated peaks rather than genome-wide power failure, though a modest protein effect at the GDM peak cannot be excluded.",
+    "rigour_alignment": [
+      "Refutation criterion explicitly excludes lead-centred subset restriction, consistent with R76 (0.035 -> 0.951 inflation under GDM-lead +/-50 kb)",
+      "Requires full paired-region tests with documented signal-presence check, matching R77 Section 4.6 evidence-grading rule",
+      "Preserves transcript-layer 0.931 (not overturned) and marks protein-layer result as negative closure with power caveat, consistent with corrected R71/R74/R75 wording",
+      "No statistical results altered; only Discussion framing extended"
+    ]
+  },
+  "verification": {
+    "old_string_residual": 0,
+    "three_falsifiable_predictions_count": 1,
+    "key_numbers_intact": ["H4=0.931", "5.7×10⁻¹⁴", "v7 = 10.5281/zenodo.25629179"],
+    "main_md5_after": "f0bf12e8f8e7d9cc7b403ff5e08ecd53",
+    "supp_unchanged_md5": "4957be186b7697ec94e74e8772fbdab2",
+    "methods_paper_unchanged_md5": "09879a4eed0cc985b3ab570625040b04"
+  },
+  "deposit_scope_note": "Manuscript .docx files are not part of the Zenodo code/derived-results deposit; Zenodo v7 remains authoritative for code and derived tables. R80 registered in GitHub audit repository only.",
+  "remaining_open": "P0 item 3 (R47 duplicate-publication boundary and author-order harmonisation) awaits user decision"
+}
