@@ -1,0 +1,41 @@
+{
+  "round": "R97",
+  "date": "2026-12-26",
+  "title": "Pre-submission lead-centred H4 self-audit and Table 6 empirical anchor",
+  "request": "User-approved ('需要') execution of both R96 value-adding suggestions",
+  "components": {
+    "pre_submission_self_audit": {
+      "scope": "All 7 submission-facing documents; every occurrence of W4, lead-centred/lead +/-50 kb PP.H4, and GLIS3 credible-set-intersection H4",
+      "files_checked": [
+        "/workspace/方法学短通讯_LeadCentredSelection_R85.docx",
+        "/workspace/投稿信_R85方法学短通讯_正文与审稿人要点.docx",
+        "/workspace/投稿稿件_Frontiers英文稿_压缩投稿版.docx",
+        "/workspace/投稿稿件_Frontiers英文稿_补充材料.docx",
+        "/workspace/方法学论文_英文投稿版.docx",
+        "/workspace/投稿信_Frontiers_正文版.docx",
+        "/workspace/审稿回应预置模板_Frontiers_R84.docx"
+      ],
+      "flagged_values": ["0.9512 / 0.951 (W4 GDM-lead +/-50 kb)", "0.6608 (W4 at p12=1e-6)", "0.9949 (W4 at p12=1e-4)", "0.9996 (GLIS3 credible-set intersection, min GWAS P=0.013)"],
+      "unlabelled_lead_centred_h4_count": 0,
+      "verdict": "No conflict with R85 Table 6 / Section 8 four minimum reporting checks / main-manuscript Section 3.13 evidence-routing rule; every W4-type or signal-absence high H4 is explicitly labelled as inflated, an artifact, inadmissible as primary evidence, a sensitivity analysis or a positive control of selection bias. No wording repair required.",
+      "key_landings": {
+        "R85": ["Abstract (27-fold inflation reversing the biological conclusion)", "Section 3 (spuriously inflated from 0.0353 to 0.9512)", "Section 5 (GLIS3 failure mode)", "Section 8 (W4 inadmissible as primary evidence; positive control of selection bias)", "Table 6 interpretation rule"],
+        "R92_cover_letter": ["Core results (27-fold inflation reversing conclusion)", "Second failure mode (GLIS3)", "Four minimum reporting checks (lead-centred only as sensitivity)", "Fixed-numbers consistency list"],
+        "main_manuscript": ["Section 3.13 evidence-routing rule + registered R71-R78 citation; no lead-centred H4 used as primary evidence"],
+        "supplement": ["S3.18 (inflated 0.035 to 0.951; GLIS3 rejected as artifact)", "R64 audit (GLIS3 H4 approx 1.00 rejected, min P=0.013)"],
+        "methods_paper": ["Figure 2 caption (excludes lead-centred/signal-absence artifacts)", "Section 6.3 (only full paired-region coloc with signal-presence check may raise molecular-layer grade)"],
+        "Frontiers_cover_letter_and_R84_template": ["Prediction 3 refutation criterion explicitly requires paired full-region tests with signal-presence check, NOT a lead-centred subset"]
+      }
+    },
+    "table_6_empirical_anchor": {
+      "file": "/workspace/方法学短通讯_LeadCentredSelection_R85.docx",
+      "md5_before": "5e9b1a81eb...",
+      "md5_after": "55dfdd9a7e7b33ebe51bb7c110f6ffac",
+      "location": "Section 8, immediately after the Table 6 interpretation rule and before 'Data and code availability'",
+      "content": "Empirical anchor mapping the real NUDT5 W4 comparison (|z|=4.753, p12=1e-5; FULL 0.0353 vs lead +/-50 kb 0.9512, 26.9-fold single-realisation ratio) to the matching |z|=4.753 x p12=1e-5 cell of Table 6 (303-1,150x ratio of simulation medians across rho=0.30-0.60, geometric mean 570x; 'High amplification'; 0% lead-centred false H4>0.8 in 200 exact-null replicates at this prior).",
+      "rigour_note": "Explicitly distinguishes the single-realisation fold-change (26.9x) from the Table 6 band, which is a ratio of simulation medians rather than a predicted fold-change for an individual dataset; reiterates that W4 remains inadmissible as primary colocalisation evidence under the four reporting checks."
+    }
+  },
+  "governance": "No statistical result, prediction threshold or refutation criterion altered. Predictions registry remains v1.2 with P1/P2/P3 OPEN. Zenodo v8 (10.5281/zenodo.25651259) remains the current deposit. GitHub remote sync remains blocked by 401 Bad credentials on the previously supplied token; local commit ahead of origin/main.",
+  "security": "User must revoke all previously shared GitHub/Zenodo tokens."
+}

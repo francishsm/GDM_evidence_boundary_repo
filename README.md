@@ -303,6 +303,7 @@ Explicit boundaries (do not over-read these results):
 | R94 | Figure 3 amplitude-dependent inflation curve (R93 grid), LD-aware cross-check landed in main Limitations, same-cohort fingerprint control landed in methods paper §6.3, GitHub remote sync of R71-R94 | `R94_figure3_and_controls_landing.json` |
 | R95 | Exponential scaling law for lead-centred inflation (b=4.28-5.07 per unit lead amplitude abs(z), R2=0.965-0.986) fitted to Figure 3 with descriptive-scope caveat; two-step evidence-routing decision diagram as Methods Paper Figure 2 (§4.6) | `r95_scaling_law.json`, `R95_scaling_law_and_decision_rule.json` |
 | R96 | Selection-bias risk quick-reference table (R85 Table 6; 9 lead-amplitude x p12 cells with inflation range and false-H4 rate) and main-manuscript §3.13 cross-reference to the companion methods paper's Figure 2 routing rule | `r96_risk_lookup.csv`, `r96_risk_lookup.json`, `R96_risk_lookup_and_main_routing.json` |
+| R97 | Pre-submission self-audit of all lead-centred / signal-absence H4 claims across 7 submission-facing documents (0 unlabelled; no wording repair needed) + empirical anchor row added below R85 Table 6 tying observed NUDT5 W4 0.9512 to the |z|=4.753 x p12=1e-5 cell | `R97_lead_centred_h4_audit.json` |
 
 8. **Duplicate-publication boundary closed (R47 -> R81)**: the English main
    (`投稿稿件_Frontiers英文稿_压缩投稿版.docx`) is the sole submission version;
