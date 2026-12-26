@@ -1,0 +1,28 @@
+{
+  "round": "R83",
+  "date": "2026-12-26",
+  "title": "Split Frontiers cover letter into submission-ready body and internal memo with Significance text",
+  "request": "User-approved: avoid pasting reviewer recommendations / opposition list / internal checklist into the submission-system cover letter body, and surface prediction 3's falsification criterion in the Significance field",
+  "source": {
+    "master": "/workspace/投稿信_Frontiers_政策合规强化版.docx (unchanged, md5 2f304f1987c370215ec4ea77fafe6d70)",
+    "backup_before": "/workspace/存档_R82_投稿信更新前_20261226_0903/"
+  },
+  "outputs": {
+    "body": {
+      "file": "/workspace/投稿信_Frontiers_正文版.docx",
+      "md5": "8a26b2624d7bed1955f1afe682aeabe2",
+      "content": "Cover Letter header + Dear Editors ... Sincerely, Prof. Songming He (on behalf of all authors); includes three falsifiable predictions and anti-artifact rule",
+      "excluded": ["Recommended and opposed reviewers", "Directions only", "Opposed — potential conflict", "Code and data availability arrangement", "Submission checklist", "placeholder"],
+      "verification": "all excluded terms 0; all body anchors 1"
+    },
+    "internal_memo": {
+      "file": "/workspace/投稿信_Frontiers_内部提交备忘.docx",
+      "md5": "2a1f294df23d078feeb84f2a515f06c7",
+      "content": "Internal Submission Memo heading + ready-to-paste Significance-field text centred on prediction 3 refutation criterion (full paired-region + signal-presence check, PP.H4>0.8, NOT lead-centred subset; R76 0.035->0.951 control) + Recommended/opposed reviewers directions + Code and data availability arrangement (21 modules, concept DOI + v7) + Submission checklist",
+      "excluded": ["Dear Editors", "Why this fits the journal", "Sincerely,Prof. Songming He"],
+      "verification": "all body anchors 0; all memo anchors 1"
+    }
+  },
+  "no_statistical_content_changed": true,
+  "deposit_scope_note": "Cover letter files are not part of the Zenodo code/derived-results deposit; Zenodo v7 remains authoritative. R83 registered in GitHub audit repository only."
+}
