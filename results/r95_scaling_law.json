@@ -1,0 +1,14 @@
+{
+  "round": "R95",
+  "date": "2026-12-26",
+  "model": "log(median PP.H4 inflation ratio) = a + b * |z|",
+  "data": "results/r93_grid_summary.csv; 27-condition exact-null parameter grid, 200 replicates per condition; inflation ratio = GDM-lead +/-50 kb median PP.H4 / full paired-region median PP.H4; per-amplitude value is the geometric mean over AR(1) rho = 0.30/0.45/0.60",
+  "fits": [
+    {"p12": 1e-6, "slope_b": 5.0658, "exp_b_per_unit_z": 158.50, "r_squared": 0.98578, "n_points": 3, "median_ratios": [5.64, 862.88, 1786420.18]},
+    {"p12": 1e-5, "slope_b": 4.8277, "exp_b_per_unit_z": 124.92, "r_squared": 0.98296, "n_points": 3, "median_ratios": [5.32, 570.28, 930697.13]},
+    {"p12": 1e-4, "slope_b": 4.2832, "exp_b_per_unit_z": 72.47, "r_squared": 0.96501, "n_points": 3, "median_ratios": [3.59, 131.57, 160799.91]}
+  ],
+  "script": "scripts/r94_figure3.py",
+  "figure": "results/Figure3_amplitude_inflation_R94.png",
+  "scope_caveat": "Descriptive two-parameter log-linear fit to three amplitude levels (z=3.50, 4.753, 6.00) at one locus geometry (NUDT5 536-SNP backbone and fixed real pQTL vector). Not extrapolated beyond |z|=3.5-6.0 or to other peak configurations; no LD modelled (P-value-mode coloc)."
+}

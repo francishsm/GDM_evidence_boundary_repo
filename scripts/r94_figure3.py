@@ -15,7 +15,9 @@ zs = sorted(d["Z"].unique())
 
 fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(11.4, 4.35))
 
-# Panel A: median inflation ratio (geometric mean over rho, min-max error band)
+# Panel A: median inflation ratio (geometric mean over rho, min-max error band) + log-linear scaling-law fits
+fit_rows = []
+xg = np.linspace(3.30, 6.20, 60)
 for p12 in p12s:
     xs, ys, lo, hi = [], [], [], []
     for z in zs:
@@ -24,8 +26,20 @@ for p12 in p12s:
         ys.append(np.exp(np.mean(np.log(s))))
         lo.append(np.exp(np.mean(np.log(s))) - s.min())
         hi.append(s.max() - np.exp(np.mean(np.log(s))))
+    xs, ys = np.array(xs), np.array(ys)
+    b, a = np.polyfit(xs, np.log(ys), 1)
+    pred = a + b * xs
+    ss_res = ((np.log(ys) - pred) ** 2).sum()
+    ss_tot = ((np.log(ys) - np.log(ys).mean()) ** 2).sum()
+    r2 = 1 - ss_res / ss_tot
+    fit_rows.append((p12, b, np.exp(b), r2))
     ax1.errorbar(xs, ys, yerr=[lo, hi], fmt="o-", color=colors[p12], lw=2.2, ms=6,
-                 capsize=3, elinewidth=1.0, label=labels[p12])
+                 capsize=3, elinewidth=1.0,
+                 label=f"{labels[p12]}  (fit e^(b|z|), b={b:.2f}, R2={r2:.3f})")
+    ax1.plot(xg, np.exp(a + b * xg), "--", color=colors[p12], lw=1.1, alpha=0.75)
+print("scaling-law fits (p12, slope b, exp(b) per unit |z|, R2):")
+for row in fit_rows:
+    print("  p12=%.0e  b=%.4f  exp(b)=%.2f  R2=%.5f" % row)
 ax1.axvline(4.753, color="#555555", ls="--", lw=1.0, alpha=0.8)
 ax1.text(4.79, 2.0, "observed\nNUDT5\nz = 4.753", fontsize=7.5, color="#444444", va="bottom")
 ax1.set_yscale("log")
@@ -34,9 +48,9 @@ ax1.set_xticks(zs)
 ax1.set_xticklabels(["3.50", "4.753", "6.00"])
 ax1.set_xlabel("GDM lead amplitude (|z|)")
 ax1.set_ylabel("Median PP.H4 inflation, lead-centred / full (log scale)")
-ax1.set_title("A. Amplification of median PP.H4 inflation", fontsize=10)
+ax1.set_title("A. Scaling law: median inflation e^(b|z|), dashed = log-linear fit", fontsize=9.5)
 ax1.grid(alpha=0.25, which="both")
-ax1.legend(fontsize=8, loc="upper left")
+ax1.legend(fontsize=6.8, loc="upper left", framealpha=0.92)
 
 # Panel B: false H4>0.8 rate, lead-centred vs full paired region
 for p12 in p12s:

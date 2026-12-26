@@ -1,0 +1,25 @@
+{
+  "round": "R95",
+  "date": "2026-12-26",
+  "title": "Exponential scaling law for lead-centred inflation and two-step evidence-routing decision diagram",
+  "request": "User-approved ('同意上述建议') on R94 innovation/value suggestions 1 and 2",
+  "components": {
+    "scaling_law_figure3": {
+      "data": "results/r93_grid_summary.csv",
+      "fit_result": "results/r95_scaling_law.json",
+      "script": "scripts/r94_figure3.py (updated with dashed log-linear fits and fit statistics in the legend)",
+      "figure": "results/Figure3_amplitude_inflation_R94.png (updated, dashed fits added)",
+      "fits": "log(median inflation)=a+b|z|: b=5.066 (e^b=158.5x per unit |z|, R2=0.986) at p12=1e-6; b=4.828 (124.9x, R2=0.983) at 1e-5; b=4.283 (72.5x, R2=0.965) at 1e-4",
+      "caveat": "Two-parameter descriptive fit to three amplitude levels at one locus geometry; no extrapolation beyond |z|=3.5-6.0 or other peak configurations; P-value-mode coloc does not model LD.",
+      "landing": "Scales reported in the Parameter-grid generalisation paragraph and Figure 3 caption of /workspace/方法学短通讯_LeadCentredSelection_R85.docx (md5 432e3348752daec4c908dc040854bdf1, 3 figures, v8 DOI consistent)"
+    },
+    "evidence_routing_decision_figure2": {
+      "script": "scripts/r95_decision_figure.py",
+      "figure": "results/证据分流决策图_SameCohortVsReplication_R95.png",
+      "landing": "Inserted as Figure 2 with full caption in /workspace/方法学论文_英文投稿版.docx Section 4.6, immediately after the three-grade evidence-grading paragraph (md5 53ca52dc704954e21a2e9327088628da, 2 figures); cross-reference 'formalised as the two-step decision rule in Figure 2' added to the Section 6.3 R93 same-cohort fingerprint paragraph",
+      "decision_logic": "Step 1: shared underlying cohort/framework? YES -> same-cohort internal consistency via pre-registered lead x phenotype fingerprint (harmonisation and pathway directionality only; no replication/causal weight; no 11x110 Bonferroni; no grade upgrade). NO -> Step 2: full paired region + dual-trait signal-presence + symmetric selection + p12 sensitivity (+ susie_rss where LD matters)? NO -> inadmissible artifact excluded from grading (W4 0.951, GLIS3 0.9996); YES -> independent cross-framework replication (GenDiP), eligible for grade A/B upgrade and pre-registered prediction testing."
+    }
+  },
+  "governance": "No statistical result, prediction threshold or refutation criterion altered. Zenodo v8 (10.5281/zenodo.25651259) remains the current deposit; Figure 3 and Figure 2 scripts/images plus r95_scaling_law.json are mirrored in the GitHub repository and reproducible from the v8-deposited r93_grid_summary.csv.",
+  "security": "User must revoke all previously shared GitHub/Zenodo tokens."
+}
