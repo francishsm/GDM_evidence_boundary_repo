@@ -1,6 +1,6 @@
 ---
 registry: GDM_evidence_boundary_predictions
-version: 1.1
+version: 1.2
 frozen_at: 2026-12-26
 governance: thresholds_frozen_no_post_hoc_relaxation
 predictions:
@@ -64,6 +64,7 @@ predictions:
 | **Support criterion** | Full paired-region pQTL × GDM coloc remains H2/H3-dominant (PP.H4 <=0.2) with a documented signal-presence check, while eQTL × GDM coloc remains PP.H4 >=0.8. |
 | **Refutation criterion** | **One shared causal variant at both RNA and protein layers at the GDM lead** (PP.H4 >0.8) in **paired full-region tests with a documented signal-presence check on both traits**, explicitly **NOT** a lead-centred / credible-set subset restriction. Meeting this criterion refutes the transcript-layer-only boundary and promotes the protein layer in the evidence-grading matrix (§4.6). |
 | **Anti-artifact rule (R76)** | Any test whose SNP panel is restricted around one trait's lead (e.g. GDM-lead +/-50 kb) is inadmissible for refutation: under identical data and priors that rule inflates NUDT5 PP.H4 from 0.035 to 0.951 (27-fold; 0.661 at p12=1e-6), whereas pQTL-side restrictions give only 0.058–0.071 with H2 dominant. |
+| **Geometry advisory (R87/R90, advisory only — threshold unchanged)** | Exact-null simulations show lead-centred inflation is **localised to ~85–100 kb peak separation** (the NUDT5 geometry; false H4>0.8 rate 13.0% at 85 kb and 10.0% at 100 kb under p12=1e-5, Figure 2), and is zero at 25–50 kb and 150–180 kb while full paired-region H4>0.8 is 0/1,500. Reviewers testing Prediction 3 should therefore pay extra attention to high H4 values arising in this 85–100 kb band: they must be backed by paired full-region panels plus documented two-trait signal presence, not lead-centred truncation. This advisory adds **no** new criterion and does **not** modify the >0.8 full-region refutation threshold. |
 | **Power caveat (quantified in R88)** | deCODE N=35,378 detects the sentinel pQTL at P~7e-19 (effect 0.0667–0.0676 SD for MAF 0.42–0.58); at 80% power the minimum detectable per-allele effect is 0.0473–0.0479 SD at α=5e-8 (70.9% of sentinel), 0.0395–0.0401 SD at α=1e-5 (59.3%) and 0.0211–0.0213 SD at α=0.05 (31.6%). At a GDM-lead-equivalent effect (0.0357–0.0362 SD), power is 24.3% at 5e-8, 63.2% at 1e-5 and 99.7% at 0.05. Thus the negative result reflects peak separation rather than genome-wide power failure, while a residual protein effect below ~0.047 SD cannot be excluded — hence the explicit >0.8 full-region refutation threshold. |
 | **Test data / trigger** | Next public full-region cis-pQTL summary dataset (deCODE update, UKB-PPP release, or ProteoNexus reprocessing) covering NUDT5 with both-trait signal presence documented. |
 | **Registered anchors** | eQTLGen transcript layer 0.931 vs deCODE full-region pQTL 0.035 (H3=0.504, N=35,378, 536 aligned variants after 544 alignment / 537 dedup / 26 palindrome exclusion, sentinel P~7e-19, peaks ~85–100 kb apart); R76 W4 27-fold inflation; R64c GLIS3 CS-intersection H4=0.9996 with region min GWAS P=0.013 rejected as artifact. |
@@ -93,6 +94,8 @@ predictions:
 | 2026-12-26 | R87 | Exact-null simulation benchmark added to Methods Note (500 reps, p12 sensitivity; separation sweep 0–180 kb): lead-centred inflation localised to 85–100 kb; no prediction threshold changed. |
 | 2026-12-26 | R88 | Quantitative single-SNP detectability bound added to Prediction 3 power caveat (80% power: 0.0473–0.0479 SD at 5e-8 = 70.9% of sentinel); no prediction threshold changed. |
 | 2026-12-26 | R89 | Machine-readable YAML front-matter added (P1/P2/P3 id, status, frozen threshold, expected window); status remains `OPEN` for all three. |
+| 2026-12-26 | R90 | Figure 2 (peak-separation localisation) and quantitative protein-layer power bound synced into main Limitations/Conclusions, supplement R71/R76 and R85 Methods Note; no prediction threshold changed. |
+| 2026-12-26 | R91 | Non-binding geometry advisory added to Prediction 3 (85–100 kb inflation band from R87/R90 Figure 2); explicit statement that no criterion is added and the >0.8 full-region refutation threshold is unchanged; status remains `OPEN`. |
 
 ---
 

@@ -1,0 +1,27 @@
+{
+  "round": "R92",
+  "date": "2026-12-26",
+  "title": "Submission pack for the R85 Methods Note: cover letter body + recommended-referee selection notes + pre-submission consistency audit",
+  "request": "User-approved ('同意'): assist with the R85 cover letter and recommended-referee points",
+  "deliverable": "/workspace/投稿信_R85方法学短通讯_正文与审稿人要点.docx",
+  "md5": "6a3d5a528105ab5b3175d14a997ce1de",
+  "part_1_cover_letter": {
+    "target_journal_suggestion": "Frontiers in Genetics (Statistical Genetics and Methodology, Methods Note / Brief Research Report); alternatives: Briefings in Bioinformatics, PLOS Computational Biology, Genetic Epidemiology",
+    "core_results": ["W0/W1 paired-region H4=0.0353", "W4 GDM-lead +/-50 kb H4=0.9512 (27-fold)", "0.6608 at p12=1e-6", "pQTL-side 0.058-0.071 H2 dominant", "500-rep exact-null: full-region 0/1,500 H4>0.8; 56.8% false H4>0.8 at p12=1e-4", "85-100 kb localisation 13.0%/10.0%", "GLIS3 H4=0.9996 with min GWAS P=0.013", "80%-power bound 0.0473-0.0479 SD = 70.9% of sentinel"],
+    "disclosures": ["four minimum reporting checks", "coloc.abf P-value mode ignores LD", "W0/W1 is paired-region subset control not genuine 2-Mb two-sided contrast", "no direct UKB-PPP quantification (Synapse-gated)", "shared NUDT5 control data with companion main manuscript (R71/R76) and methods paper (4.6, 6.3) with cross-citation", "Zenodo concept DOI 10.5281/zenodo.25612117 (v7 10.5281/zenodo.25629179) + GitHub mirror", "raw 953 MB deCODE protein file stays local"],
+    "pending_author_fields": ["full names/affiliations/corresponding email", "journal/section", "COI / not-under-consideration / approval declaration"]
+  },
+  "part_2_referee_notes": {
+    "integrity_rule": "No reviewer names, affiliations or emails invented; authors must verify real candidates themselves",
+    "profiles": ["A: Bayesian colocalisation / ABF & SuSiE-coloc method developers", "B: large-scale pQTL / plasma proteomics statistical geneticists", "C: fine-mapping / selection-bias calibration benchmark researchers", "D: genetic epidemiology / metabolic or pregnancy-trait genetics (balancing reviewer)"],
+    "search_strategy": "trace R85 refs 1-3, PubMed/Google Scholar queries on coloc credible-set selection bias, SuSiE-coloc benchmarking, pQTL false-positive colocalisation",
+    "coi_exclusions": ["Tian/Li/He team authors, collaborators, co-affiliates", "contributors of Gu 2025 GDM, FinnGen R13, eQTLGen or deCODE pQTL data", "co-authors within last 3 years", "competing NUDT5/GDM protein-layer claim under review"],
+    "system_fields_template": "4-row empty table (full name, institution, institutional email, profile A-D, suggested role, COI check passed)"
+  },
+  "pre_submission_consistency_audit": {
+    "files_checked": ["投稿稿件_Frontiers英文稿_压缩投稿版.docx (19373ef286)", "投稿稿件_Frontiers英文稿_补充材料.docx (23f3a5585d)", "方法学论文_英文投稿版.docx (09879a4eed)", "方法学短通讯_LeadCentredSelection_R85.docx (5c308b487e)", "投稿信_Frontiers_正文版.docx (8a26b2624d)"],
+    "result": "DOIs, frozen key numbers, R85 two figures and author order Tian -> Li -> He consistent across all files; P1/P2/P3 all OPEN and no prediction threshold changed",
+    "unchanged_statistical_results": true
+  },
+  "deposit_scope_note": "Cover letter .docx is a submission artifact, not part of the Zenodo code/derived-results deposit; Zenodo v7 remains authoritative. R92 registered in GitHub audit repository only."
+}

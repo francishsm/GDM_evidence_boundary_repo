@@ -297,6 +297,8 @@ Explicit boundaries (do not over-read these results):
 | R88 | Quantitative single-SNP detectability bound for NUDT5 protein layer (80% power: 0.0473–0.0479 SD at 5e-8 = 70.9% of sentinel); landed as Table 5 + Figure 1 and Prediction 3 power caveat | `R88_protein_layer_power.json` |
 | R89 | Machine-readable YAML front-matter on `predictions_registry.md` (P1/P2/P3 id, status, frozen threshold, expected window) | `R89_registry_machine_readable.json` |
 | R90 | Figure 2 (85–100 kb localisation dual curve) + quantitative protein-layer power bound synced into main Limitations/Conclusions, supplement R71/R76 and R85 Methods Note | `R90_figure2_and_power_sync.json` |
+| R91 | Non-binding 85–100 kb geometry advisory added to Prediction 3 in `predictions_registry.md` (v1.2); no threshold changed, P1/P2/P3 remain `OPEN` | `R91_prediction3_geometry_advisory.json` |
+| R92 | Submission pack for the R85 Methods Note: cover-letter body + recommended-referee selection notes (no invented names/emails) + cross-file consistency audit | `R92_methods_note_submission_pack.json` |
 
 8. **Duplicate-publication boundary closed (R47 -> R81)**: the English main
    (`投稿稿件_Frontiers英文稿_压缩投稿版.docx`) is the sole submission version;

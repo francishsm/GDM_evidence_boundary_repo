@@ -1,0 +1,20 @@
+{
+  "round": "R91",
+  "date": "2026-12-26",
+  "title": "Non-binding geometry advisory on Prediction 3 in predictions_registry.md (85-100 kb inflation band)",
+  "request": "User-approved ('同意'): add a geometry hint to Prediction 3 using Figure 2 so future reviewers know high H4 in the 85-100 kb band needs extra scrutiny, without changing any threshold",
+  "file": "predictions_registry.md",
+  "version_before": "1.1",
+  "version_after": "1.2",
+  "changes": [
+    "front-matter version 1.1 -> 1.2",
+    "Prediction 3 table: added 'Geometry advisory (R87/R90, advisory only - threshold unchanged)' row citing the exact-null localisation: false H4>0.8 rate 13.0% at 85 kb, 10.0% at 100 kb (p12=1e-5), zero at 25-50 kb and 150-180 kb, full paired-region 0/1,500; requires paired full-region panels plus documented two-trait signal presence, not lead-centred truncation",
+    "Update log: appended R90 and R91 entries"
+  ],
+  "governance_check": {
+    "criteria_added": false,
+    "thresholds_modified": false,
+    "prediction_status": "P1/P2/P3 all remain OPEN",
+    "refutation_threshold_P3_unchanged": "PP.H4 >0.8 in paired full-region tests with documented signal-presence check on both traits; lead-centred subsets inadmissible"
+  }
+}
