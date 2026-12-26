@@ -276,6 +276,25 @@ Explicit boundaries (do not over-read these results):
    evidence grading (only full paired-region coloc with a documented
    signal-presence check may raise a molecular-layer grade; R64c GLIS3
    CS-intersection H4=0.9996 with min GWAS P=0.013 is rejected as an artifact).
-   The compressed main manuscript is unchanged (md5
-   `7ac21c2f3b355fa4388a01d94f15f64c`).
+   As of R77 the compressed main manuscript was unchanged (md5
+   `7ac21c2f3b355fa4388a01d94f15f64c`); the subsequent R79/R80 edits are
+   registered in Section 9.
 
+
+## 9. R79–R81 final manuscript consistency and duplicate-publication boundary
+
+| Round | Change | Registry file in `results/` |
+|---|---|---|
+| R79 | P0 version-reference sync (concept doi `10.5281/zenodo.25612117`, latest v7 `10.5281/zenodo.25629179`; main Data/Code availability R41–R44 -> R71–R78) + NUDT5 cross-layer cross-reference in Limitations | `R79_p0_manuscript_sync_fix.json` |
+| R80 | Discussion 4.1 upgraded to "Three falsifiable predictions", adding (3) falsifiable molecular-layer stratification prediction (excludes lead-centred subsets) | `R80_discussion_layered_prediction.json` |
+| R81 | P0 item 3: Chinese manuscript author order harmonised to Tian -> Li -> He (He corresponding, co-first removed) and archive-only / same-source declaration inserted; no statistical content changed | `R81_cn_manuscript_archive_harmonisation.json` |
+
+8. **Duplicate-publication boundary closed (R47 -> R81)**: the English main
+   (`投稿稿件_Frontiers英文稿_压缩投稿版.docx`) is the sole submission version;
+   the two Chinese files (`论文正文_中文压缩版.docx` and
+   `原创论文_跨表型整合与跨族群独立复制_糖代谢靶点.docx`) are **two forms of
+   ONE manuscript**, treated as archive/coursework carriers only and explicitly
+   declared not for independent journal submission or co-submission. The methods
+   paper remains a LOW-overlap independent companion (mutual citation). All
+   P0 items are now closed; remaining open items are P1/P2 honest-boundary
+   disclosures (Section 7) and the deferred proposal ② (R75).

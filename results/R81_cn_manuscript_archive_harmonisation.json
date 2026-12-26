@@ -1,0 +1,47 @@
+{
+  "round": "R81",
+  "date": "2026-12-26",
+  "title": "Harmonise Chinese manuscript author order and declare archive-only status (P0 item 3 closure)",
+  "request": "User decisions via explicit choice: (1) author order aligned to main English manuscript (Tian -> Li -> He, He corresponding, no co-first) ; (2) Chinese manuscripts retained as archive/coursework载体 only, NOT for journal submission",
+  "r47_findings_confirmed": {
+    "cn_vs_sister": "SAME manuscript in two forms: 1200-char abstract prefix verbatim identical, conclusion paragraph verbatim identical, entity overlap 100% (GCST 14/14, rs 28/28, PMID 8/8, genes 12/12); must be treated as ONE manuscript",
+    "cn_sister_vs_main": "same study/data/core conclusions, Chinese-language snapshot of main at ~R38-R40 stage; main-only advances (SuSiEx, HKDC1 six-stage chain, two-layer negative control, dual-candidate PIP/ASE, R41-R80) absent",
+    "author_conflict_before": "main_en = Jinhua Tian1, Hongming Li1, Songming He1,* (He correspondence); both CN = 何松明1,*、田金华1,*、李虹明1 (He/Tian co-first, He correspondence)"
+  },
+  "backup": {
+    "dir": "/workspace/存档_R81_中文稿归档前_20261226_0855/",
+    "cn_compressed_md5_before": "84fbb17c2a490fa2693af630ce49d958",
+    "sister_cn_md5_before": "d47a767d0cab7a72eea56905e8b745c1"
+  },
+  "edits": {
+    "files": [
+      "/workspace/论文正文_中文压缩版.docx",
+      "/workspace/原创论文_跨表型整合与跨族群独立复制_糖代谢靶点.docx"
+    ],
+    "author_line_before": "作者：何松明1,*、田金华1,*、李虹明1。* 两位为共同第一作者（equal contribution）。",
+    "author_line_after": "作者：田金华1、李虹明1、何松明1,*。* 通讯作者（corresponding author）。",
+    "sister_title_byline_before": "何松明1,*　田金华1,*　李虹明1　（* 共同第一作者；通讯作者：何松明）",
+    "sister_title_byline_after": "田金华1　李虹明1　何松明1,*　（* 通讯作者：何松明）",
+    "corresponding_unchanged": "何松明, francishsm@qq.com, ORCID 0009-0000-0104-4433 (identical to main English Songming He*)",
+    "added_section": "归档与同源声明: archive-only Chinese-language counterpart of the English main manuscript (Frontiers in Endocrinology; Zenodo concept doi 10.5281/zenodo.25612117, github.com/francishsm/GDM_evidence_boundary_repo), ~R38-R40 snapshot; the two Chinese files are two forms of ONE manuscript, for thesis/Chinese achievement archiving only, NOT for independent journal submission and NOT to be co-submitted with the English main or with each other; author order harmonised to Tian, Li, He (He correspondence)",
+    "cover_letter_heading_suffix": "（历史留存；本稿当前仅作存档，不投递）",
+    "no_statistical_content_changed": true
+  },
+  "verification": {
+    "old_author_strings_residual": 0,
+    "new_author_line_count_each": 1,
+    "sister_new_byline_count": 1,
+    "archive_declaration_count_each": 1,
+    "key_numbers_intact_each": ["H4=0.931", "0.900", "184 个", "11 个"],
+    "cn_compressed_md5_after": "25ddf1c104d51c2222ac8bbdb222611e",
+    "sister_cn_md5_after": "c0c50a353fe1399f3ed9bf31f7b67659"
+  },
+  "duplicate_publication_boundary": {
+    "submission_ready_english_main": "投稿稿件_Frontiers英文稿_压缩投稿版.docx (single submission version)",
+    "archive_only_cn": "two forms of one manuscript (compressed + fuller sister); not to be submitted",
+    "independent_companion": "方法学论文_英文投稿版.docx (LOW overlap, may be submitted independently with mutual citation per R47)",
+    "p0_all_closed": true
+  },
+  "deposit_scope_note": "Manuscript .docx files are not part of the Zenodo code/derived-results deposit; Zenodo v7 remains authoritative for code and derived tables. R81 registered in GitHub audit repository only.",
+  "security_note": "GitHub token ghp_SHomBl... used for push; revoke after use per prior safety advice."
+}
