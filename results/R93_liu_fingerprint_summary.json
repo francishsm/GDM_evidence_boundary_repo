@@ -1,0 +1,106 @@
+{
+ "phenotypes": {
+  "birth_weight": {
+   "accession": "GCST90837223",
+   "n_eval": 11,
+   "same_direction": 7,
+   "nominal_p": 3,
+   "gws_p": 1,
+   "rsids": [
+    "rs10466351",
+    "rs10487796",
+    "rs10758593",
+    "rs10795945",
+    "rs149336329",
+    "rs2233580",
+    "rs2882298",
+    "rs35859536",
+    "rs4148646",
+    "rs6113722",
+    "rs9348441"
+   ]
+  },
+  "pregnancy_BMI": {
+   "accession": "GCST90837224",
+   "n_eval": 11,
+   "same_direction": 4,
+   "nominal_p": 4,
+   "gws_p": 0,
+   "rsids": [
+    "rs10466351",
+    "rs10487796",
+    "rs10758593",
+    "rs10795945",
+    "rs149336329",
+    "rs2233580",
+    "rs2882298",
+    "rs35859536",
+    "rs4148646",
+    "rs6113722",
+    "rs9348441"
+   ]
+  },
+  "fasting_plasma_glucose": {
+   "accession": "GCST90837241",
+   "n_eval": 11,
+   "same_direction": 9,
+   "nominal_p": 9,
+   "gws_p": 6,
+   "rsids": [
+    "rs10466351",
+    "rs10487796",
+    "rs10758593",
+    "rs10795945",
+    "rs149336329",
+    "rs2233580",
+    "rs2882298",
+    "rs35859536",
+    "rs4148646",
+    "rs6113722",
+    "rs9348441"
+   ]
+  },
+  "GDM_same_cohort": {
+   "accession": "GCST90837243",
+   "n_eval": 11,
+   "same_direction": 11,
+   "nominal_p": 11,
+   "gws_p": 6,
+   "rsids": [
+    "rs10466351",
+    "rs10487796",
+    "rs10758593",
+    "rs10795945",
+    "rs149336329",
+    "rs2233580",
+    "rs2882298",
+    "rs35859536",
+    "rs4148646",
+    "rs6113722",
+    "rs9348441"
+   ]
+  },
+  "HbA1c_pregnancy": {
+   "accession": "GCST90837246",
+   "n_eval": 11,
+   "same_direction": 11,
+   "nominal_p": 9,
+   "gws_p": 3,
+   "rsids": [
+    "rs10466351",
+    "rs10487796",
+    "rs10758593",
+    "rs10795945",
+    "rs149336329",
+    "rs2233580",
+    "rs2882298",
+    "rs35859536",
+    "rs4148646",
+    "rs6113722",
+    "rs9348441"
+   ]
+  }
+ },
+ "n_rows": 55,
+ "boundary": "Same-cohort internal consistency (Liu 2026 NIPT framework overlaps Gu 2025 discovery); NOT independent replication, NOT causal inference."
+}

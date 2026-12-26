@@ -1,0 +1,48 @@
+{
+  "round": "R93",
+  "date": "2026-12-26",
+  "title": "P0/P1/P2 strengthening and repair batch: LD-aware cross-check, Liu 2026 minimal fingerprint, parameter-grid generalisation, manuscript alignment and v8 deposit",
+  "request": "User-approved ('完成上述补偿和修补的部分，尽量引入新数据或替代数据') with Zenodo token; GitHub token not supplied (401)",
+  "token_scope": "Zenodo only; GitHub push deferred pending a valid GitHub token; earlier tokens must be revoked by the user",
+  "components": {
+    "P1_4_ld_aware_susie_recheck": {
+      "scripts": "scripts/r93_susie_recheck.R",
+      "result": "results/r93_susie_recheck.csv",
+      "data": "rsID-aligned 1000G LD matrices (NUDT5/MYO5C/KCNJ11/GLIS3/CDKAL1; 186/115/145/86/193 SNPs) x aligned4susie_*; susie_rss + coloc.susie at L=1,2,3, check_R=FALSE",
+      "finding": "NUDT5, MYO5C, KCNJ11: GWAS side forms no stable credible set at converged L (cs1=0), so coloc.susie returns no supported PP.H4; GLIS3 L=1 PP.H4=0.0183, CDKAL1 L=1 PP.H4=0.000795; higher L frequently non-convergent. High P-value-mode H4 (NUDT5 0.931, MYO5C 0.904) is NOT corroborated by LD-aware SuSiE-coloc. Consistent with R11 prior-independent BF4/BF3 (7/7 < 1) and main-manuscript 'no robust mechanistic evidence' boundary.",
+      "statistical_results_changed": false
+    },
+    "P1_6_liu2026_minimal_fingerprint": {
+      "scripts": "scripts/r93_liu_fingerprint.py",
+      "result": "results/r93_liu_fingerprint.tsv",
+      "summary": "results/R93_liu_fingerprint_summary.json",
+      "new_data": "Liu 2026 Chinese pregnancy GWAS (5 full-summary files already downloaded, md5-verified in R73): GCST90837223 birth_weight (n=77084), GCST90837224 pregnancy_BMI (n=106875), GCST90837241 fasting_plasma_glucose (n=56665), GCST90837243 GDM (n=77566), GCST90837246 HbA1c (n=66799)",
+      "finding": "11/11 discovery leads present and rsID+allele-aligned (OK) in all 5 traits (55 rows). Same-direction with discovery GDM risk allele: FPG 9/11 (9 nominal, 6 GWS), HbA1c 11/11 (9 nominal, 3 GWS), GDM 11/11 (11 nominal, 6 GWS), birth_weight 7/11 (3 nominal, 1 GWS), pregnancy_BMI 4/11 (4 nominal, 0 GWS). Reproduces the R72 glycaemic-over-adiposity directionality and closes R75 proposal-2 minimal-fingerprint request without launching the 110-phenotype scan.",
+      "boundary": "Same-cohort internal consistency ONLY (Liu 2026 NIPT framework overlaps Gu 2025 discovery); NOT independent replication, NOT causal inference, no 11x110 Bonferroni."
+    },
+    "P2_7_parameter_grid_generalisation": {
+      "scripts": "scripts/r93_grid_generalisation.R",
+      "results": ["results/r93_grid_summary.csv", "results/r93_grid_generalisation.csv"],
+      "design": "27 conditions (GDM lead amplitude z=3.50/4.753/6.00 x AR1 rho=0.30/0.45/0.60 x p12=1e-6/1e-5/1e-4) x 200 replicates exact null; real NUDT5 pQTL vector and 536-SNP backbone fixed; FULL paired region vs GDM-lead +/-50 kb",
+      "finding": "FULL P(PP.H4>0.8) <= 0.010 in all 27 conditions; lead-centred median inflation 3.5-5.9x (z=3.50), 74-1901x (observed z=4.753), 8.1e4-2.6e6x (z=6.00); at p12=1e-4 lead-centred false H4>0.8 rate 0.23-0.72 increasing with lead amplitude. Inflation is a robust amplitude-dependent property, not a tuning artefact.",
+      "landing": "Added as 'Parameter-grid generalisation (R93)' and 'LD-aware cross-check (R93)' paragraphs in R85 Methods Note Section 4"
+    },
+    "P0_2_manuscript_alignment": {
+      "targets": ["投稿信_Frontiers_正文版.docx", "审稿回应预置模板_Frontiers_R84.docx"],
+      "changes": "synced R87-R92 exact-null benchmark, 85-100 kb geometry localisation and R88 quantitative power bound into the cover-letter prediction paragraph and the R84 reviewer-response template; version trail R76-R81 -> R76-R93 where applicable",
+      "statistical_results_changed": false
+    },
+    "P0_3_r85_authorship": {
+      "file": "/workspace/方法学短通讯_LeadCentredSelection_R85.docx",
+      "md5": "094d787e4f2904eb1e99e445b45a8f93",
+      "change": "full author names, affiliation and correspondence inserted verbatim from main manuscript: Jinhua Tian, Hongming Li, Songming He (He corresponding, francishsm@qq.com, ORCID 0009-0000-0104-4433); two figures + R93 paragraphs retained"
+    },
+    "P0_1_P2_8_zenodo_v8": {
+      "status": "see R93_zenodo_v8_deposit.json",
+      "content": "v8 adds all R79-R93 registries, scripts, figures and derived tables missing from v7, closing the reproducibility gap between the manuscript Data/Code availability claim and the live deposit; concept DOI 10.5281/zenodo.25612117",
+      "prediction_registry_timestamp": "predictions_registry.md v1.2 frozen_at 2026-12-26 anchored to v8 deposit"
+    }
+  },
+  "governance": "No prediction threshold, refutation criterion or main-manuscript statistical result altered. Prediction 3 anti-artifact rule unchanged; R93 grid further strengthens it.",
+  "pending": ["GitHub push of the 15+ local commits (new GitHub token required)", "User revocation of all previously shared tokens"]
+}
