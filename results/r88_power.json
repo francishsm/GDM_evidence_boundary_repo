@@ -1,0 +1,70 @@
+{
+  "N": 35378,
+  "z_sentinel_at_7e-19": 8.874894080211071,
+  "z_gdm_lead_at_2e-6": 4.753424308822899,
+  "by_maf": {
+    "f=0.42": {
+      "MAF": 0.42,
+      "SE_beta_SD": 0.007616925737529208,
+      "beta_sentinel_SD": 0.06759940913740531,
+      "beta_gdm_lead_SD": 0.03620647995927012,
+      "min_detectable_effect_80pct": {
+        "genome-wide 5e-8": 0.047932793214755944,
+        "locus 1e-5": 0.04005584829542375,
+        "nominal 0.05": 0.02133946655372605
+      },
+      "min_detectable_as_fraction_of_sentinel": {
+        "genome-wide 5e-8": 0.7090711860709581,
+        "locus 1e-5": 0.5925473137495123,
+        "nominal 0.05": 0.3156753413384218
+      },
+      "power_at_gdm_lead_effect": {
+        "genome-wide 5e-8": 0.24262420476017937,
+        "locus 1e-5": 0.6316591620121166,
+        "nominal 0.05": 0.9973926287284793
+      }
+    },
+    "f=0.50": {
+      "MAF": 0.5,
+      "SE_beta_SD": 0.007518796992481203,
+      "beta_sentinel_SD": 0.06672852691888023,
+      "beta_gdm_lead_SD": 0.035740032397164646,
+      "min_detectable_effect_80pct": {
+        "genome-wide 5e-8": 0.04731527572713825,
+        "locus 1e-5": 0.0395398093762445,
+        "nominal 0.05": 0.02106455051212758
+      },
+      "min_detectable_as_fraction_of_sentinel": {
+        "genome-wide 5e-8": 0.7090711860709579,
+        "locus 1e-5": 0.5925473137495123,
+        "nominal 0.05": 0.31567534133842173
+      },
+      "power_at_gdm_lead_effect": {
+        "genome-wide 5e-8": 0.2426242047601791,
+        "locus 1e-5": 0.6316591620121162,
+        "nominal 0.05": 0.9973926287284793
+      }
+    },
+    "f=0.58": {
+      "MAF": 0.58,
+      "SE_beta_SD": 0.007616925737529208,
+      "beta_sentinel_SD": 0.06759940913740531,
+      "beta_gdm_lead_SD": 0.03620647995927012,
+      "min_detectable_effect_80pct": {
+        "genome-wide 5e-8": 0.047932793214755944,
+        "locus 1e-5": 0.04005584829542375,
+        "nominal 0.05": 0.02133946655372605
+      },
+      "min_detectable_as_fraction_of_sentinel": {
+        "genome-wide 5e-8": 0.7090711860709581,
+        "locus 1e-5": 0.5925473137495123,
+        "nominal 0.05": 0.3156753413384218
+      },
+      "power_at_gdm_lead_effect": {
+        "genome-wide 5e-8": 0.24262420476017937,
+        "locus 1e-5": 0.6316591620121166,
+        "nominal 0.05": 0.9973926287284793
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "round": "R87",
+  "date": "2026-12-26",
+  "title": "Exact-null simulation benchmark generalising the R76 lead-centred subset-selection inflation",
+  "request": "User-approved ('同意'): add simulation benchmark and appendix table to the R85 Methods Note",
+  "design": "Real NUDT5 W0 backbone (536 SNPs, real pQTL p-values, MAFs, positions, N_pqtl=35378, N_gwas=79869, s=12024/79869) held fixed; independent GDM association field regenerated (single lead z=4.753 at rs4747971 chr10:12,261,372 + AR1 rho=0.45 background noise) so the null of NO shared causal variant is exact by construction. coloc.abf P-value mode, p1=p2=1e-4, p12 in {1e-6,1e-5,1e-4}; seed 20261226. FULL=536 SNPs vs real W4=262 SNPs (GDM lead +/-50 kb).",
+  "part_A_exact_null_500_reps": {
+    "p12=1e-6": {"FULL_median": 0.0001, "FULL_mean": 0.0005, "FULL_P_H4_gt_0.8": 0.000, "SUB_median": 0.0601, "SUB_mean": 0.0711, "SUB_P_H4_gt_0.8": 0.000, "median_inflation": 829.2, "mean_inflation": 151.5},
+    "p12=1e-5": {"FULL_median": 0.0007, "FULL_mean": 0.0046, "FULL_P_H4_gt_0.8": 0.000, "SUB_median": 0.3899, "SUB_mean": 0.3668, "SUB_P_H4_gt_0.8": 0.000, "median_inflation": 538.6, "mean_inflation": 79.8},
+    "p12=1e-4": {"FULL_median": 0.0072, "FULL_mean": 0.0391, "FULL_P_H4_gt_0.8": 0.000, "SUB_median": 0.8647, "SUB_mean": 0.7572, "SUB_P_H4_gt_0.8": 0.568, "median_inflation": 120.2, "mean_inflation": 19.3}
+  },
+  "part_B_separation_sweep_200_reps_p12_1e5": [
+    {"sep_kb": 0, "n_sub": 109, "FULL_median": 0.5656, "FULL_P_gt_0.8": 0.370, "SUB_median": 0.5661, "SUB_mean": 0.5878, "SUB_P_gt_0.8": 0.370, "note": "coincident peak centres, not interpreted as FPR"},
+    {"sep_kb": 25, "n_sub": 143, "FULL_median": 0.0000, "FULL_P_gt_0.8": 0.000, "SUB_median": 0.0000, "SUB_mean": 0.0018, "SUB_P_gt_0.8": 0.000},
+    {"sep_kb": 50, "n_sub": 188, "FULL_median": 0.0072, "FULL_P_gt_0.8": 0.000, "SUB_median": 0.0045, "SUB_mean": 0.0080, "SUB_P_gt_0.8": 0.000},
+    {"sep_kb": 85, "n_sub": 242, "FULL_median": 0.0001, "FULL_P_gt_0.8": 0.000, "SUB_median": 0.0371, "SUB_mean": 0.2487, "SUB_P_gt_0.8": 0.130},
+    {"sep_kb": 100, "n_sub": 282, "FULL_median": 0.0003, "FULL_P_gt_0.8": 0.000, "SUB_median": 0.1918, "SUB_mean": 0.3161, "SUB_P_gt_0.8": 0.100},
+    {"sep_kb": 150, "n_sub": 338, "FULL_median": 0.0001, "FULL_P_gt_0.8": 0.000, "SUB_median": 0.0052, "SUB_mean": 0.0054, "SUB_P_gt_0.8": 0.000},
+    {"sep_kb": 180, "n_sub": 229, "FULL_median": 0.0000, "FULL_P_gt_0.8": 0.000, "SUB_median": 0.0080, "SUB_mean": 0.0098, "SUB_P_gt_0.8": 0.000}
+  ],
+  "key_finding": "Under an exact null, full paired-region coloc never exceeded PP.H4>0.8 in 1,500 runs; lead-centred subsetting inflated median PP.H4 by 120-829x and gave false H4>0.8 in 56.8% at p12=1e-4. The inflation is geometrically localised to ~85-100 kb peak separation (the NUDT5 geometry), where the rival peak's main signal is truncated while its residual tail remains inside the lead window.",
+  "rigour_boundaries": [
+    "P-value-mode coloc.abf does not use LD; no LD matrix modelled in simulation either",
+    "Real pQTL vector and 536-SNP backbone held fixed, only GDM field resampled: exact null for this locus geometry, not exhaustive over all peak shapes / effect sizes / sample sizes",
+    "0-kb coincident-peak row not interpreted as false-positive rate because p-value-only coloc cannot distinguish one shared variant from two coincident independent variants",
+    "No prediction threshold in predictions_registry.md was changed"
+  ],
+  "files": ["scripts/r87_benchmark.R", "results/r87_main_null.csv", "results/r87_separation_sweep.csv"],
+  "landing": "Tables 3 and 4 and Section 4 of /workspace/方法学短通讯_LeadCentredSelection_R85.docx (md5 29f2345f87521c45a7a67237ef8dd130)"
+}

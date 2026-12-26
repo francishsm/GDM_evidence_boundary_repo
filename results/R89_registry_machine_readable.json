@@ -1,0 +1,9 @@
+{
+  "round": "R89",
+  "date": "2026-12-26",
+  "title": "Machine-readable YAML front-matter for the pre-registered predictions registry",
+  "request": "User-approved ('同意'): make predictions_registry.md machine-readable with frozen status/threshold fields",
+  "file": "/workspace/GDM_evidence_boundary_repo/predictions_registry.md",
+  "front_matter": {"registry": "GDM_evidence_boundary_predictions", "version": "1.1", "frozen_at": "2026-12-26", "governance": "thresholds_frozen_no_post_hoc_relaxation", "predictions": ["P1 OPEN", "P2 OPEN", "P3 OPEN"]},
+  "integrity": "All three refutation thresholds unchanged from R80/R84; R87/R88 added supporting benchmark and power-bound evidence only; update log extended with R87/R88/R89."
+}

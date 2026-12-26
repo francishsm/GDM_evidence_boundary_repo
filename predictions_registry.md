@@ -1,3 +1,26 @@
+---
+registry: GDM_evidence_boundary_predictions
+version: 1.1
+frozen_at: 2026-12-26
+governance: thresholds_frozen_no_post_hoc_relaxation
+predictions:
+  - id: P1
+    name: source_dependence_of_transcript_layer_coloc_flip
+    status: OPEN
+    refutation_threshold: "PP.H4 >=0.8 or <0.1 stable across >=3 genuinely independent GDM GWAS x cis-eQTL pairs"
+    expected_window: "2026-2028"
+  - id: P2
+    name: GDM_specific_effect_vs_shared_architecture
+    status: OPEN
+    refutation_threshold: "GDM-specific component >20% of total effect in larger independent East Asian GDM GWAS"
+    expected_window: "2027-2029"
+  - id: P3
+    name: NUDT5_transcript_positive_protein_negative_layer_stratification
+    status: OPEN
+    refutation_threshold: "one shared causal variant at RNA and protein layers at the GDM lead (PP.H4 >0.8) in paired full-region tests with documented signal-presence check on both traits; lead-centred subsets inadmissible"
+    expected_window: "2026-2029"
+---
+
 # Predictions Registry — GDM Evidence-Boundary Programme
 
 **Status format:** `OPEN` (awaiting test data) · `SUPPORTED` (pre-registered criterion met) · `REFUTED` (pre-registered criterion met in the opposite direction) · `DEFERRED` (data not yet accessible)
@@ -41,7 +64,7 @@
 | **Support criterion** | Full paired-region pQTL × GDM coloc remains H2/H3-dominant (PP.H4 <=0.2) with a documented signal-presence check, while eQTL × GDM coloc remains PP.H4 >=0.8. |
 | **Refutation criterion** | **One shared causal variant at both RNA and protein layers at the GDM lead** (PP.H4 >0.8) in **paired full-region tests with a documented signal-presence check on both traits**, explicitly **NOT** a lead-centred / credible-set subset restriction. Meeting this criterion refutes the transcript-layer-only boundary and promotes the protein layer in the evidence-grading matrix (§4.6). |
 | **Anti-artifact rule (R76)** | Any test whose SNP panel is restricted around one trait's lead (e.g. GDM-lead +/-50 kb) is inadmissible for refutation: under identical data and priors that rule inflates NUDT5 PP.H4 from 0.035 to 0.951 (27-fold; 0.661 at p12=1e-6), whereas pQTL-side restrictions give only 0.058–0.071 with H2 dominant. |
-| **Power caveat** | deCODE N=35,378 detects the sentinel pQTL at P~7e-19; the negative result reflects peak separation, not genome-wide power failure. A modest protein effect at the GDM peak cannot be excluded, hence the explicit >0.8 full-region refutation threshold. |
+| **Power caveat (quantified in R88)** | deCODE N=35,378 detects the sentinel pQTL at P~7e-19 (effect 0.0667–0.0676 SD for MAF 0.42–0.58); at 80% power the minimum detectable per-allele effect is 0.0473–0.0479 SD at α=5e-8 (70.9% of sentinel), 0.0395–0.0401 SD at α=1e-5 (59.3%) and 0.0211–0.0213 SD at α=0.05 (31.6%). At a GDM-lead-equivalent effect (0.0357–0.0362 SD), power is 24.3% at 5e-8, 63.2% at 1e-5 and 99.7% at 0.05. Thus the negative result reflects peak separation rather than genome-wide power failure, while a residual protein effect below ~0.047 SD cannot be excluded — hence the explicit >0.8 full-region refutation threshold. |
 | **Test data / trigger** | Next public full-region cis-pQTL summary dataset (deCODE update, UKB-PPP release, or ProteoNexus reprocessing) covering NUDT5 with both-trait signal presence documented. |
 | **Registered anchors** | eQTLGen transcript layer 0.931 vs deCODE full-region pQTL 0.035 (H3=0.504, N=35,378, 536 aligned variants after 544 alignment / 537 dedup / 26 palindrome exclusion, sentinel P~7e-19, peaks ~85–100 kb apart); R76 W4 27-fold inflation; R64c GLIS3 CS-intersection H4=0.9996 with region min GWAS P=0.013 rejected as artifact. |
 | **Expected window** | 2026–2029 (contingent on full-summary pQTL access; Synapse-gated UKB-PPP remains deferred). |
@@ -67,6 +90,9 @@
 | 2026-12-26 | R80 | Three falsifiable predictions frozen in main manuscript Discussion 4.1. |
 | 2026-12-26 | R84 | Predictions anchored to the three most likely reviewer objections in the response template. |
 | 2026-12-26 | R86 | Registry created; all three predictions `OPEN`; no post-hoc threshold changes. |
+| 2026-12-26 | R87 | Exact-null simulation benchmark added to Methods Note (500 reps, p12 sensitivity; separation sweep 0–180 kb): lead-centred inflation localised to 85–100 kb; no prediction threshold changed. |
+| 2026-12-26 | R88 | Quantitative single-SNP detectability bound added to Prediction 3 power caveat (80% power: 0.0473–0.0479 SD at 5e-8 = 70.9% of sentinel); no prediction threshold changed. |
+| 2026-12-26 | R89 | Machine-readable YAML front-matter added (P1/P2/P3 id, status, frozen threshold, expected window); status remains `OPEN` for all three. |
 
 ---
 

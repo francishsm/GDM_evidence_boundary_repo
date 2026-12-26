@@ -1,0 +1,29 @@
+{
+  "round": "R88",
+  "date": "2026-12-26",
+  "title": "Quantitative detectability boundary for the negative NUDT5 deCODE protein-layer result",
+  "request": "User-approved ('同意'): convert the qualitative power caveat on Prediction 3 into a quantitative minimum-detectable-effect bound",
+  "method": "Single-SNP additive standardised quantitative-trait power: SE(beta) = 1/sqrt(N*2f*(1-f)), N=35378, deCODE NUDT5-region MAF f in [0.42,0.58]; two-sided alpha in {5e-8, 1e-5, 0.05}; 80% power; sentinel P~7e-19 -> |z|=8.8749; GDM-lead P~2e-6 -> |z|=4.7534.",
+  "results": {
+    "f=0.50": {
+      "SE_beta_SD": 0.0075188,
+      "beta_sentinel_SD": 0.0667285,
+      "beta_gdm_lead_SD": 0.0357400,
+      "min_detectable_80pct": {"5e-8": 0.0473153, "1e-5": 0.0395398, "0.05": 0.0210646},
+      "fraction_of_sentinel": {"5e-8": 0.7091, "1e-5": 0.5925, "0.05": 0.3157},
+      "power_at_gdm_lead_effect": {"5e-8": 0.2426, "1e-5": 0.6317, "0.05": 0.9974}
+    },
+    "f=0.42_and_0.58": {
+      "SE_beta_SD": 0.0076169,
+      "beta_sentinel_SD": 0.0675994,
+      "beta_gdm_lead_SD": 0.0362065,
+      "min_detectable_80pct": {"5e-8": 0.0479328, "1e-5": 0.0400558, "0.05": 0.0213395},
+      "fraction_of_sentinel": {"5e-8": 0.7091, "1e-5": 0.5925, "0.05": 0.3157},
+      "power_at_gdm_lead_effect": {"5e-8": 0.2426, "1e-5": 0.6317, "0.05": 0.9974}
+    }
+  },
+  "interpretation": "A protein effect at the GDM peak of sentinel-like magnitude (>=0.067 SD) would be detected with near-certainty, and effects >=0.0473-0.0479 SD are excluded at 80% power under genome-wide significance; only a residual effect below ~0.047 SD (70.9% of sentinel) remains compatible with the negative full-region pQTL result (PP.H4=0.035, H3=0.504). Supports peak separation rather than genome-wide power failure, without overturning transcript-layer 0.931.",
+  "rigour_boundaries": "Single-SNP additive-model approximation assuming N=35378 is effective sample size, Hardy-Weinberg equilibrium and no imputation-quality attenuation; LD and additional multiple-testing burden not modelled.",
+  "files": ["scripts/r88_power.py", "results/r88_power.json", "results/r88_power.png", "/workspace/NUDT5_蛋白层效能曲线_R88.png"],
+  "landing": "Section 6, Table 5 and Figure 1 of /workspace/方法学短通讯_LeadCentredSelection_R85.docx; Prediction 3 power caveat in predictions_registry.md (no threshold changed)"
+}

@@ -293,6 +293,9 @@ Explicit boundaries (do not over-read these results):
 | R84 | 1-page pre-emptive Response-to-Reviewers template (3 major objections, each answered via a falsifiable prediction + registered numbers) | `R84_reviewer_response_template.json` |
 | R85 | 2–3 page English Methods Note draft on R76 fixed-data lead-centred subset inflation (0.035 -> 0.951, 27-fold), with GLIS3 CS-intersection second example and 4 reporting checks | `R85_methods_note.json` |
 | R86 | `predictions_registry.md`: frozen pre-registration tracking ledger for Predictions 1/2/3 (thresholds, triggers, expected windows, status OPEN, inadmissible-test controls) | `R86_predictions_registry.json` |
+| R87 | Exact-null simulation benchmark (500 reps × 3 p12; 0–180 kb separation sweep) showing lead-centred inflation localised to 85–100 kb, never FULL H4>0.8; landed as Tables 3–4 in R85 Methods Note | `R87_exact_null_benchmark.json` |
+| R88 | Quantitative single-SNP detectability bound for NUDT5 protein layer (80% power: 0.0473–0.0479 SD at 5e-8 = 70.9% of sentinel); landed as Table 5 + Figure 1 and Prediction 3 power caveat | `R88_protein_layer_power.json` |
+| R89 | Machine-readable YAML front-matter on `predictions_registry.md` (P1/P2/P3 id, status, frozen threshold, expected window) | `R89_registry_machine_readable.json` |
 
 8. **Duplicate-publication boundary closed (R47 -> R81)**: the English main
    (`投稿稿件_Frontiers英文稿_压缩投稿版.docx`) is the sole submission version;
