@@ -1,0 +1,25 @@
+{
+  "round": "R96",
+  "date": "2026-12-26",
+  "title": "Selection-bias risk quick-reference table (R85 Table 6) and main-manuscript cross-reference to the two-step evidence-routing decision rule",
+  "request": "User-approved ('同意') on R95 innovation/value suggestions 1 and 2",
+  "components": {
+    "risk_quick_reference_table": {
+      "machine_readable": ["results/r96_risk_lookup.csv", "results/r96_risk_lookup.json"],
+      "source": "results/r93_grid_summary.csv (27 exact-null conditions, 200 replicates per condition)",
+      "landing": "Table 6 'Selection-bias risk quick reference by GDM lead amplitude and p12' inserted into Section 8 of /workspace/方法学短通讯_LeadCentredSelection_R85.docx (md5 5e9b1a81..., 6 tables and 3 figures; v8 DOI consistent, v7 references 0)",
+      "content": "Nine rows (|z| = 3.50/4.753/6.00 x p12 = 1e-6/1e-5/1e-4): expected median PP.H4 inflation ratio range over AR(1) rho=0.30-0.60 plus rho-geometric mean; exact-null false H4>0.8 rate for lead-centred and full paired region; risk flag. Full paired region <=1% false H4>0.8 in all 27 conditions; lead-centred at p12=1e-4 reaches 24%/57%/66%.",
+      "caveat": "Descriptive exact-null lookup at the NUDT5 locus geometry (~85-100 kb peak separation, 536-SNP backbone, fixed real pQTL vector); not a universal calibration, no LD modelled, no extrapolation to other peak configurations or locus geometries."
+    },
+    "main_manuscript_routing_cross_reference": {
+      "file": "/workspace/投稿稿件_Frontiers英文稿_压缩投稿版.docx",
+      "md5": "c6fde4377f47a964a0ab27f8f7b89a2c",
+      "location": "Section 3.13 (prespecified evidence grading), after the palindromic-arbitration worst-case sensitivity sentence",
+      "statement": "Evidence-routing rule (companion methods paper, Figure 2): Step 1 asks whether two summaries share an underlying cohort/framework — same-cohort pairs (e.g. Liu 2026 NIPT vs Gu 2025 discovery) yield a pre-registered lead x phenotype fingerprint reported strictly as same-cohort internal consistency without independent-replication, causal or Bonferroni-based significance weight; only cross-framework pairs proceed to Step 2 (full paired region, dual-trait signal-presence, symmetric selection, p12 sensitivity, plus susie_rss where LD matters) before an independent-replication claim or grade upgrade is permitted (R94/R95).",
+      "disambiguation": "Explicitly cites 'companion methods paper, Figure 2' to avoid confusion with the main manuscript's own Figure 2.",
+      "statistical_results_changed": false
+    }
+  },
+  "governance": "No statistical result, prediction threshold or refutation criterion altered. Predictions registry remains v1.2 with P1/P2/P3 OPEN. Zenodo v8 (10.5281/zenodo.25651259) remains the current deposit; R96 lookup tables and updated manuscripts are mirrored on GitHub.",
+  "security": "User must revoke all previously shared GitHub/Zenodo tokens."
+}

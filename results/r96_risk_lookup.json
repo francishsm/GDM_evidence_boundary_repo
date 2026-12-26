@@ -1,0 +1,99 @@
+{
+ "round": "R96",
+ "source": "results/r93_grid_summary.csv",
+ "locus_geometry": "NUDT5 ~85-100 kb peak separation, 536-SNP backbone, fixed real pQTL vector",
+ "n_replicates_per_condition": 200,
+ "extrapolation": "none; descriptive exact-null risk lookup for this design only",
+ "rows": [
+  {
+   "z": 3.5,
+   "p12": 1e-06,
+   "infl_lo": 5.39,
+   "infl_hi": 5.93,
+   "infl_geo": 5.64,
+   "sub_false_h4_rate": 0.0017,
+   "full_false_h4_rate_max": 0.0,
+   "risk_flag": "Low amplification"
+  },
+  {
+   "z": 3.5,
+   "p12": 1e-05,
+   "infl_lo": 5.11,
+   "infl_hi": 5.57,
+   "infl_geo": 5.32,
+   "sub_false_h4_rate": 0.0017,
+   "full_false_h4_rate_max": 0.005,
+   "risk_flag": "Low amplification"
+  },
+  {
+   "z": 3.5,
+   "p12": 0.0001,
+   "infl_lo": 3.54,
+   "infl_hi": 3.62,
+   "infl_geo": 3.59,
+   "sub_false_h4_rate": 0.2367,
+   "full_false_h4_rate_max": 0.01,
+   "risk_flag": "Moderate: false H4 plausible"
+  },
+  {
+   "z": 4.753,
+   "p12": 1e-06,
+   "infl_lo": 443.1,
+   "infl_hi": 1901.38,
+   "infl_geo": 862.88,
+   "sub_false_h4_rate": 0.0,
+   "full_false_h4_rate_max": 0.0,
+   "risk_flag": "High amplification"
+  },
+  {
+   "z": 4.753,
+   "p12": 1e-05,
+   "infl_lo": 303.33,
+   "infl_hi": 1150.29,
+   "infl_geo": 570.28,
+   "sub_false_h4_rate": 0.0,
+   "full_false_h4_rate_max": 0.0,
+   "risk_flag": "High amplification"
+  },
+  {
+   "z": 4.753,
+   "p12": 0.0001,
+   "infl_lo": 73.66,
+   "infl_hi": 233.08,
+   "infl_geo": 131.57,
+   "sub_false_h4_rate": 0.57,
+   "full_false_h4_rate_max": 0.0,
+   "risk_flag": "Critical: false H4 likely"
+  },
+  {
+   "z": 6.0,
+   "p12": 1e-06,
+   "infl_lo": 924342.44,
+   "infl_hi": 2581682.34,
+   "infl_geo": 1786420.18,
+   "sub_false_h4_rate": 0.0,
+   "full_false_h4_rate_max": 0.0,
+   "risk_flag": "Extreme amplification"
+  },
+  {
+   "z": 6.0,
+   "p12": 1e-05,
+   "infl_lo": 474686.9,
+   "infl_hi": 1329024.02,
+   "infl_geo": 930697.13,
+   "sub_false_h4_rate": 0.0,
+   "full_false_h4_rate_max": 0.0,
+   "risk_flag": "Extreme amplification"
+  },
+  {
+   "z": 6.0,
+   "p12": 0.0001,
+   "infl_lo": 80943.57,
+   "infl_hi": 227128.48,
+   "infl_geo": 160799.91,
+   "sub_false_h4_rate": 0.6617,
+   "full_false_h4_rate_max": 0.0,
+   "risk_flag": "Critical: false H4 likely"
+  }
+ ]
+}

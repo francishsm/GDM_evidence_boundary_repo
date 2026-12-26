@@ -1,0 +1,10 @@
+z,p12,infl_lo,infl_hi,infl_geo,sub_false_h4_rate,full_false_h4_rate_max,risk_flag
+3.5,1e-06,5.39,5.93,5.64,0.0017,0.0,Low amplification
+3.5,1e-05,5.11,5.57,5.32,0.0017,0.005,Low amplification
+3.5,0.0001,3.54,3.62,3.59,0.2367,0.01,Moderate: false H4 plausible
+4.753,1e-06,443.1,1901.38,862.88,0.0,0.0,High amplification
+4.753,1e-05,303.33,1150.29,570.28,0.0,0.0,High amplification
+4.753,0.0001,73.66,233.08,131.57,0.57,0.0,Critical: false H4 likely
+6.0,1e-06,924342.44,2581682.34,1786420.18,0.0,0.0,Extreme amplification
+6.0,1e-05,474686.9,1329024.02,930697.13,0.0,0.0,Extreme amplification
+6.0,0.0001,80943.57,227128.48,160799.91,0.6617,0.0,Critical: false H4 likely
