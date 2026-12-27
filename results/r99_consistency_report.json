@@ -1,0 +1,272 @@
+{
+ "round": "R99",
+ "date": "2026-12-26",
+ "script": "scripts/r99_prose_registry_consistency.py",
+ "method": "prose N/M and n=NN patterns vs structured n_*/len() fields; candidates reported, nothing edited",
+ "files_checked": 230,
+ "verified": 9,
+ "unverifiable": 106,
+ "mismatch_candidates": [
+  {
+   "file": "R17_glycemia_placenta_meth.json",
+   "field": "phenome_note",
+   "prose": "3/4",
+   "status": "MISMATCH",
+   "matching_num_fields": [],
+   "matching_den_fields": [
+    "len(glycemia_cpgs)"
+   ]
+  },
+  {
+   "file": "R31_gdm_leads_x_finngen_t2d.json",
+   "field": "R32_note",
+   "prose": "42/45",
+   "status": "MISMATCH",
+   "matching_num_fields": [],
+   "matching_den_fields": [
+    "len(pairs)",
+    "summary.n_tested"
+   ]
+  },
+  {
+   "file": "R31_gdm_leads_x_placental_weight_matern_paternal.json",
+   "field": "R32_note",
+   "prose": "31/44",
+   "status": "MISMATCH",
+   "matching_num_fields": [],
+   "matching_den_fields": [
+    "maternal.len(pairs)",
+    "maternal.n_tested"
+   ]
+  },
+  {
+   "file": "R31_gdm_leads_x_placental_weight_matern_paternal.json",
+   "field": "R32_note",
+   "prose": "16/43",
+   "status": "MISMATCH",
+   "matching_num_fields": [],
+   "matching_den_fields": [
+    "paternal.len(pairs)",
+    "paternal.n_tested"
+   ]
+  },
+  {
+   "file": "R42_hkdc1_susiex_replication.json",
+   "field": "ld_note",
+   "prose": "887/0",
+   "status": "MISMATCH",
+   "matching_num_fields": [],
+   "matching_den_fields": [
+    "independent_coloc.susie.gdip_eas.n_cs",
+    "negative_controls.NC1_hba1c.hba1c_x_gu.n_pairs",
+    "negative_controls.NC1_hba1c.hba1c_x_ogtt.n_pairs"
+   ]
+  },
+  {
+   "file": "R42_hkdc1_susiex_replication.json",
+   "field": "ld_note",
+   "prose": "886/0",
+   "status": "MISMATCH",
+   "matching_num_fields": [],
+   "matching_den_fields": [
+    "independent_coloc.susie.gdip_eas.n_cs",
+    "negative_controls.NC1_hba1c.hba1c_x_gu.n_pairs",
+    "negative_controls.NC1_hba1c.hba1c_x_ogtt.n_pairs"
+   ]
+  },
+  {
+   "file": "R42_hkdc1_susiex_replication.json",
+   "field": "independent_coloc.notes",
+   "prose": "5/1",
+   "status": "MISMATCH",
+   "matching_num_fields": [],
+   "matching_den_fields": [
+    "susiex.S1_gu_eas_plus_finngen_eur.len(credible_sets)",
+    "susiex.S2_gu_eas_plus_gendip_eas_plus_gendip_eur.len(credible_sets)",
+    "susiex.S3_gendip_eas_plus_gendip_eur.len(credible_sets)"
+   ]
+  }
+ ],
+ "key_numbers_occurrences": {
+  "0.0353": {
+   "files": [
+    "R15_fg_phewas.json",
+    "R18_component_nominal_verify.json",
+    "R20_tmm_gdm_cross.json",
+    "R23_bw_triangulation.json",
+    "R28_finngen_all_pheno_sign_tests_authoritative.json",
+    "R28_finngen_gdm_leads.json",
+    "R28_finngen_gestat_htn_leads.json",
+    "R28_finngen_pe_leads.json",
+    "R31_gdm_leads_x_placental_weight_matern_paternal.json",
+    "R32_post_correction_sign_tests.json",
+    "R76_same_source_subset_inflation.json",
+    "R85_methods_note.json",
+    "R92_methods_note_submission_pack.json",
+    "R93_zenodo_v8_deposit.json",
+    "R97_lead_centred_h4_audit.json",
+    "bidirectional_loci_results.json"
+   ],
+   "count": 16
+  },
+  "0.0473": {
+   "files": [
+    "R18_component_nominal_verify.json",
+    "R22_placental_coloc.json",
+    "R23_bw_triangulation.json",
+    "R38_1h_eur_scan.json",
+    "R88_protein_layer_power.json",
+    "R90_figure2_and_power_sync.json",
+    "R92_methods_note_submission_pack.json",
+    "R93_zenodo_v8_deposit.json",
+    "bidirectional_loci_results.json",
+    "cross_phenotype_mf_results.json",
+    "dingo_leads_raw.json",
+    "r88_power.json"
+   ],
+   "count": 12
+  },
+  "0.6608": {
+   "files": [
+    "R76_same_source_subset_inflation.json",
+    "R85_methods_note.json",
+    "R86_predictions_registry.json",
+    "R92_methods_note_submission_pack.json",
+    "R97_lead_centred_h4_audit.json"
+   ],
+   "count": 5
+  },
+  "0.931": {
+   "files": [
+    "R47_manuscript_overlap_audit.json",
+    "R49_main_compression_and_supplement.json",
+    "R57_journal_requirements_pass.json",
+    "R59_cross_language_msupp_readability.json",
+    "R60_approved_trim_package.json",
+    "R64_strengthening_execution.json",
+    "R71_nudt5_closure_and_R16b.json",
+    "R74_archive_sync_and_release_ready.json",
+    "R75_three_proposals_feasibility_audit.json",
+    "R76_same_source_subset_inflation.json",
+    "R77_manuscript_methods_landing.json",
+    "R78_final_sync_closure.json",
+    "R79_p0_manuscript_sync_fix.json",
+    "R80_discussion_layered_prediction.json",
+    "R81_cn_manuscript_archive_harmonisation.json",
+    "R82_cover_letter_predictions.json",
+    "R84_reviewer_response_template.json",
+    "R85_methods_note.json",
+    "R88_protein_layer_power.json",
+    "R90_figure2_and_power_sync.json",
+    "R93_strengthening_and_repair.json",
+    "R93_zenodo_v8_deposit.json",
+    "R98_risk_label_deposit_audit_and_sync.json",
+    "magnitude_portability_results.json"
+   ],
+   "count": 24
+  },
+  "0.9512": {
+   "files": [
+    "R76_same_source_subset_inflation.json",
+    "R85_methods_note.json",
+    "R86_predictions_registry.json",
+    "R92_methods_note_submission_pack.json",
+    "R93_zenodo_v8_deposit.json",
+    "R97_lead_centred_h4_audit.json",
+    "R98_risk_label_deposit_audit_and_sync.json"
+   ],
+   "count": 7
+  },
+  "0.9949": {
+   "files": [
+    "R76_same_source_subset_inflation.json",
+    "R97_lead_centred_h4_audit.json"
+   ],
+   "count": 2
+  },
+  "0.9996": {
+   "files": [
+    "R11_gwas_gwas_coloc.json",
+    "R64_strengthening_execution.json",
+    "R71_nudt5_closure_and_R16b.json",
+    "R74_archive_sync_and_release_ready.json",
+    "R75_three_proposals_feasibility_audit.json",
+    "R76_same_source_subset_inflation.json",
+    "R85_methods_note.json",
+    "R86_predictions_registry.json",
+    "R92_methods_note_submission_pack.json",
+    "R95_scaling_law_and_decision_rule.json",
+    "R97_lead_centred_h4_audit.json",
+    "R98_risk_label_deposit_audit_and_sync.json"
+   ],
+   "count": 12
+  },
+  "27-fold": {
+   "files": [
+    "R76_same_source_subset_inflation.json",
+    "R77_manuscript_methods_landing.json",
+    "R78_final_sync_closure.json",
+    "R79_p0_manuscript_sync_fix.json",
+    "R82_cover_letter_predictions.json",
+    "R84_reviewer_response_template.json",
+    "R85_methods_note.json",
+    "R92_methods_note_submission_pack.json",
+    "R93_zenodo_v8_deposit.json",
+    "R97_lead_centred_h4_audit.json"
+   ],
+   "count": 10
+  },
+  "5.7×10⁻¹⁴": {
+   "files": [
+    "R56_full_package_readthrough_audit.json",
+    "R59_cross_language_msupp_readability.json",
+    "R79_p0_manuscript_sync_fix.json",
+    "R80_discussion_layered_prediction.json",
+    "R90_figure2_and_power_sync.json",
+    "R93_zenodo_v8_deposit.json"
+   ],
+   "count": 6
+  },
+  "70.9%": {
+   "files": [
+    "R88_protein_layer_power.json",
+    "R90_figure2_and_power_sync.json",
+    "R92_methods_note_submission_pack.json",
+    "R93_zenodo_v8_deposit.json"
+   ],
+   "count": 4
+  }
+ },
+ "manual_review_R99": {
+  "reviewer": "agent, same session",
+  "verdict": "All 7 MISMATCH candidates are false positives or cross-file-verified consistent; 0 true defects remain (the one true defect, R37 35/45 prose, was fixed in R98).",
+  "details": [
+   {
+    "file": "R17_glycemia_placenta_meth.json",
+    "prose": "3/4",
+    "resolution": "false positive: 'Supplementary Data 3/4' is a document number, not a count"
+   },
+   {
+    "file": "R31_gdm_leads_x_finngen_t2d.json",
+    "prose": "42/45",
+    "resolution": "verified against R32_post_correction_sign_tests.json t2d summary (n=45, concordant=42, binom_p=8.65e-10, r=0.649); numerator lives in the superseding file"
+   },
+   {
+    "file": "R31_gdm_leads_x_placental_weight_matern_paternal.json",
+    "prose": "31/44 and 16/43",
+    "resolution": "verified against R32_post_correction_sign_tests.json pw_maternal (31/44, p=0.00956) and pw_paternal (16/43, p=0.126)"
+   },
+   {
+    "file": "R42_hkdc1_susiex_replication.json",
+    "prose": "887/0 and 886/0",
+    "resolution": "false positive: LD r-squared values '0.887/0.965' and '0.886/0.962' truncated by the regex"
+   },
+   {
+    "file": "R42_hkdc1_susiex_replication.json",
+    "prose": "5/1",
+    "resolution": "false positive: p12 sensitivity values '1e-5/1e-6' truncated by the regex"
+   }
+  ],
+  "statistics_changed": false
+ }
+}

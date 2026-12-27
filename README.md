@@ -305,6 +305,7 @@ Explicit boundaries (do not over-read these results):
 | R96 | Selection-bias risk quick-reference table (R85 Table 6; 9 lead-amplitude x p12 cells with inflation range and false-H4 rate) and main-manuscript §3.13 cross-reference to the companion methods paper's Figure 2 routing rule | `r96_risk_lookup.csv`, `r96_risk_lookup.json`, `R96_risk_lookup_and_main_routing.json` |
 | R97 | Pre-submission self-audit of all lead-centred / signal-absence H4 claims across 7 submission-facing documents (0 unlabelled; no wording repair needed) + empirical anchor row added below R85 Table 6 tying observed NUDT5 W4 0.9512 to the |z|=4.753 x p12=1e-5 cell | `R97_lead_centred_h4_audit.json` |
 | R98 | Risk-label row added to the R85 cover-letter consistency table; audit extended to repo/registry layer (predictions_registry, R11 downgrade header, results JSONs all PASS); R37 prose count defect fixed (35/45 -> 35/37, statistics unchanged); supplement md5 -> a0791b8b | `R98_risk_label_deposit_audit_and_sync.json` |
+| R99 | Automated prose-vs-registry consistency scan (230 JSONs; 7 candidates all manually verified as false positives, 0 true defects) + Zenodo v9 deposit (`10.5281/zenodo.25659715`, 98 files: all 97 v8 files individually md5-verified + R94-R99 increment packaged as one zip due to Zenodo's 100-files-per-record cap) | `r99_consistency_report.json`, `r99_prose_registry_consistency.py`, `R99_zenodo_v9_deposit.json` |
 
 8. **Duplicate-publication boundary closed (R47 -> R81)**: the English main
    (`投稿稿件_Frontiers英文稿_压缩投稿版.docx`) is the sole submission version;

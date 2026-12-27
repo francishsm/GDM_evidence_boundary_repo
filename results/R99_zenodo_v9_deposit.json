@@ -1,0 +1,29 @@
+{
+  "round": "R99",
+  "date": "2026-12-27",
+  "task": "Two follow-ups from R98: (1) automated prose-vs-registry consistency scan; (2) Zenodo v9 deposit.",
+  "part1_prose_registry_consistency": {
+    "script": "scripts/r99_prose_registry_consistency.py",
+    "scope": "230 JSON files in results/",
+    "outcome": "9 prose counts verified directly, 106 prose counts with no structured counterpart (informational), 7 MISMATCH candidates; manual review of all 7 found false positives (document number 'Supplementary Data 3/4', LD values '0.887/0.965' and '0.886/0.962', p12 values '1e-5/1e-6' truncated by regex) or cross-file-consistent counts verified against R32_post_correction_sign_tests.json (42/45 t2d, 31/44 pw_maternal, 16/43 pw_paternal). 0 true defects. The one true defect of this class (R37 35/45 prose) was already fixed in R98.",
+    "report": "results/r99_consistency_report.json (with manual_review_R99 section)",
+    "statistics_changed": false
+  },
+  "part2_zenodo_v9_deposit": {
+    "record_id": 25659715,
+    "doi": "10.5281/zenodo.25659715",
+    "version": "v9",
+    "state": "published (HTTP 202 on publish; GET record HTTP 200)",
+    "files": 98,
+    "total_bytes": 6390075,
+    "file_cap_handling": "Zenodo enforces a hard cap of 100 files per record, so the 114-file target (97 v8 files + 17 new R94-R99 files) cannot be deposited flat. Resolution: all 97 v8 files kept individually (md5-verified during download from v8 and re-verified after commit), the 17 new R94-R99 files packaged as R94_R99_increment_17files_R99.zip (md5 93f1531fcc540040fdbfbad9ed7c3d3f) with internal directory structure results/ and scripts/ preserved. Final: 98 files, all committed with matching checksums.",
+    "metadata_updates": {
+      "title": "GDM evidence-boundary study: complete round-by-round audit registry (R11-R99), analysis scripts and derived tables",
+      "version": "v9",
+      "description": "v9 paragraph appended documenting R94-R99 contents, the 100-file cap packaging, and the R37 conclusion_correction_R98 field; statistics and the three prediction thresholds explicitly unchanged; predictions registry stays v1.2 with P1/P2/P3 OPEN."
+    },
+    "notes": "Draft record 25659715 was created in the previous session via POST /records/25651259/versions; upload passed through repeated gateway 504s handled by a multi-pass check-first resume script. The published version DOI (10.5281/zenodo.25659715) differs from the v8 version DOI (10.5281/zenodo.25651259); the concept DOI resolves to the latest version."
+  },
+  "manuscript_impact": "None required. Submission-facing documents cite the v8 version DOI deliberately (frozen, md5-recorded); readers following the concept DOI reach v9 automatically. No statistics, thresholds or conclusions changed.",
+  "predictions_registry_version": "v1.2 (P1/P2/P3 OPEN, thresholds frozen)"
+}
