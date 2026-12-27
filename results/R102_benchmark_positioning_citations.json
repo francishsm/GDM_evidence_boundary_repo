@@ -1,0 +1,29 @@
+{
+  "round": "R102",
+  "date": "2026-12-27",
+  "task": "P0: cite the two nearest methodological benchmarks in the R85 Methods Note and position the three characterised inflation channels.",
+  "actions": [
+    {
+      "what": "Inserted 'Positioning against prior methodological work (R102)' paragraph after the Introduction in R85 Methods Note, citing Hukku et al. 2021 (AJHG, prior-enrichment misspecification + OCV multi-signal) and Gerlach et al. 2026 (Nat Genet, TWAS false sign rates + high-LD driver), stating that prior misspecification / high-LD sign errors / subset selection are the three currently characterised inflation channels and that this work provides the first quantitative treatment of the third.",
+      "where": "Methods Note, Introduction (new paragraph id 000000FC)"
+    },
+    {
+      "what": "Added two references to the References list (after Ferkingstad 2021): Hukku et al. 2021;108(1):25-37 and Gerlach et al. 2026 Nat Genet.",
+      "where": "Methods Note, References"
+    }
+  ],
+  "document_state": {
+    "md5_before": "55dfdd9a7e6cd09dd2b3d0e079b4c36d",
+    "md5_after": "da3d2265811b4213cb54d34e36abd9e3",
+    "statistics_changed": false,
+    "notes": "No numeric result touched; positioning text only."
+  },
+  "context": {
+    "channel_map": {
+      "prior_misspecification": "Hukku 2021 AJHG (analytical + simulation)",
+      "high_LD_sign_errors": "Gerlach 2026 Nat Genet (FSR framework)",
+      "subset_selection_inflation": "this work R76/R87/R93/R95/R96 (exact-null benchmark + scaling law + reporting checks)"
+    },
+    "application_layer_gap": "GCKR (Mao 2025), Lin 2026 multi-omics SMR, Fu/Han 2025 GDM-T2D perform none of: window sensitivity, exact-null benchmarking, same-cohort fingerprint control, registered predictions."
+  }
+}

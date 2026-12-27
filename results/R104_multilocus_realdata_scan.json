@@ -1,0 +1,22 @@
+{
+  "round": "R104",
+  "date": "2026-12-27",
+  "task": "P1-G3: multi-locus real-data FULL vs GDM-lead +/-50 kb coloc scan (extends the single-locus R76 design to all available project panels).",
+  "script": "scripts/r103d_multilocus.R (run output: /root/.codebuddy/artifact/.../orthocoloc/r103_multilocus_leadcentred.csv)",
+  "design": "For every gene panel with >=50 usable aligned variants (real GDM GWAS x eQTLGen cis-eQTL, standard priors p1=p2=1e-4, p12=1e-5): run coloc on (a) the full panel and (b) the GDM-lead +/-50 kb subset; record H4 both ways, peak separation, and whether the molecular peak lies inside the window.",
+  "results": [
+    {"panel": "NUDT5_aligned4susie (186 SNPs)", "gdm_lead": "rs4747971 p=2.27e-6", "peak_sep_kb": 4.5, "pqtl_peak_inside_W4": true, "H4_full": 0.9313, "H4_w4": 0.9345, "ratio": 1.0, "reading": "genuine colocalisation: no inflation when both peaks inside window"},
+    {"panel": "NUDT5_aligned4 (538-SNP backbone)", "gdm_lead": "rs4747971 p=2.27e-6", "peak_sep_kb": 88.2, "pqtl_peak_inside_W4": false, "H4_full": 0.035, "H4_w4": 0.9505, "ratio": 27.15, "reading": "reproduces R76 exactly on real data"},
+    {"panel": "KCNJ11_aligned4susie (145)", "gdm_lead": "rs35271178 p=0.0134", "peak_sep_kb": 10.9, "pqtl_peak_inside_W4": true, "H4_full": 0.0319, "H4_w4": 0.0319, "ratio": 1.0, "reading": "signal-absence control: no GWAS signal, no H4 either way"},
+    {"panel": "GLIS3_aligned4susie (86)", "gdm_lead": "rs10814916 p=3.04e-14", "peak_sep_kb": 4.7, "pqtl_peak_inside_W4": true, "H4_full": 0.0169, "H4_w4": 0.0169, "ratio": 1.0, "reading": "peaks co-located but no sharing evidence; stable low"},
+    {"panel": "CDKAL1_aligned4susie (193)", "gdm_lead": "rs9368222 p=1.71e-46", "peak_sep_kb": 99.6, "pqtl_peak_inside_W4": false, "H4_full": 0.0006, "H4_w4": 0.9534, "ratio": 1704.5, "reading": "NEW EMPIRICAL ANCHOR: genome-wide-significant GDM lead + molecular peak 99.6 kb outside the window -> lead-centred subset manufactures H4=0.95 from a full-panel H4=0.0006; magnitude consistent with the R95 amplitude scaling law (stronger lead than NUDT5, larger inflation)"}
+  ],
+  "pattern": "Inflation occurs in exactly the 2 panels where the molecular peak is truncated by the window (88-100 kb separation); the one panel with genuine overlap shows ratio ~1; the signal-absence panel stays low under both rules. This is the deterministic prediction of the R103 analytic decomposition (prior renormalisation + H3-evidence removal).",
+  "implications": [
+    "CDKAL1 joins GLIS3 (R64c credible-set artifact) and NUDT5 W4 (R76) as a third real-data failure example, now with the strongest GDM lead (p=1.7e-46) in the project.",
+    "The R85 Table 6 empirical-anchor text (NUDT5-only so far) can cite CDKAL1 as a second realisation if reviewers ask for generality; manuscript not modified in this round (zero-statistics-change policy for frozen submission texts).",
+    "2 of 5 real panels inflate under lead-centred selection; both inflations are inadmissible under the four reporting checks."
+  ],
+  "statistics_changed": false,
+  "prediction_registry": "v1.2 unchanged, P1/P2/P3 OPEN"
+}

@@ -1,0 +1,35 @@
+{
+  "round": "R105",
+  "date": "2026-12-27",
+  "task": "P2-G5: methylation-layer colocalisation for HKDC1 (Lin 2026 CpG axis replicated with independent GoDMC data) closing the methylation-expression-GDM multi-omics chain.",
+  "data": {
+    "mQTL_source": "GoDMC meta-analysis (36 cohorts, whole blood, n=27,750 Europeans), API api.godmc.org.uk/v0.1/assoc_meta/cpg/<cpg>, downloaded 2026-12-27",
+    "cpgs": ["cg05532178 (127 associations)", "cg11762346 (138 associations)"],
+    "gwas_source": "GCST90566419 discovery GDM GWAS (n=79,869; 12,024 cases), full summary from expansion/GCST90566419_full.tsv.gz, joined by rs_id",
+    "alignment": "135 unique mQTL rsids -> 130 matched GDM rows (97 cg05532178, 33 cg11762346); SNPs-only (indels dropped), P-value-mode coloc.abf sign-blind, standard priors p1=p2=1e-4, p12=1e-5",
+    "files": ["r105_cg05532178.json", "r105_cg11762346.json", "r105_hkdc1_mqtl_gdm.tsv (to be committed under results/)"]
+  },
+  "results": {
+    "HKDC1_combined": {"nSNPs": 130, "N_mqtl_median": 26963, "PP.H4": 0.969, "PP.H3": 0.0308},
+    "cg05532178": {"nSNPs": 97, "PP.H4": 0.969, "PP.H3": 0.0308},
+    "cg11762346": {"status": "too few matched SNPs (33) - underpowered, not run"}
+  },
+  "interpretation": {
+    "headline": "The exact CpG axis that Lin et al. 2026 (Int J Womens Health) nominated from their own mQTL source - cg05532178 methylation -> HKDC1 expression -> GDM - independently colocalises with GDM using a completely different mQTL database (GoDMC) and the project's own discovery GWAS: PP.H4 = 0.969.",
+    "evidence_stack_hkdc1": {
+      "transcript_layer": "H4 = 0.984 (R42 SuSiE-cross; eQTLGen cis-eQTL x GDM, SuSiE two-layer cross-validation)",
+      "methylation_layer": "H4 = 0.969 (this round, GoDMC x discovery GDM)",
+      "cross_framework": "GenDiP EAS 8/8 EUR 10/10 (R93); Lin 2026 four-tissue validation",
+      "chain": "methylation (GoDMC, 0.969) -> expression (eQTLGen, 0.984) -> GDM discovery GWAS"
+    },
+    "boundary_notes": [
+      "P-value-mode coloc is sign-blind and does not use LD; direction of the methylation-expression-GDM chain not tested here.",
+      "GoDMC is European whole blood, non-pregnant - does not repair the pregnancy-specific boundary (P1/P2 remain OPEN).",
+      "cg11762346 arm underpowered (33 matched SNPs).",
+      "All four R85 reporting checks apply; the molecular peak and the GDM peak co-exist in the panel (dual-signal presence satisfied: H1/H2 posterior mass ~1e-194)."
+    ]
+  },
+  "statistics_changed": false,
+  "prediction_registry": "v1.2 unchanged, P1/P2/P3 OPEN",
+  "note": "This is a new positive result computed from public data in-session; manuscript texts frozen, to be folded into revision when submitted."
+}

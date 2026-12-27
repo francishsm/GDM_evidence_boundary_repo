@@ -1,0 +1,40 @@
+{
+  "round": "R103",
+  "date": "2026-12-27",
+  "task": "P1-G1 analytic approximation of lead-centred inflation + P1-G2 Hukku-style data-estimated prior sensitivity for the transcript-layer coloc results.",
+  "G1_analytic_approximation": {
+    "script": "scripts/r103_analytic_approximation.py",
+    "registration": "results/R103_analytic_approximation.json",
+    "summary": {
+      "predicted_slope_of_log_odds_vs_amplitude": 4.7495,
+      "observed_band_R95": {"p12_1e-6": 5.066, "p12_1e-5": 4.828, "p12_1e-4": 4.283},
+      "max_relative_error": 0.098,
+      "single_realisation_decomposition_26.9x": {
+        "mechanical_prior_renormalisation_M_over_K": 2.046,
+        "residual_H3_removal_plus_noise": 13.17
+      },
+      "verdict": "log-BF ~ z^2/2 (Wakefield) plus panel-prior renormalisation reproduces the R95 exponential scaling law within 10 percent; the 26.9x observed inflation decomposes into a mechanical prior term and an H3-evidence-removal term"
+    }
+  },
+  "G2_data_estimated_priors": {
+    "script": "/root/.codebuddy/artifact/.../r103_estimated_priors.R (committed as scripts/r103_estimated_priors.R)",
+    "estimator": "positional clustering of signals per trait (gap > 100 kb; trait1 p<1e-4, trait2 p<5e-8) -> p1 = n1/M, p2 = n2/M; p12 = p1*p2*fold_enrichment with fold = observed/expected overlap",
+    "panels_run": ["aligned4_NUDT5 (full 538-SNP backbone, reproduces R76 FULL H4=0.035)", "aligned4susie_NUDT5 (186-SNP SuSiE paired panel, reproduces flagship H4=0.9313)", "aligned4susie_MYO5C", "aligned4susie_KCNJ11", "aligned4susie_GLIS3", "aligned4susie_CDKAL1"],
+    "key_results": {
+      "NUDT5_susiepanel": {"standard": 0.9313, "data_estimated": 0.8306, "estimated_div3": 0.9634, "decision": "STABLE > 0.8 under all prior variants"},
+      "MYO5C": {"standard": 0.9042, "data_estimated": 0.5245, "estimated_div3": 0.7904, "decision": "FLIPS below 0.8 - prior-dependent admissibility"},
+      "KCNJ11": {"standard": 0.0319, "data_estimated": 4.8e-7, "decision": "STABLE low"},
+      "GLIS3": {"standard": 0.0169, "data_estimated": 0.0017, "decision": "STABLE low"},
+      "CDKAL1": {"standard": 0.00056, "data_estimated": 0.00011, "decision": "STABLE low"},
+      "NUDT5_full_backbone": {"standard": 0.035, "data_estimated": 0.0345, "estimated_div3": 0.089, "decision": "STABLE low (matches R76 FULL negative control)"}
+    },
+    "estimated_enrichment_range_p12_over_p1p2": "93-1088x across panels vs 1000x encoded by standard priors",
+    "interpretation": "The flagship NUDT5 transcript-layer claim survives Hukku-style data-estimated priors (the load-bearing result is prior-robust). MYO5C admissibility is prior-dependent and should be reported as prior-sensitive, not as a second robust signal. The count-based overlap estimator is unstable across panel definitions, so estimated-prior numbers bracket rather than replace the standard analysis.",
+    "actions_on_documents": [
+      "R85 Methods Note: inserted 'Prior-sensitivity check (R103...)' paragraph after the companion-manuscript paragraph; md5 da3d2265 -> b17f3ce9",
+      "No other document touched; statistics and prediction thresholds unchanged"
+    ]
+  },
+  "statistics_changed": false,
+  "prediction_registry": "v1.2 unchanged, P1/P2/P3 OPEN"
+}

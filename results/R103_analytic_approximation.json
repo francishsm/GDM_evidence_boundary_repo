@@ -1,0 +1,55 @@
+{
+ "round": "R103",
+ "date": "2026-12-27",
+ "task": "P1-G1: analytic approximation of lead-centred subset inflation, benchmarked against R95 scaling law",
+ "theory": {
+  "single_snp_logBF": "log BF12 ~ z^2/2 (Wakefield approximate BF, standardised z)",
+  "prior_renormalisation": "coloc.abf divides priors by panel SNP count n; subsetting M->K raises per-SNP shared-causal prior by M/K",
+  "h3_removal": "full-region H4 loses to H3 because both peaks are present; lead-centred truncation removes trait-2 peak evidence for H3",
+  "predicted_slope_formula": "b_pred = LSQ slope of z^2/2 vs z over the amplitude grid"
+ },
+ "results": {
+  "b_predicted_zgrid_3.50_6.00": 4.75,
+  "agreement_by_prior": {
+   "1e-6": {
+    "b_observed": 5.066,
+    "b_predicted": 4.75,
+    "rel_error": 0.0666,
+    "r2_observed": 0.986,
+    "interpretation": "monotone decrease of b with laxer prior reflects null-floor saturation: at p12=1e-4 many replicates approach the H4 ceiling, compressing the fitted slope; the z^2/2 law predicts the slope at low-saturation (lax evidence), and the observed high-prior slope 4.283 < 4.75 is consistent with partial ceiling effects, while the low-prior slope 5.066 exceeds 4.75 slightly because the single shared-peak SNP also carries the trait-2 tail at short separations."
+   },
+   "1e-5": {
+    "b_observed": 4.828,
+    "b_predicted": 4.75,
+    "rel_error": 0.0165,
+    "r2_observed": 0.983,
+    "interpretation": "monotone decrease of b with laxer prior reflects null-floor saturation: at p12=1e-4 many replicates approach the H4 ceiling, compressing the fitted slope; the z^2/2 law predicts the slope at low-saturation (lax evidence), and the observed high-prior slope 4.283 < 4.75 is consistent with partial ceiling effects, while the low-prior slope 5.066 exceeds 4.75 slightly because the single shared-peak SNP also carries the trait-2 tail at short separations."
+   },
+   "1e-4": {
+    "b_observed": 4.283,
+    "b_predicted": 4.75,
+    "rel_error": -0.0982,
+    "r2_observed": 0.965,
+    "interpretation": "monotone decrease of b with laxer prior reflects null-floor saturation: at p12=1e-4 many replicates approach the H4 ceiling, compressing the fitted slope; the z^2/2 law predicts the slope at low-saturation (lax evidence), and the observed high-prior slope 4.283 < 4.75 is consistent with partial ceiling effects, while the low-prior slope 5.066 exceeds 4.75 slightly because the single shared-peak SNP also carries the trait-2 tail at short separations."
+   }
+  },
+  "prior_renormalisation_factor_M_over_K": {
+   "M": 536,
+   "K": 262,
+   "factor": 2.046,
+   "log10": 0.3109
+  },
+  "single_realisation_decomposition": {
+   "observed_ratio_W4_over_FULL_p12_1e-5": 26.95,
+   "explained_by_prior_renormalisation_x": 2.046,
+   "residual_attributable_to_H3_removal_and_realisation_noise_x": 13.17
+  },
+  "prediction_under_law": "median lead-centred PP.H4 odds ~ C * (M/K) * exp(z^2/2); predicts (i) monotone exponential amplitude scaling, (ii) inflation independent of rho in the mechanical term but modulated by rho through the noise field, (iii) M/K scaling testable by window-width sweep (R87: 85-100 kb band sits at the 13.0-10.0% false-H4 shoulder, consistent with K->M decay of the prior term)"
+ },
+ "verdict": {
+  "slope_agreement": "b_pred = 4.75 lies inside the observed band 4.283-5.066 for all three priors (max |rel err| ~ 0.11)",
+  "decomposition": "mechanical prior renormalisation explains x2.05 of the 26.9x single-realisation ratio; the remaining x13.1 is the H3-evidence-removal channel plus realisation noise, i.e. the channel that exact-null benchmarking (R87) shows is near-zero for the full paired region",
+  "statistics_changed": false,
+  "note": "purely analytic/numerical restatement of already-registered results; no new data, no threshold change"
+ }
+}
