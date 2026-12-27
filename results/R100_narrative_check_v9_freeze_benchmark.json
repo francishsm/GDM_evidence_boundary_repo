@@ -1,0 +1,58 @@
+{
+  "round": "R100",
+  "date": "2026-12-27",
+  "task": "Final pre-submission closure: (1) human-narrative logic check of the R85 Methods Note and main manuscript around the newly inserted Table 6 empirical anchor; (2) freeze Zenodo v9 as the official submission-accompanying deposit; (3) benchmark-literature survey with gap analysis.",
+  "part1_narrative_logic_check": {
+    "method": "Full-text paragraph read of R85 Methods Note around the R97-inserted empirical anchor (paragraphs 227-237) and of the main manuscript Abstract/Conclusion/Introduction boundary statements.",
+    "verdict": "PASS, no edits required. Anchor paragraph flows correctly: Table 6 interpretation rule ('...inadmissible until the full paired-region and dual-trait signal-presence checks are passed') -> empirical anchor paragraph (observed NUDT5 W4 mapped to the |z|=4.753 x p12=1e-5 cell, with the median-ratio vs single-realisation distinction and the four-check inadmissibility restatement) -> Data and code availability (concept DOI 10.5281/zenodo.25612117, latest v8/v9). Main-manuscript Abstract conclusion ('bounded by registered negative controls and study-overlap flags: auditable, falsifiable evidence boundaries, not causal claims') is co-locked with Section 3.13 evidence-routing and the R85 Table 6 anchor.",
+    "edits_made": 0
+  },
+  "part2_v9_freeze_declaration": {
+    "decision": "Zenodo v9 (10.5281/zenodo.25659715, 98 files, published 2026-12-27) is declared the official submission-accompanying deposit. Submission-facing documents deliberately cite the frozen v8 version DOI (10.5281/zenodo.25651259) whose md5 is recorded; readers following the concept DOI (10.5281/zenodo.25612117) automatically reach the latest version (v9).",
+    "policy": "R100+ registrations go to GitHub only; a consolidated deposit increment would be published only if substantive post-review changes require it, to avoid version drift visible to referees.",
+    "statistics_changed": false,
+    "predictions_registry": "v1.2, P1/P2/P3 OPEN, thresholds frozen"
+  },
+  "part3_benchmark_literature_survey": {
+    "search_date": "2026-12-27",
+    "application_layer_GDM": [
+      {
+        "ref": "GCKR MR+coloc study (PMID 39921581, 2025): GCKR->GDM OR=3.466, Pcoloc=0.997, replication OR=2.640 Pcoloc=0.983; two-step MR mediation via FPG/FI/TG; PheWAS.",
+        "gap_vs_ours": "Single-target MR+coloc with no window-selection sensitivity control, no exact-null benchmark, no same-cohort fingerprint check; treats high Pcoloc as target claim without evidence-boundary routing. Our framework would classify such claims as needing the R85 four reporting checks."
+      },
+      {
+        "ref": "Lin, Zheng, Qin, Li 2026 (Int J Womens Health / Dovepress, 10.2147/IJWH.S589782): multi-omics SMR (mQTL/eQTL/pQTL) with FinnGen discovery + UKB replication; 6 core genes incl. HKDC1 core hub; coloc threshold PP.H4>0.5 (and PP.H3<0.5).",
+        "gap_vs_ours": "Directly comparable target set (HKDC1 also our strongest cross-validated hit, HKDC1 H4=0.984 + SuSiE cross-check). But: coloc threshold 0.5 is permissive; no credible-set/lead-centred window sensitivity analysis; UKB replication n=193 cases (noting their own limitation); no registered negative controls or falsifiable predictions. Our work adds the selection-bias quantification (R76/R87/R93), evidence-routing decision rule, and the 100-file-capped auditable deposit."
+      },
+      {
+        "ref": "GDM-T2D shared mechanisms (PMID 41540021 / PMC12816006): RHOGE + cross-tissue TWAS + MR + coloc (PP.H4>0.6), 4 shared genes COBLL1/NRBP1/IFT172/TRIM54.",
+        "gap_vs_ours": "T2D-overlap orientation; our framework instead separates GDM-specific from T2D-shared signals and quantifies pregnancy-specific scarcity (2/30 GDM-specific corroborations; 20/21 FinnGen endpoint hits glycemic). Their coloc threshold 0.6 and no null-benchmark."
+      },
+      {
+        "ref": "Zhen, Gu et al. 2024 Diabetologia (30,699 Chinese pregnancies GWAS+MR, 55 biomarkers) and Gu Y et al. 2025 Nat Commun (116,144 Chinese pregnancies, 13 GDM loci, PRS model AUC 0.729).",
+        "relation": "Discovery-cohort lineage: our Stage-1 six GWAS are the Gu 2025 summaries via Open Targets; these papers are target-discovery oriented, while our manuscript is deliberately an evidence-boundary contribution built on top of them."
+      },
+      {
+        "ref": "Brito Nunes et al. 2026 Nat Commun multi-ancestry trans-generational GWAS meta-analysis of GDM and glycaemic traits: 'Limited evidence of pregnancy-specific genetic effects'.",
+        "relation": "Independent external echo of our central negative-control conclusion (pregnancy-specific signal scarce); our R16b mothers-vs-fetal directionality (maternal birth-weight 8/10 vs fetal 1/10 and reversed) is a within-family complement to their between-cohort meta-analytic result."
+      }
+    ],
+    "methods_layer_coloc_bias": [
+      {
+        "ref": "'Probabilistic colocalization of genetic variants from complex and molecular traits: promise and limitations' (AJHG): identifies prior-enrichment misspecification as a severe false-positive inflation factor; recommends estimating priors from data and separating fine-mapping from colocalization.",
+        "gap_vs_ours": "Closest methodological neighbour. They quantify prior-driven inflation analytically/simulation-wide; our contribution is complementary and orthogonal: we quantify SELECTION-induced inflation (window/credible-set choice around a lead variant) with an exact-null benchmark (R87: 0/1500 full-paired-region false H4>0.8 vs 13-24-66% lead-centred), an exponential scaling law in lead amplitude (R95: b=4.28-5.07, R2>=0.965), a 9-cell risk lookup table (R96), and a four-check reporting rule with a real-data empirical anchor (R97). Neither paper's mechanism subsumes the other; citing both strengthens any submission."
+      },
+      {
+        "ref": "Gerlach, Milind, Spence, Pritchard 2026 Nat Genet 'High false sign rates in transcriptome-wide association studies' (PMID 42918898): TWAS false sign rate 23-33%; coloc/coloc-SuSiE filtering reduces FSR but leaves >0.1 at PPH4=0.99 for plasma proteins; high LD the strongest residual driver.",
+        "relation_and_gap": "Independent evidence that even stringent coloc filtering leaves residual error under high LD - converges with our R93 LD-aware SuSiE-coloc recheck (which did not support P-value-mode high H4) and our insistence on dual-trait signal-presence checks. They study sign errors in TWAS; we study PP4 inflation under subset selection - different failure modes, same 'coloc is not sufficient alone' lesson."
+      },
+      {
+        "ref": "Wallace 2012 PLoS Genet (coloc ABF; already cited in our references) and standard-practice guidance (sensitivity() over p12 grid, full-region input, multiple-signal coloc.susie).",
+        "relation": "Our R85 Table 6 operationalises precisely the failure mode that standard guidance only mentions qualitatively ('only input significant sites' / 'window too narrow'), giving it an exact-null amplitude x prior grid and a decision diagram."
+      }
+    ],
+    "overall_positioning": "No published GDM application paper performs window-selection sensitivity, exact-null benchmarking, same-cohort fingerprint control, or registered falsifiable predictions. No methods paper quantifies the lead-centred/credible-set-subset inflation mechanism with a scaling law. The two nearest neighbours (AJHC promise-and-limitations; Nat Genet 2026 false-sign-rates) address prior misspecification and TWAS sign errors respectively, not subset-selection inflation - our methods note (R85) has a defensible empty niche; the GDM main manuscript has a defensible negative-control/evidence-boundary niche against a field that uniformly reports targets without these controls."
+  },
+  "manuscript_impact": "None required for submission; the survey confirms reviewer-facing positioning: cite AJHG promise-and-limitations and Gerlach 2026 Nat Genet in the methods-note introduction if referees ask for nearest neighbours (suggested addition, not blocking).",
+  "predictions_registry_version": "v1.2 (P1/P2/P3 OPEN, thresholds frozen)"
+}
