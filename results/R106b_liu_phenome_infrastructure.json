@@ -1,0 +1,25 @@
+{
+  "round": "R106b",
+  "date": "2026-12-27",
+  "task": "P2-G7: unfreeze R75 - Liu 2026 same-cohort phenome fingerprint beyond the 5 core phenotypes.",
+  "phenome_metadata": {
+    "publication": "PMID 42509370, Nat Genet 2026 Aug, doi:10.1038/s41588-026-02677-w, 'Genome-wide association analyses of gestational phenotypes identify context-specific genetic effects'",
+    "deposited_phenotypes": "GCST90837213-246 = 34 pregnancy-specific GWAS (corrects the earlier '110 phenotypes' planning figure)",
+    "trait_list": ["alpha fetoprotein (2nd trimester)", "AFP MoM", "albumin/globulin ratio", "albumin", "ALT", "gestational anemia", "AST", "basophils abs/%", "birth length", "birth weight*", "BMI in pregnancy*", "caesarean section", "CMV IgG/IgM quantitative", "creatinine", "diastolic BP", "gestational day of delivery", "estriol / estriol MoM", "eosinophils abs/%", "folate", "ferritin", "beta-hCG 1st/2nd trimester + MoM x2", "fasting plasma glucose*", "free thyroxine", "gestational diabetes mellitus*", "globulin", "gestational thrombocytopenia", "HbA1c in pregnancy*"],
+    "starred": "already fingerprinted in R93 (5 core phenotypes)"
+  },
+  "infrastructure_ready": {
+    "metadata": "/tmp/liu34.json (34 accessions with trait + FTP URL, copied to registration)",
+    "downloader": "scripts/r106_fine_dl.py (R93-style parallel Range downloader, 8 workers, 2MB subchunks, md5 verify)",
+    "processor": "scripts/r106_process.py (streams each gz, extracts 11 discovery leads, aligns EA, computes concordance + Spearman rho per phenotype)",
+    "lead_table": "11 discovery leads with chr/pos/EA extracted from r93_liu_fingerprint.tsv"
+  },
+  "execution_status": {
+    "blocker": "EBI FTP throttled to ~100 KB/s aggregate during the session (4.3 GB total needed; 29 files x ~150 MB); 12-hour transfer not feasible in-session",
+    "supplementary_check": "Nature article page returned HTTP 503; cannot confirm whether the paper's supplementary tables already list cross-phenotype effects at the 11 GDM leads (would make bulk download unnecessary)",
+    "recommended_resume": "1) retry Nature supplementary listing off-hours for a cross-phenotype lead table; 2) otherwise run scripts/r106_fine_dl.py overnight on a stable connection, then scripts/r106_process.py; 3) both scripts committed and parameter-free"
+  },
+  "scientific_value_when_complete": "Extends the same-cohort fingerprint from 5 to 34 pregnancy phenotypes: separates glycemic-context effects (FPG/HbA1c concordance, R93) from context-specific effects (AFP, estriol, beta-hCG, ferritin, folate, thyroid, hematologic, birth length, gestational length) - directly tests whether the 11 leads carry pregnancy-context-specific pleiotropy, the phenome-scale version of P3.",
+  "statistics_changed": false,
+  "prediction_registry": "v1.2 unchanged, P1/P2/P3 OPEN"
+}
